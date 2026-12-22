@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "ffxiv-gearing",
   "version": "0.0.1",
   "description": "Final Fantasy XIV Gearing",
@@ -6,7 +6,7 @@
     "final-fantasy-xiv",
     "ffxiv"
   ],
-  "homepage": "https://asvel.github.io/ffxiv-gearing/",
+  "homepage": "https://shiinashiro7.github.io/ffxiv-gear-solver/",
   "license": "MIT",
   "repository": "https://github.com/Asvel/ffxiv-gearing",
   "type": "module",

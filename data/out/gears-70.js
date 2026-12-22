@@ -61,6 +61,7 @@ export default [
       PDMG: 59,
       DLY: 1760,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -125,6 +126,7 @@ export default [
       PDMG: 59,
       DLY: 2240,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -189,6 +191,7 @@ export default [
       PDMG: 59,
       DLY: 3120,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -253,6 +256,7 @@ export default [
       PDMG: 59,
       DLY: 2480,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -295,6 +299,7 @@ export default [
       PDMG: 59,
       DLY: 2480,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -336,6 +341,7 @@ export default [
       SPS: 21,
       MDMG: 59,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -418,6 +424,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -500,6 +507,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -519,6 +527,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -660,6 +669,7 @@ export default [
       DHT: 12,
       DET: 17,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -679,6 +689,7 @@ export default [
       DHT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -697,6 +708,7 @@ export default [
       DHT: 12,
       CRT: 17,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -817,6 +829,7 @@ export default [
       TEN: 45,
       CRT: 32,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -835,6 +848,7 @@ export default [
       DET: 28,
       SKS: 20,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -854,6 +868,7 @@ export default [
       DHT: 28,
       DET: 20,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -872,6 +887,7 @@ export default [
       DHT: 28,
       CRT: 20,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -891,6 +907,7 @@ export default [
       DHT: 45,
       SPS: 32,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -910,6 +927,7 @@ export default [
       PIE: 32,
       DET: 45,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1051,6 +1069,7 @@ export default [
       TEN: 32,
       DHT: 45,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1069,6 +1088,7 @@ export default [
       DHT: 20,
       DET: 28,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1088,6 +1108,7 @@ export default [
       DHT: 28,
       SKS: 20,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1106,6 +1127,7 @@ export default [
       DHT: 20,
       DET: 28,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1124,6 +1146,7 @@ export default [
       CRT: 28,
       SPS: 20,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1142,6 +1165,7 @@ export default [
       PIE: 20,
       CRT: 28,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1282,6 +1306,7 @@ export default [
       TEN: 12,
       DHT: 17,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1300,6 +1325,7 @@ export default [
       DET: 17,
       SKS: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1319,6 +1345,7 @@ export default [
       CRT: 12,
       DET: 17,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1337,6 +1364,7 @@ export default [
       DHT: 17,
       DET: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1355,6 +1383,7 @@ export default [
       DHT: 17,
       DET: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1373,6 +1402,7 @@ export default [
       PIE: 17,
       DET: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1512,6 +1542,7 @@ export default [
       DHT: 12,
       DET: 17,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1531,6 +1562,7 @@ export default [
       DHT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1549,6 +1581,7 @@ export default [
       DHT: 17,
       CRT: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1567,6 +1600,7 @@ export default [
       CRT: 17,
       DET: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1585,6 +1619,7 @@ export default [
       PIE: 17,
       DET: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1704,6 +1739,7 @@ export default [
       TEN: 9,
       DHT: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1722,6 +1758,7 @@ export default [
       CRT: 9,
       DET: 8,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1741,6 +1778,7 @@ export default [
       DHT: 12,
       DET: 6,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1759,6 +1797,7 @@ export default [
       DHT: 9,
       CRT: 12,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1777,6 +1816,7 @@ export default [
       CRT: 12,
       DET: 6,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1795,6 +1835,7 @@ export default [
       PIE: 8,
       DET: 6,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1909,6 +1950,7 @@ export default [
       CRT: 14,
       DET: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1927,6 +1969,7 @@ export default [
       DHT: 14,
       CRT: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1945,6 +1988,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1963,6 +2007,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1981,6 +2026,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -1999,6 +2045,7 @@ export default [
       DET: 14,
       SPS: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2079,6 +2126,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2097,6 +2145,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2115,6 +2164,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2133,6 +2183,7 @@ export default [
       TEN: 14,
       DET: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2151,6 +2202,7 @@ export default [
       DHT: 14,
       CRT: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2169,6 +2221,7 @@ export default [
       DHT: 14,
       DET: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2249,6 +2302,7 @@ export default [
       DHT: 14,
       CRT: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2267,6 +2321,7 @@ export default [
       DHT: 14,
       DET: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2285,6 +2340,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2303,6 +2359,7 @@ export default [
       TEN: 14,
       DHT: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2321,6 +2378,7 @@ export default [
       DHT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2339,6 +2397,7 @@ export default [
       DET: 14,
       SPS: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2419,6 +2478,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2437,6 +2497,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2455,6 +2516,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2473,6 +2535,7 @@ export default [
       TEN: 14,
       DHT: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2491,6 +2554,7 @@ export default [
       DHT: 14,
       SKS: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2509,6 +2573,7 @@ export default [
       DHT: 14,
       DET: 10,
     },
+    unique: true,
     source: '点数/哲学→无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -2592,6 +2657,7 @@ export default [
       PDMG: 59,
       DLY: 2080,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2613,6 +2679,7 @@ export default [
       PDMG: 59,
       DLY: 2400,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2634,6 +2701,7 @@ export default [
       PDMG: 59,
       DLY: 3360,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2655,6 +2723,7 @@ export default [
       PDMG: 59,
       DLY: 2800,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2676,6 +2745,7 @@ export default [
       PDMG: 59,
       DLY: 2800,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2696,6 +2766,7 @@ export default [
       SPS: 20,
       MDMG: 59,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2716,6 +2787,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2736,6 +2808,7 @@ export default [
       DET: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2756,6 +2829,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2774,6 +2848,7 @@ export default [
       DHT: 8,
       DET: 5,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2793,6 +2868,7 @@ export default [
       DET: 12,
       SKS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2813,6 +2889,7 @@ export default [
       DET: 17,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2832,6 +2909,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2851,6 +2929,7 @@ export default [
       CRT: 12,
       SPS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2870,6 +2949,7 @@ export default [
       DET: 28,
       SKS: 20,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2889,6 +2969,7 @@ export default [
       CRT: 20,
       SKS: 28,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2909,6 +2990,7 @@ export default [
       CRT: 28,
       DET: 20,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2928,6 +3010,7 @@ export default [
       CRT: 28,
       DET: 20,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2947,6 +3030,7 @@ export default [
       DET: 20,
       SPS: 28,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2966,6 +3050,7 @@ export default [
       CRT: 20,
       DET: 28,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -2985,6 +3070,7 @@ export default [
       DET: 20,
       SKS: 28,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3004,6 +3090,7 @@ export default [
       CRT: 20,
       DET: 28,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3024,6 +3111,7 @@ export default [
       CRT: 28,
       SKS: 20,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3043,6 +3131,7 @@ export default [
       CRT: 20,
       SKS: 28,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3062,6 +3151,7 @@ export default [
       CRT: 28,
       SPS: 20,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3081,6 +3171,7 @@ export default [
       CRT: 20,
       SPS: 28,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3100,6 +3191,7 @@ export default [
       CRT: 12,
       DET: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3119,6 +3211,7 @@ export default [
       CRT: 17,
       DET: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3139,6 +3232,7 @@ export default [
       DET: 17,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3158,6 +3252,7 @@ export default [
       DET: 12,
       SKS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3177,6 +3272,7 @@ export default [
       CRT: 12,
       SPS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3196,6 +3292,7 @@ export default [
       CRT: 12,
       DET: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3215,6 +3312,7 @@ export default [
       DET: 12,
       SKS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3235,6 +3333,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3254,6 +3353,7 @@ export default [
       CRT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3273,6 +3373,7 @@ export default [
       CRT: 17,
       SPS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3292,6 +3393,7 @@ export default [
       DET: 17,
       SPS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3310,6 +3412,7 @@ export default [
       CRT: 12,
       DET: 6,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3328,6 +3431,7 @@ export default [
       DET: 8,
       SKS: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3347,6 +3451,7 @@ export default [
       DET: 6,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3365,6 +3470,7 @@ export default [
       CRT: 12,
       DET: 6,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3383,6 +3489,7 @@ export default [
       CRT: 12,
       SPS: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3401,6 +3508,7 @@ export default [
       PIE: 6,
       DET: 8,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3419,6 +3527,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3437,6 +3546,7 @@ export default [
       CRT: 14,
       SKS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3455,6 +3565,7 @@ export default [
       DET: 10,
       SKS: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3473,6 +3584,7 @@ export default [
       CRT: 10,
       SPS: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3491,6 +3603,7 @@ export default [
       DET: 14,
       SPS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3509,6 +3622,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3527,6 +3641,7 @@ export default [
       CRT: 14,
       SKS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3545,6 +3660,7 @@ export default [
       DET: 10,
       SKS: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3563,6 +3679,7 @@ export default [
       CRT: 10,
       SPS: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3581,6 +3698,7 @@ export default [
       PIE: 10,
       CRT: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3599,6 +3717,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3617,6 +3736,7 @@ export default [
       DET: 10,
       SKS: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3635,6 +3755,7 @@ export default [
       CRT: 14,
       SKS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3653,6 +3774,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3671,6 +3793,7 @@ export default [
       PIE: 10,
       CRT: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3689,6 +3812,7 @@ export default [
       CRT: 14,
       SKS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3707,6 +3831,7 @@ export default [
       DET: 10,
       SKS: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3725,6 +3850,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3743,6 +3869,7 @@ export default [
       CRT: 14,
       SPS: 10,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3761,6 +3888,7 @@ export default [
       DET: 10,
       SPS: 14,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3780,6 +3908,7 @@ export default [
       CRT: 12,
       DET: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3799,6 +3928,7 @@ export default [
       DET: 17,
       SPS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3818,6 +3948,7 @@ export default [
       CRT: 12,
       DET: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -3836,6 +3967,7 @@ export default [
       TEN: 12,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3854,6 +3986,7 @@ export default [
       DHT: 28,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3872,6 +4005,7 @@ export default [
       TEN: 12,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3890,6 +4024,7 @@ export default [
       TEN: 28,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3908,6 +4043,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3926,6 +4062,7 @@ export default [
       DHT: 9,
       SKS: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3944,6 +4081,7 @@ export default [
       CRT: 17,
       DET: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3962,6 +4100,7 @@ export default [
       DHT: 28,
       SKS: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3980,6 +4119,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -3998,6 +4138,7 @@ export default [
       CRT: 28,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4016,6 +4157,7 @@ export default [
       CRT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4034,6 +4176,7 @@ export default [
       DHT: 9,
       CRT: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4053,6 +4196,7 @@ export default [
       CRT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4072,6 +4216,7 @@ export default [
       CRT: 28,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4091,6 +4236,7 @@ export default [
       DHT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4110,6 +4256,7 @@ export default [
       DHT: 20,
       DET: 28,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4129,6 +4276,7 @@ export default [
       CRT: 17,
       DET: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4148,6 +4296,7 @@ export default [
       CRT: 9,
       SKS: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4166,6 +4315,7 @@ export default [
       CRT: 12,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4184,6 +4334,7 @@ export default [
       CRT: 20,
       SKS: 28,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4202,6 +4353,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4220,6 +4372,7 @@ export default [
       CRT: 28,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4238,6 +4391,7 @@ export default [
       DET: 12,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4256,6 +4410,7 @@ export default [
       DET: 8,
       SKS: 9,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4274,6 +4429,7 @@ export default [
       DET: 12,
       SPS: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4292,6 +4448,7 @@ export default [
       CRT: 28,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4310,6 +4467,7 @@ export default [
       PIE: 12,
       CRT: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4328,6 +4486,7 @@ export default [
       PIE: 28,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4346,6 +4505,7 @@ export default [
       CRT: 12,
       SPS: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4364,6 +4524,7 @@ export default [
       CRT: 9,
       DET: 8,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4382,6 +4543,7 @@ export default [
       DHT: 17,
       SPS: 12,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4400,6 +4562,7 @@ export default [
       CRT: 28,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4418,6 +4581,7 @@ export default [
       DHT: 12,
       CRT: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4436,6 +4600,7 @@ export default [
       DHT: 28,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4454,6 +4619,7 @@ export default [
       DHT: 12,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4472,6 +4638,7 @@ export default [
       DHT: 9,
       DET: 8,
     },
+    unique: true,
     source: '迷宫挑战/无限城古迹、日影地修炼所、野营地',
   },
   {
@@ -4701,6 +4868,7 @@ export default [
       PDMG: 59,
       DLY: 2080,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4720,6 +4888,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4739,6 +4908,7 @@ export default [
       PDMG: 59,
       DLY: 3360,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4758,6 +4928,7 @@ export default [
       PDMG: 59,
       DLY: 2960,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4777,6 +4948,7 @@ export default [
       PDMG: 59,
       DLY: 3040,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4795,6 +4967,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4813,6 +4986,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4831,6 +5005,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4849,6 +5024,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4868,6 +5044,7 @@ export default [
       PDMG: 59,
       DLY: 2080,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4887,6 +5064,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4906,6 +5084,7 @@ export default [
       PDMG: 59,
       DLY: 3280,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4925,6 +5104,7 @@ export default [
       PDMG: 59,
       DLY: 2960,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4944,6 +5124,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4962,6 +5143,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4980,6 +5162,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -4998,6 +5181,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5016,6 +5200,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5035,6 +5220,7 @@ export default [
       PDMG: 59,
       DLY: 2320,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5054,6 +5240,7 @@ export default [
       PDMG: 59,
       DLY: 2720,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5073,6 +5260,7 @@ export default [
       PDMG: 59,
       DLY: 3440,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5092,6 +5280,7 @@ export default [
       PDMG: 59,
       DLY: 3040,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5111,6 +5300,7 @@ export default [
       PDMG: 59,
       DLY: 3280,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5129,6 +5319,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5147,6 +5338,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5165,6 +5357,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5183,6 +5376,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5200,6 +5394,7 @@ export default [
       VIT: 14,
       SKS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5217,6 +5412,7 @@ export default [
       VIT: 23,
       SKS: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5234,6 +5430,7 @@ export default [
       VIT: 14,
       DET: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5251,6 +5448,7 @@ export default [
       VIT: 23,
       DHT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5268,6 +5466,7 @@ export default [
       VIT: 14,
       CRT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5286,6 +5485,7 @@ export default [
       VIT: 14,
       SKS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5304,6 +5504,7 @@ export default [
       VIT: 23,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5322,6 +5523,7 @@ export default [
       VIT: 14,
       DHT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5340,6 +5542,7 @@ export default [
       VIT: 23,
       DET: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5358,6 +5561,7 @@ export default [
       VIT: 14,
       DHT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5376,6 +5580,7 @@ export default [
       MND: 13,
       DET: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5394,6 +5599,7 @@ export default [
       MND: 21,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5412,6 +5618,7 @@ export default [
       MND: 13,
       CRT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5430,6 +5637,7 @@ export default [
       MND: 21,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5448,6 +5656,7 @@ export default [
       MND: 13,
       SPS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5465,6 +5674,7 @@ export default [
       VIT: 14,
       SKS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5482,6 +5692,7 @@ export default [
       VIT: 23,
       SKS: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5499,6 +5710,7 @@ export default [
       VIT: 14,
       DET: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5516,6 +5728,7 @@ export default [
       VIT: 23,
       DHT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5533,6 +5746,7 @@ export default [
       VIT: 14,
       CRT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5551,6 +5765,7 @@ export default [
       VIT: 14,
       SKS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5569,6 +5784,7 @@ export default [
       VIT: 23,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5587,6 +5803,7 @@ export default [
       VIT: 14,
       DHT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5605,6 +5822,7 @@ export default [
       VIT: 23,
       DET: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5623,6 +5841,7 @@ export default [
       VIT: 14,
       DHT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5641,6 +5860,7 @@ export default [
       MND: 13,
       DET: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5659,6 +5879,7 @@ export default [
       MND: 21,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5677,6 +5898,7 @@ export default [
       MND: 13,
       CRT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5695,6 +5917,7 @@ export default [
       MND: 21,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5713,6 +5936,7 @@ export default [
       MND: 13,
       SPS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5730,6 +5954,7 @@ export default [
       VIT: 14,
       SKS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5747,6 +5972,7 @@ export default [
       VIT: 23,
       SKS: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5764,6 +5990,7 @@ export default [
       VIT: 14,
       DET: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5781,6 +6008,7 @@ export default [
       VIT: 23,
       DHT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5798,6 +6026,7 @@ export default [
       VIT: 14,
       CRT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5816,6 +6045,7 @@ export default [
       VIT: 14,
       SKS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5834,6 +6064,7 @@ export default [
       VIT: 23,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5852,6 +6083,7 @@ export default [
       VIT: 14,
       DHT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5870,6 +6102,7 @@ export default [
       VIT: 23,
       DET: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5888,6 +6121,7 @@ export default [
       VIT: 14,
       DHT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5906,6 +6140,7 @@ export default [
       MND: 13,
       DET: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5924,6 +6159,7 @@ export default [
       MND: 21,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5942,6 +6178,7 @@ export default [
       MND: 13,
       CRT: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5960,6 +6197,7 @@ export default [
       MND: 21,
       CRT: 28,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5978,6 +6216,7 @@ export default [
       MND: 13,
       SPS: 17,
     },
+    unique: true,
     source: '同盟徽章',
   },
   {
@@ -5994,6 +6233,7 @@ export default [
       CMS: 4,
       CRL: 47,
     },
+    unique: true,
     source: '蛮族/鸟人族',
   },
   {
@@ -6058,6 +6298,7 @@ export default [
       PDMG: 59,
       DLY: 2320,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -6077,6 +6318,7 @@ export default [
       PDMG: 59,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6096,6 +6338,7 @@ export default [
       PDMG: 59,
       DLY: 2480,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6115,6 +6358,7 @@ export default [
       PDMG: 59,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6136,6 +6380,7 @@ export default [
       PDMG: 59,
       DLY: 2560,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -6333,6 +6578,7 @@ export default [
       CMS: 4,
       CRL: 47,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -6350,6 +6596,7 @@ export default [
       CMS: 4,
       CRL: 47,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -6367,6 +6614,7 @@ export default [
       CMS: 107,
       CRL: 47,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -6384,6 +6632,7 @@ export default [
       CMS: 4,
       CRL: 47,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -6449,6 +6698,7 @@ export default [
       PDMG: 59,
       DLY: 2960,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -6468,6 +6718,7 @@ export default [
       PDMG: 59,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6487,6 +6738,7 @@ export default [
       PDMG: 59,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6506,6 +6758,7 @@ export default [
       PDMG: 59,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6526,6 +6779,7 @@ export default [
       PDMG: 59,
       DLY: 2960,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -6591,6 +6845,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -6610,6 +6865,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6629,6 +6885,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6648,6 +6905,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6668,6 +6926,7 @@ export default [
       PDMG: 59,
       DLY: 2560,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -6730,6 +6989,7 @@ export default [
       SPS: 20,
       MDMG: 59,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -6748,6 +7008,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6766,6 +7027,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6784,6 +7046,7 @@ export default [
       CRT: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -6803,6 +7066,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -6890,6 +7154,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -6910,6 +7175,7 @@ export default [
       PDMG: 59,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -6929,6 +7195,7 @@ export default [
       SPS: 29,
       MDMG: 59,
     },
+    unique: true,
     source: '歼灭战/风神',
   },
   {
@@ -6949,6 +7216,7 @@ export default [
       PDMG: 60,
       DLY: 2080,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -6969,6 +7237,7 @@ export default [
       PDMG: 60,
       DLY: 2480,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -6989,6 +7258,7 @@ export default [
       PDMG: 60,
       DLY: 3360,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7009,6 +7279,7 @@ export default [
       PDMG: 60,
       DLY: 2960,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7029,6 +7300,7 @@ export default [
       PDMG: 60,
       DLY: 3360,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7048,6 +7320,7 @@ export default [
       CRT: 15,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7067,6 +7340,7 @@ export default [
       CRT: 22,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7086,6 +7360,7 @@ export default [
       SPS: 22,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7105,6 +7380,7 @@ export default [
       SPS: 22,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7121,6 +7397,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7137,6 +7414,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7153,6 +7431,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7169,6 +7448,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7185,6 +7465,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7201,6 +7482,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7217,6 +7499,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7233,6 +7516,7 @@ export default [
       CMS: 149,
       CRL: 83,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -7249,6 +7533,7 @@ export default [
       GTH: 153,
       PCP: 88,
     },
+    unique: true,
     source: '采集特定道具兑换',
   },
   {
@@ -7265,6 +7550,7 @@ export default [
       GTH: 153,
       PCP: 88,
     },
+    unique: true,
     source: '采集特定道具兑换',
   },
   {
@@ -7281,6 +7567,7 @@ export default [
       GTH: 153,
       PCP: 88,
     },
+    unique: true,
     source: '采集特定道具兑换',
   },
   {
@@ -7301,6 +7588,7 @@ export default [
       PDMG: 60,
       DLY: 2480,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7321,6 +7609,7 @@ export default [
       PDMG: 60,
       DLY: 2960,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7341,6 +7630,7 @@ export default [
       PDMG: 60,
       DLY: 2720,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7360,6 +7650,7 @@ export default [
       SPS: 22,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7379,6 +7670,7 @@ export default [
       CRT: 22,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7399,6 +7691,7 @@ export default [
       PDMG: 60,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7418,6 +7711,7 @@ export default [
       SPS: 22,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/莫古力',
   },
   {
@@ -7438,6 +7732,7 @@ export default [
       PDMG: 60,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7458,6 +7753,7 @@ export default [
       PDMG: 60,
       DLY: 2400,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7478,6 +7774,7 @@ export default [
       PDMG: 60,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7498,6 +7795,7 @@ export default [
       PDMG: 60,
       DLY: 3440,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7518,6 +7816,7 @@ export default [
       PDMG: 60,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7538,6 +7837,7 @@ export default [
       PDMG: 60,
       DLY: 2960,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7558,6 +7858,7 @@ export default [
       PDMG: 60,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7578,6 +7879,7 @@ export default [
       PDMG: 60,
       DLY: 3360,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7598,6 +7900,7 @@ export default [
       PDMG: 60,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7617,6 +7920,7 @@ export default [
       DET: 23,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7636,6 +7940,7 @@ export default [
       SPS: 23,
       MDMG: 60,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7655,6 +7960,7 @@ export default [
       DET: 16,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7674,6 +7980,7 @@ export default [
       SPS: 33,
       MDMG: 60,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7693,6 +8000,7 @@ export default [
       DET: 23,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7712,6 +8020,7 @@ export default [
       DET: 23,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7731,6 +8040,7 @@ export default [
       SPS: 33,
       MDMG: 60,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7750,6 +8060,7 @@ export default [
       SPS: 33,
       MDMG: 60,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7768,6 +8079,7 @@ export default [
       TEN: 10,
       DET: 7,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -7786,6 +8098,7 @@ export default [
       TEN: 10,
       SKS: 7,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -7805,6 +8118,7 @@ export default [
       DET: 14,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7823,6 +8137,7 @@ export default [
       DET: 20,
       SKS: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7841,6 +8156,7 @@ export default [
       DET: 14,
       SPS: 20,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7859,6 +8175,7 @@ export default [
       TEN: 20,
       DET: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7877,6 +8194,7 @@ export default [
       DHT: 20,
       CRT: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7895,6 +8213,7 @@ export default [
       CRT: 20,
       DET: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7914,6 +8233,7 @@ export default [
       CRT: 22,
       DET: 32,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7932,6 +8252,7 @@ export default [
       DHT: 32,
       DET: 22,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7950,6 +8271,7 @@ export default [
       PIE: 22,
       SPS: 32,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7968,6 +8290,7 @@ export default [
       TEN: 32,
       CRT: 22,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -7986,6 +8309,7 @@ export default [
       DHT: 32,
       SKS: 22,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8004,6 +8328,7 @@ export default [
       DHT: 22,
       CRT: 32,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8023,6 +8348,7 @@ export default [
       DET: 32,
       SKS: 22,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8041,6 +8367,7 @@ export default [
       DHT: 22,
       SKS: 32,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8059,6 +8386,7 @@ export default [
       PIE: 22,
       DET: 32,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8077,6 +8405,7 @@ export default [
       TEN: 32,
       SKS: 22,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8095,6 +8424,7 @@ export default [
       DHT: 22,
       CRT: 32,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8113,6 +8443,7 @@ export default [
       DET: 32,
       SPS: 22,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8132,6 +8463,7 @@ export default [
       DHT: 20,
       CRT: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8150,6 +8482,7 @@ export default [
       CRT: 14,
       DET: 20,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8168,6 +8501,7 @@ export default [
       PIE: 14,
       CRT: 20,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8186,6 +8520,7 @@ export default [
       TEN: 20,
       SKS: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8204,6 +8539,7 @@ export default [
       DHT: 14,
       CRT: 20,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8222,6 +8558,7 @@ export default [
       CRT: 20,
       SPS: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8241,6 +8578,7 @@ export default [
       DHT: 20,
       DET: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8259,6 +8597,7 @@ export default [
       DHT: 20,
       SKS: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8277,6 +8616,7 @@ export default [
       PIE: 20,
       CRT: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8295,6 +8635,7 @@ export default [
       DHT: 14,
       DET: 20,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8313,6 +8654,7 @@ export default [
       CRT: 20,
       DET: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8331,6 +8673,7 @@ export default [
       CRT: 20,
       DET: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8350,6 +8693,7 @@ export default [
       DET: 10,
       SKS: 10,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8368,6 +8712,7 @@ export default [
       DHT: 10,
       DET: 10,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8386,6 +8731,7 @@ export default [
       PIE: 10,
       DET: 7,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8404,6 +8750,7 @@ export default [
       TEN: 10,
       CRT: 14,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8422,6 +8769,7 @@ export default [
       CRT: 10,
       DET: 10,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8440,6 +8788,7 @@ export default [
       CRT: 10,
       DET: 10,
     },
+    unique: true,
     source: '团队任务/古代人迷宫',
   },
   {
@@ -8458,6 +8807,7 @@ export default [
       TEN: 11,
       DET: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8476,6 +8826,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8494,6 +8845,7 @@ export default [
       DHT: 11,
       CRT: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8512,6 +8864,7 @@ export default [
       DHT: 16,
       SPS: 11,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8530,6 +8883,7 @@ export default [
       DET: 11,
       SPS: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8548,6 +8902,7 @@ export default [
       TEN: 16,
       DET: 11,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8566,6 +8921,7 @@ export default [
       CRT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8584,6 +8940,7 @@ export default [
       DHT: 11,
       DET: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8602,6 +8959,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8620,6 +8978,7 @@ export default [
       PIE: 11,
       SPS: 16,
     },
+    unique: true,
     source: '歼殛战/究极神兵',
   },
   {
@@ -8640,6 +8999,7 @@ export default [
       PDMG: 60,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -8658,6 +9018,7 @@ export default [
       TEN: 14,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8676,6 +9037,7 @@ export default [
       DET: 22,
       SKS: 32,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8694,6 +9056,7 @@ export default [
       TEN: 14,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8712,6 +9075,7 @@ export default [
       DHT: 22,
       DET: 32,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8730,6 +9094,7 @@ export default [
       CRT: 20,
       DET: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8748,6 +9113,7 @@ export default [
       DHT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8766,6 +9132,7 @@ export default [
       DET: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8784,6 +9151,7 @@ export default [
       CRT: 32,
       DET: 22,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8802,6 +9170,7 @@ export default [
       DHT: 20,
       DET: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8820,6 +9189,7 @@ export default [
       CRT: 22,
       SKS: 32,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8838,6 +9208,7 @@ export default [
       DHT: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8856,6 +9227,7 @@ export default [
       DHT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8875,6 +9247,7 @@ export default [
       CRT: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8894,6 +9267,7 @@ export default [
       DHT: 32,
       DET: 22,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8913,6 +9287,7 @@ export default [
       DET: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8932,6 +9307,7 @@ export default [
       DHT: 32,
       DET: 22,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8951,6 +9327,7 @@ export default [
       CRT: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8970,6 +9347,7 @@ export default [
       DHT: 14,
       SKS: 10,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -8988,6 +9366,7 @@ export default [
       DHT: 14,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9006,6 +9385,7 @@ export default [
       CRT: 22,
       SKS: 32,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9024,6 +9404,7 @@ export default [
       DHT: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9042,6 +9423,7 @@ export default [
       DET: 32,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9060,6 +9442,7 @@ export default [
       DHT: 14,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9078,6 +9461,7 @@ export default [
       CRT: 14,
       SKS: 10,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9096,6 +9480,7 @@ export default [
       PIE: 20,
       CRT: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9114,6 +9499,7 @@ export default [
       PIE: 32,
       CRT: 22,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9132,6 +9518,7 @@ export default [
       DET: 14,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9150,6 +9537,7 @@ export default [
       PIE: 32,
       CRT: 22,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9168,6 +9556,7 @@ export default [
       DET: 14,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9186,6 +9575,7 @@ export default [
       PIE: 7,
       CRT: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9204,6 +9594,7 @@ export default [
       DET: 20,
       SPS: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9222,6 +9613,7 @@ export default [
       DHT: 32,
       DET: 22,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9240,6 +9632,7 @@ export default [
       DHT: 20,
       DET: 14,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9258,6 +9651,7 @@ export default [
       DHT: 22,
       CRT: 32,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9276,6 +9670,7 @@ export default [
       CRT: 14,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9294,6 +9689,7 @@ export default [
       DHT: 14,
       DET: 7,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9312,6 +9708,7 @@ export default [
       TEN: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9330,6 +9727,7 @@ export default [
       CRT: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9348,6 +9746,7 @@ export default [
       DET: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9366,6 +9765,7 @@ export default [
       DHT: 11,
       CRT: 16,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9384,6 +9784,7 @@ export default [
       CRT: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9402,6 +9803,7 @@ export default [
       DHT: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9420,6 +9822,7 @@ export default [
       CRT: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9438,6 +9841,7 @@ export default [
       DHT: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9456,6 +9860,7 @@ export default [
       DET: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9474,6 +9879,7 @@ export default [
       DHT: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9492,6 +9898,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9510,6 +9917,7 @@ export default [
       CRT: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9528,6 +9936,7 @@ export default [
       PIE: 16,
       CRT: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9546,6 +9955,7 @@ export default [
       PIE: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9564,6 +9974,7 @@ export default [
       DET: 11,
       SPS: 16,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9582,6 +9993,7 @@ export default [
       CRT: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9600,6 +10012,7 @@ export default [
       DHT: 11,
       CRT: 16,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9618,6 +10031,7 @@ export default [
       DET: 16,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9636,6 +10050,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9654,6 +10069,7 @@ export default [
       DHT: 16,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/破舰岛、墓园、石卫塔',
   },
   {
@@ -9670,6 +10086,7 @@ export default [
       GTH: 165,
       PCP: 94,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -9690,6 +10107,7 @@ export default [
       PDMG: 60,
       DLY: 2720,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -9710,6 +10128,7 @@ export default [
       PDMG: 60,
       DLY: 2960,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -9730,6 +10149,7 @@ export default [
       PDMG: 60,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -9749,6 +10169,7 @@ export default [
       DET: 23,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -9974,6 +10395,7 @@ export default [
       PDMG: 60,
       DLY: 2560,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -9993,6 +10415,7 @@ export default [
       DET: 23,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -10013,6 +10436,7 @@ export default [
       PDMG: 60,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -10032,6 +10456,7 @@ export default [
       CRT: 33,
       MDMG: 60,
     },
+    unique: true,
     source: '歼灭战/土神',
   },
   {
@@ -10250,6 +10675,7 @@ export default [
       PDMG: 61,
       DLY: 2160,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10270,6 +10696,7 @@ export default [
       PDMG: 61,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10290,6 +10717,7 @@ export default [
       PDMG: 61,
       DLY: 3360,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10310,6 +10738,7 @@ export default [
       PDMG: 61,
       DLY: 2960,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10330,6 +10759,7 @@ export default [
       PDMG: 61,
       DLY: 2800,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10349,6 +10779,7 @@ export default [
       CRT: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10368,6 +10799,7 @@ export default [
       DET: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10387,6 +10819,7 @@ export default [
       SPS: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10406,6 +10839,7 @@ export default [
       SPS: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10424,6 +10858,7 @@ export default [
       CRT: 8,
       DET: 11,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -10442,6 +10877,7 @@ export default [
       TEN: 11,
       DHT: 8,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -10460,6 +10896,7 @@ export default [
       DHT: 11,
       SPS: 8,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10478,6 +10915,7 @@ export default [
       TEN: 8,
       CRT: 11,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10496,6 +10934,7 @@ export default [
       TEN: 22,
       DHT: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10515,6 +10954,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10533,6 +10973,7 @@ export default [
       DHT: 15,
       DET: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10551,6 +10992,7 @@ export default [
       DHT: 22,
       CRT: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10569,6 +11011,7 @@ export default [
       PIE: 15,
       DET: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10588,6 +11031,7 @@ export default [
       DHT: 25,
       CRT: 36,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10606,6 +11050,7 @@ export default [
       CRT: 25,
       SKS: 36,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10624,6 +11069,7 @@ export default [
       PIE: 36,
       DET: 25,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10642,6 +11088,7 @@ export default [
       TEN: 25,
       DHT: 36,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10660,6 +11107,7 @@ export default [
       DET: 36,
       SPS: 25,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10679,6 +11127,7 @@ export default [
       CRT: 36,
       SKS: 25,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10697,6 +11146,7 @@ export default [
       DHT: 36,
       CRT: 25,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10715,6 +11165,7 @@ export default [
       PIE: 36,
       CRT: 25,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10733,6 +11184,7 @@ export default [
       TEN: 25,
       CRT: 36,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10751,6 +11203,7 @@ export default [
       DHT: 25,
       CRT: 36,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10770,6 +11223,7 @@ export default [
       CRT: 22,
       DET: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10788,6 +11242,7 @@ export default [
       DET: 15,
       SKS: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10806,6 +11261,7 @@ export default [
       PIE: 22,
       CRT: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10824,6 +11280,7 @@ export default [
       DHT: 22,
       DET: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10842,6 +11299,7 @@ export default [
       DET: 15,
       SPS: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10861,6 +11319,7 @@ export default [
       DET: 22,
       SKS: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10879,6 +11338,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10897,6 +11357,7 @@ export default [
       PIE: 15,
       SPS: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10915,6 +11376,7 @@ export default [
       TEN: 22,
       DET: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10933,6 +11395,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10952,6 +11415,7 @@ export default [
       CRT: 16,
       DET: 8,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10970,6 +11434,7 @@ export default [
       CRT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -10988,6 +11453,7 @@ export default [
       PIE: 12,
       SPS: 11,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11006,6 +11472,7 @@ export default [
       TEN: 16,
       DHT: 11,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11024,6 +11491,7 @@ export default [
       CRT: 16,
       SPS: 11,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11042,6 +11510,7 @@ export default [
       CRT: 13,
       SKS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11060,6 +11529,7 @@ export default [
       DET: 13,
       SKS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11078,6 +11548,7 @@ export default [
       PIE: 13,
       SPS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11096,6 +11567,7 @@ export default [
       TEN: 13,
       DHT: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11114,6 +11586,7 @@ export default [
       CRT: 13,
       DET: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11132,6 +11605,7 @@ export default [
       CRT: 13,
       SPS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11150,6 +11624,7 @@ export default [
       TEN: 13,
       SKS: 18,
     },
+    unique: true,
     source: '歼殛战/火神',
   },
   {
@@ -11168,6 +11643,7 @@ export default [
       DHT: 18,
       CRT: 13,
     },
+    unique: true,
     source: '歼殛战/火神',
   },
   {
@@ -11186,6 +11662,7 @@ export default [
       CRT: 13,
       DET: 18,
     },
+    unique: true,
     source: '歼殛战/火神',
   },
   {
@@ -11204,6 +11681,7 @@ export default [
       DHT: 13,
       SPS: 18,
     },
+    unique: true,
     source: '歼殛战/火神',
   },
   {
@@ -11222,6 +11700,7 @@ export default [
       PIE: 13,
       DET: 18,
     },
+    unique: true,
     source: '歼殛战/火神',
   },
   {
@@ -11240,6 +11719,7 @@ export default [
       DHT: 18,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/土神',
   },
   {
@@ -11258,6 +11738,7 @@ export default [
       CRT: 18,
       SKS: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11276,6 +11757,7 @@ export default [
       CRT: 13,
       SKS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11294,6 +11776,7 @@ export default [
       PIE: 18,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11312,6 +11795,7 @@ export default [
       TEN: 18,
       DHT: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11330,6 +11814,7 @@ export default [
       DHT: 18,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11348,6 +11833,7 @@ export default [
       CRT: 18,
       SPS: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11366,6 +11852,7 @@ export default [
       CRT: 13,
       DET: 18,
     },
+    unique: true,
     source: '歼殛战/土神',
   },
   {
@@ -11384,6 +11871,7 @@ export default [
       DHT: 18,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/土神',
   },
   {
@@ -11402,6 +11890,7 @@ export default [
       DHT: 18,
       CRT: 13,
     },
+    unique: true,
     source: '歼殛战/土神',
   },
   {
@@ -11420,6 +11909,7 @@ export default [
       PIE: 13,
       SPS: 18,
     },
+    unique: true,
     source: '歼殛战/土神',
   },
   {
@@ -11438,6 +11928,7 @@ export default [
       CRT: 13,
       DET: 18,
     },
+    unique: true,
     source: '歼殛战/风神',
   },
   {
@@ -11456,6 +11947,7 @@ export default [
       DHT: 13,
       CRT: 18,
     },
+    unique: true,
     source: '歼殛战/风神',
   },
   {
@@ -11474,6 +11966,7 @@ export default [
       DET: 13,
       SKS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11492,6 +11985,7 @@ export default [
       CRT: 13,
       SKS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11510,6 +12004,7 @@ export default [
       PIE: 13,
       DET: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11528,6 +12023,7 @@ export default [
       TEN: 18,
       DHT: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11546,6 +12042,7 @@ export default [
       DHT: 18,
       CRT: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11564,6 +12061,7 @@ export default [
       CRT: 13,
       SPS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11582,6 +12080,7 @@ export default [
       CRT: 13,
       SKS: 18,
     },
+    unique: true,
     source: '歼殛战/风神',
   },
   {
@@ -11600,6 +12099,7 @@ export default [
       DHT: 18,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/风神',
   },
   {
@@ -11618,6 +12118,7 @@ export default [
       DET: 18,
       SPS: 13,
     },
+    unique: true,
     source: '歼殛战/风神',
   },
   {
@@ -11636,6 +12137,7 @@ export default [
       DHT: 18,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11654,6 +12156,7 @@ export default [
       DHT: 18,
       SKS: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11672,6 +12175,7 @@ export default [
       PIE: 18,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11690,6 +12194,7 @@ export default [
       TEN: 18,
       SKS: 13,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11708,6 +12213,7 @@ export default [
       DHT: 13,
       DET: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11726,6 +12232,7 @@ export default [
       DHT: 13,
       SPS: 18,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -11744,6 +12251,7 @@ export default [
       DHT: 22,
       CRT: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11762,6 +12270,7 @@ export default [
       TEN: 36,
       DET: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11780,6 +12289,7 @@ export default [
       TEN: 22,
       CRT: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11798,6 +12308,7 @@ export default [
       TEN: 36,
       DHT: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11816,6 +12327,7 @@ export default [
       TEN: 15,
       DHT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11834,6 +12346,7 @@ export default [
       DET: 22,
       SKS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11852,6 +12365,7 @@ export default [
       TEN: 36,
       DHT: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11870,6 +12384,7 @@ export default [
       TEN: 15,
       DHT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11888,6 +12403,7 @@ export default [
       TEN: 25,
       DET: 36,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11906,6 +12422,7 @@ export default [
       TEN: 15,
       DHT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11924,6 +12441,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11942,6 +12460,7 @@ export default [
       DHT: 36,
       SKS: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11960,6 +12479,7 @@ export default [
       DET: 22,
       SKS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11978,6 +12498,7 @@ export default [
       DHT: 36,
       DET: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -11996,6 +12517,7 @@ export default [
       CRT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12014,6 +12536,7 @@ export default [
       DHT: 22,
       DET: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12032,6 +12555,7 @@ export default [
       CRT: 25,
       DET: 36,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12050,6 +12574,7 @@ export default [
       DET: 22,
       SKS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12068,6 +12593,7 @@ export default [
       CRT: 25,
       SKS: 36,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12086,6 +12612,7 @@ export default [
       DHT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12104,6 +12631,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12122,6 +12650,7 @@ export default [
       DHT: 25,
       CRT: 36,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12140,6 +12669,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12158,6 +12688,7 @@ export default [
       CRT: 36,
       DET: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12176,6 +12707,7 @@ export default [
       CRT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12194,6 +12726,7 @@ export default [
       PIE: 22,
       SPS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12212,6 +12745,7 @@ export default [
       PIE: 36,
       SPS: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12230,6 +12764,7 @@ export default [
       PIE: 22,
       SPS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12248,6 +12783,7 @@ export default [
       PIE: 36,
       DET: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12266,6 +12802,7 @@ export default [
       PIE: 15,
       DET: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12284,6 +12821,7 @@ export default [
       CRT: 15,
       SPS: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12302,6 +12840,7 @@ export default [
       DHT: 36,
       SPS: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12320,6 +12859,7 @@ export default [
       DHT: 15,
       SPS: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12338,6 +12878,7 @@ export default [
       CRT: 25,
       SPS: 36,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12356,6 +12897,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12374,6 +12916,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12392,6 +12935,7 @@ export default [
       CRT: 36,
       DET: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12410,6 +12954,7 @@ export default [
       DHT: 22,
       SPS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12428,6 +12973,7 @@ export default [
       DHT: 36,
       DET: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12446,6 +12992,7 @@ export default [
       DHT: 22,
       SPS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12464,6 +13011,7 @@ export default [
       PIE: 15,
       DET: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12482,6 +13030,7 @@ export default [
       PIE: 36,
       CRT: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12500,6 +13049,7 @@ export default [
       PIE: 22,
       SPS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12518,6 +13068,7 @@ export default [
       PIE: 36,
       CRT: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12536,6 +13087,7 @@ export default [
       PIE: 22,
       SPS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -12554,6 +13106,7 @@ export default [
       CRT: 22,
       DET: 15,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -12572,6 +13125,7 @@ export default [
       DET: 25,
       SKS: 36,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -12590,6 +13144,7 @@ export default [
       DHT: 36,
       DET: 25,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -12608,6 +13163,7 @@ export default [
       DHT: 15,
       DET: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -12626,6 +13182,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -12644,6 +13201,7 @@ export default [
       DHT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -12771,6 +13329,7 @@ export default [
       TEN: 13,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12789,6 +13348,7 @@ export default [
       DHT: 18,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12807,6 +13367,7 @@ export default [
       DHT: 13,
       CRT: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12825,6 +13386,7 @@ export default [
       DET: 13,
       SPS: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12843,6 +13405,7 @@ export default [
       PIE: 13,
       CRT: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12861,6 +13424,7 @@ export default [
       TEN: 13,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12879,6 +13443,7 @@ export default [
       DHT: 13,
       CRT: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12897,6 +13462,7 @@ export default [
       DET: 18,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12915,6 +13481,7 @@ export default [
       CRT: 18,
       DET: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12933,6 +13500,7 @@ export default [
       PIE: 18,
       CRT: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12951,6 +13519,7 @@ export default [
       TEN: 18,
       CRT: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12969,6 +13538,7 @@ export default [
       DHT: 13,
       DET: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -12987,6 +13557,7 @@ export default [
       DHT: 18,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13005,6 +13576,7 @@ export default [
       CRT: 18,
       DET: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13023,6 +13595,7 @@ export default [
       PIE: 18,
       CRT: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13041,6 +13614,7 @@ export default [
       TEN: 13,
       DHT: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13059,6 +13633,7 @@ export default [
       DET: 18,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13077,6 +13652,7 @@ export default [
       CRT: 18,
       DET: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13095,6 +13671,7 @@ export default [
       CRT: 18,
       SPS: 13,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13113,6 +13690,7 @@ export default [
       PIE: 13,
       CRT: 18,
     },
+    unique: true,
     source: '迷宫挑战/大冰壁、溶洞、圣堂',
   },
   {
@@ -13133,6 +13711,7 @@ export default [
       PDMG: 61,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13153,6 +13732,7 @@ export default [
       PDMG: 61,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13173,6 +13753,7 @@ export default [
       PDMG: 61,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13193,6 +13774,7 @@ export default [
       PDMG: 61,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13213,6 +13795,7 @@ export default [
       PDMG: 61,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13232,6 +13815,7 @@ export default [
       SPS: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13251,6 +13835,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13270,6 +13855,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13289,6 +13875,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13307,6 +13894,7 @@ export default [
       TEN: 11,
       SKS: 8,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -13328,6 +13916,7 @@ export default [
       PDMG: 61,
       DLY: 2080,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13349,6 +13938,7 @@ export default [
       PDMG: 61,
       DLY: 2400,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13370,6 +13960,7 @@ export default [
       PDMG: 61,
       DLY: 3360,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13391,6 +13982,7 @@ export default [
       PDMG: 61,
       DLY: 2800,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13412,6 +14004,7 @@ export default [
       PDMG: 61,
       DLY: 2800,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13432,6 +14025,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13452,6 +14046,7 @@ export default [
       SPS: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13472,6 +14067,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13492,6 +14088,7 @@ export default [
       DET: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13511,6 +14108,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13530,6 +14128,7 @@ export default [
       DET: 22,
       SKS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13550,6 +14149,7 @@ export default [
       CRT: 22,
       SKS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13569,6 +14169,7 @@ export default [
       CRT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13588,6 +14189,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13607,6 +14209,7 @@ export default [
       PIE: 15,
       SPS: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13626,6 +14229,7 @@ export default [
       CRT: 36,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13645,6 +14249,7 @@ export default [
       DET: 36,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13665,6 +14270,7 @@ export default [
       DET: 36,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13684,6 +14290,7 @@ export default [
       DET: 25,
       SKS: 36,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13703,6 +14310,7 @@ export default [
       CRT: 25,
       DET: 36,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13722,6 +14330,7 @@ export default [
       CRT: 36,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13741,6 +14350,7 @@ export default [
       CRT: 25,
       DET: 36,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13760,6 +14370,7 @@ export default [
       DET: 25,
       SKS: 36,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13780,6 +14391,7 @@ export default [
       CRT: 36,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13799,6 +14411,7 @@ export default [
       DET: 36,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13818,6 +14431,7 @@ export default [
       CRT: 36,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13837,6 +14451,7 @@ export default [
       PIE: 25,
       DET: 36,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13856,6 +14471,7 @@ export default [
       CRT: 22,
       DET: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13875,6 +14491,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13895,6 +14512,7 @@ export default [
       CRT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13914,6 +14532,7 @@ export default [
       CRT: 22,
       DET: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13933,6 +14552,7 @@ export default [
       CRT: 22,
       SPS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13952,6 +14572,7 @@ export default [
       DET: 22,
       SPS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13971,6 +14592,7 @@ export default [
       DET: 22,
       SKS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -13990,6 +14612,7 @@ export default [
       CRT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14010,6 +14633,7 @@ export default [
       CRT: 22,
       SKS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14029,6 +14653,7 @@ export default [
       CRT: 22,
       DET: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14048,6 +14673,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14067,6 +14693,7 @@ export default [
       PIE: 15,
       CRT: 22,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14085,6 +14712,7 @@ export default [
       CRT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14103,6 +14731,7 @@ export default [
       CRT: 11,
       DET: 11,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14122,6 +14751,7 @@ export default [
       CRT: 16,
       SKS: 11,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14140,6 +14770,7 @@ export default [
       DET: 11,
       SKS: 11,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14158,6 +14789,7 @@ export default [
       CRT: 11,
       SPS: 16,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14176,6 +14808,7 @@ export default [
       CRT: 16,
       SPS: 11,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14194,6 +14827,7 @@ export default [
       CRT: 18,
       DET: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14212,6 +14846,7 @@ export default [
       DET: 18,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14230,6 +14865,7 @@ export default [
       DET: 18,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14248,6 +14884,7 @@ export default [
       CRT: 18,
       SPS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14266,6 +14903,7 @@ export default [
       DET: 13,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14284,6 +14922,7 @@ export default [
       CRT: 18,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14302,6 +14941,7 @@ export default [
       DET: 18,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14320,6 +14960,7 @@ export default [
       DET: 13,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14338,6 +14979,7 @@ export default [
       CRT: 13,
       DET: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14356,6 +14998,7 @@ export default [
       DET: 13,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14374,6 +15017,7 @@ export default [
       CRT: 13,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14392,6 +15036,7 @@ export default [
       CRT: 18,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14410,6 +15055,7 @@ export default [
       CRT: 13,
       DET: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14428,6 +15074,7 @@ export default [
       DET: 13,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14446,6 +15093,7 @@ export default [
       DET: 18,
       SPS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14464,6 +15112,7 @@ export default [
       DET: 18,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14482,6 +15131,7 @@ export default [
       CRT: 18,
       DET: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14500,6 +15150,7 @@ export default [
       DET: 13,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14518,6 +15169,7 @@ export default [
       DET: 13,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -14536,6 +15188,7 @@ export default [
       CRT: 18,
       SPS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -15274,6 +15927,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -15292,6 +15946,7 @@ export default [
       DHT: 36,
       SKS: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -15310,6 +15965,7 @@ export default [
       DHT: 36,
       DET: 25,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -15328,6 +15984,7 @@ export default [
       DET: 22,
       SKS: 15,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -15346,6 +16003,7 @@ export default [
       CRT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '点数/神话→古董系列',
   },
   {
@@ -15943,6 +16601,7 @@ export default [
       PDMG: 61,
       DLY: 2560,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -15964,6 +16623,7 @@ export default [
       PDMG: 61,
       DLY: 2560,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -15984,6 +16644,7 @@ export default [
       PDMG: 61,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -16000,6 +16661,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16016,6 +16678,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16032,6 +16695,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16048,6 +16712,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16064,6 +16729,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16080,6 +16746,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16096,6 +16763,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16112,6 +16780,7 @@ export default [
       CMS: 180,
       CRL: 97,
     },
+    unique: true,
     source: '制作特定道具兑换',
   },
   {
@@ -16128,6 +16797,7 @@ export default [
       GTH: 179,
       PCP: 102,
     },
+    unique: true,
     source: '采集特定道具兑换',
   },
   {
@@ -16144,6 +16814,7 @@ export default [
       GTH: 179,
       PCP: 102,
     },
+    unique: true,
     source: '采集特定道具兑换',
   },
   {
@@ -16160,6 +16831,7 @@ export default [
       GTH: 179,
       PCP: 102,
     },
+    unique: true,
     source: '采集特定道具兑换',
   },
   {
@@ -16181,6 +16853,7 @@ export default [
       PDMG: 61,
       DLY: 2960,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -16201,6 +16874,7 @@ export default [
       PDMG: 61,
       DLY: 2960,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -16222,6 +16896,7 @@ export default [
       PDMG: 61,
       DLY: 2640,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -16242,6 +16917,7 @@ export default [
       PDMG: 61,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -16262,6 +16938,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -16281,6 +16958,7 @@ export default [
       DET: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '歼殛战/老三神周常',
   },
   {
@@ -16545,6 +17223,7 @@ export default [
       PDMG: 61,
       DLY: 2560,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -16565,6 +17244,7 @@ export default [
       PDMG: 61,
       DLY: 2240,
     },
+    unique: true,
     source: '职业任务',
     bonusType: 11,
     bonusStats: {
@@ -16588,6 +17268,7 @@ export default [
       DHT: 11,
       DET: 8,
     },
+    unique: true,
     source: '职业任务',
     bonusType: 11,
     bonusStats: {
@@ -16611,6 +17292,7 @@ export default [
       DHT: 22,
       DET: 15,
     },
+    unique: true,
     source: '职业任务',
     bonusType: 11,
     bonusStats: {
@@ -16634,6 +17316,7 @@ export default [
       DHT: 25,
       DET: 36,
     },
+    unique: true,
     source: '职业任务',
     bonusType: 11,
     bonusStats: {
@@ -16657,6 +17340,7 @@ export default [
       DHT: 22,
       DET: 15,
     },
+    unique: true,
     source: '职业任务',
     bonusType: 11,
     bonusStats: {
@@ -16680,6 +17364,7 @@ export default [
       DHT: 36,
       DET: 25,
     },
+    unique: true,
     source: '职业任务',
     bonusType: 11,
     bonusStats: {
@@ -16703,6 +17388,7 @@ export default [
       DHT: 15,
       DET: 22,
     },
+    unique: true,
     source: '职业任务',
     bonusType: 11,
     bonusStats: {
@@ -16728,6 +17414,7 @@ export default [
       PDMG: 62,
       DLY: 2160,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16748,6 +17435,7 @@ export default [
       PDMG: 62,
       DLY: 2720,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16768,6 +17456,7 @@ export default [
       PDMG: 62,
       DLY: 3360,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16788,6 +17477,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16808,6 +17498,7 @@ export default [
       PDMG: 62,
       DLY: 3200,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16827,6 +17518,7 @@ export default [
       SPS: 39,
       MDMG: 62,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16846,6 +17538,7 @@ export default [
       SPS: 20,
       MDMG: 62,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16865,6 +17558,7 @@ export default [
       DET: 27,
       MDMG: 62,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16884,6 +17578,7 @@ export default [
       DET: 27,
       MDMG: 62,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -16904,6 +17599,7 @@ export default [
       PDMG: 62,
       DLY: 2080,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -16924,6 +17620,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -16944,6 +17641,7 @@ export default [
       PDMG: 62,
       DLY: 3200,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -16964,6 +17662,7 @@ export default [
       PDMG: 62,
       DLY: 2880,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -16984,6 +17683,7 @@ export default [
       PDMG: 62,
       DLY: 2800,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17003,6 +17703,7 @@ export default [
       SPS: 20,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17022,6 +17723,7 @@ export default [
       DET: 27,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17041,6 +17743,7 @@ export default [
       DET: 39,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17060,6 +17763,7 @@ export default [
       DET: 27,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17078,6 +17782,7 @@ export default [
       CRT: 7,
       DET: 11,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17096,6 +17801,7 @@ export default [
       PIE: 11,
       SPS: 7,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17890,6 +18596,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -17998,6 +18705,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -18106,6 +18814,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -18126,6 +18835,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -18234,6 +18944,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -18254,6 +18965,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -18357,6 +19069,7 @@ export default [
       CRT: 39,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -18376,6 +19089,7 @@ export default [
       DET: 39,
       MDMG: 62,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -18395,6 +19109,7 @@ export default [
       SPS: 27,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -18414,6 +19129,7 @@ export default [
       SPS: 27,
       MDMG: 62,
     },
+    unique: true,
     source: '大型任务/邂逅之章',
   },
   {
@@ -18690,6 +19406,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -18709,6 +19426,7 @@ export default [
       DET: 27,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -18727,6 +19445,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18746,6 +19465,7 @@ export default [
       TEN: 39,
       DHT: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18765,6 +19485,7 @@ export default [
       DHT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18784,6 +19505,7 @@ export default [
       TEN: 39,
       CRT: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18803,6 +19525,7 @@ export default [
       DHT: 18,
       DET: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18822,6 +19545,7 @@ export default [
       TEN: 17,
       DET: 9,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18841,6 +19565,7 @@ export default [
       DHT: 19,
       SKS: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18860,6 +19585,7 @@ export default [
       DHT: 13,
       CRT: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18879,6 +19605,7 @@ export default [
       TEN: 19,
       SKS: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18898,6 +19625,7 @@ export default [
       TEN: 13,
       DHT: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18917,6 +19645,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18936,6 +19665,7 @@ export default [
       DHT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18955,6 +19685,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18974,6 +19705,7 @@ export default [
       CRT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -18993,6 +19725,7 @@ export default [
       DHT: 25,
       DET: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19012,6 +19745,7 @@ export default [
       DHT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19032,6 +19766,7 @@ export default [
       CRT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19052,6 +19787,7 @@ export default [
       CRT: 39,
       DET: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19072,6 +19808,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19092,6 +19829,7 @@ export default [
       DHT: 39,
       DET: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19112,6 +19850,7 @@ export default [
       DET: 18,
       SKS: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19132,6 +19871,7 @@ export default [
       DHT: 12,
       DET: 12,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19151,6 +19891,7 @@ export default [
       DHT: 19,
       CRT: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19170,6 +19911,7 @@ export default [
       DHT: 13,
       CRT: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19189,6 +19931,7 @@ export default [
       DET: 13,
       SKS: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19208,6 +19951,7 @@ export default [
       DHT: 13,
       DET: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19227,6 +19971,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19246,6 +19991,7 @@ export default [
       CRT: 39,
       DET: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19265,6 +20011,7 @@ export default [
       DHT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19284,6 +20031,7 @@ export default [
       DET: 27,
       SKS: 39,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19303,6 +20051,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19322,6 +20071,7 @@ export default [
       CRT: 17,
       DET: 9,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19341,6 +20091,7 @@ export default [
       DHT: 19,
       CRT: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19360,6 +20111,7 @@ export default [
       DHT: 19,
       CRT: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19379,6 +20131,7 @@ export default [
       DHT: 13,
       DET: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19398,6 +20151,7 @@ export default [
       DHT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19418,6 +20172,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19438,6 +20193,7 @@ export default [
       DHT: 8,
       CRT: 27,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19458,6 +20214,7 @@ export default [
       DET: 18,
       SPS: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19478,6 +20235,7 @@ export default [
       DHT: 8,
       CRT: 39,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19498,6 +20256,7 @@ export default [
       CRT: 18,
       SPS: 25,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19518,6 +20277,7 @@ export default [
       DHT: 3,
       CRT: 12,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19538,6 +20298,7 @@ export default [
       DHT: 4,
       DET: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19558,6 +20319,7 @@ export default [
       DET: 19,
       SPS: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19578,6 +20340,7 @@ export default [
       DHT: 4,
       SPS: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19598,6 +20361,7 @@ export default [
       DHT: 4,
       DET: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19617,6 +20381,7 @@ export default [
       CRT: 25,
       SPS: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19636,6 +20401,7 @@ export default [
       CRT: 27,
       DET: 39,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19655,6 +20421,7 @@ export default [
       CRT: 25,
       SPS: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19674,6 +20441,7 @@ export default [
       DHT: 27,
       DET: 39,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19693,6 +20461,7 @@ export default [
       CRT: 25,
       SPS: 18,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19712,6 +20481,7 @@ export default [
       DHT: 17,
       CRT: 12,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19731,6 +20501,7 @@ export default [
       CRT: 13,
       DET: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19750,6 +20521,7 @@ export default [
       DHT: 13,
       DET: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19769,6 +20541,7 @@ export default [
       CRT: 13,
       SPS: 19,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19788,6 +20561,7 @@ export default [
       DHT: 19,
       CRT: 13,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19807,6 +20581,7 @@ export default [
       TEN: 8,
       DHT: 11,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19828,6 +20603,7 @@ export default [
       PDMG: 62,
       DLY: 2320,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19849,6 +20625,7 @@ export default [
       PDMG: 62,
       DLY: 2400,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19870,6 +20647,7 @@ export default [
       PDMG: 62,
       DLY: 3360,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19891,6 +20669,7 @@ export default [
       PDMG: 62,
       DLY: 2800,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19912,6 +20691,7 @@ export default [
       PDMG: 62,
       DLY: 3200,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19933,6 +20713,7 @@ export default [
       DET: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19953,6 +20734,7 @@ export default [
       SPS: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19973,6 +20755,7 @@ export default [
       DET: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -19994,6 +20777,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -20014,6 +20798,7 @@ export default [
       CRT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20033,6 +20818,7 @@ export default [
       CRT: 27,
       DET: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20052,6 +20838,7 @@ export default [
       DET: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20071,6 +20858,7 @@ export default [
       CRT: 39,
       DET: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20090,6 +20878,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20108,6 +20897,7 @@ export default [
       CRT: 12,
       DET: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20127,6 +20917,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20146,6 +20937,7 @@ export default [
       CRT: 27,
       SKS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20165,6 +20957,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20184,6 +20977,7 @@ export default [
       CRT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20203,6 +20997,7 @@ export default [
       CRT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20221,6 +21016,7 @@ export default [
       DET: 9,
       SKS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20240,6 +21036,7 @@ export default [
       DET: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20259,6 +21056,7 @@ export default [
       CRT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20278,6 +21076,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20297,6 +21096,7 @@ export default [
       DET: 27,
       SKS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20316,6 +21116,7 @@ export default [
       DET: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20334,6 +21135,7 @@ export default [
       CRT: 17,
       DET: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20353,6 +21155,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20372,6 +21175,7 @@ export default [
       DET: 39,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20391,6 +21195,7 @@ export default [
       CRT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20410,6 +21215,7 @@ export default [
       DET: 27,
       SKS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20429,6 +21235,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20447,6 +21254,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20466,6 +21274,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20485,6 +21294,7 @@ export default [
       CRT: 27,
       SKS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20504,6 +21314,7 @@ export default [
       CRT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20523,6 +21334,7 @@ export default [
       CRT: 27,
       DET: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20542,6 +21354,7 @@ export default [
       DET: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20560,6 +21373,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20579,6 +21393,7 @@ export default [
       DET: 18,
       SPS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20598,6 +21413,7 @@ export default [
       PIE: 27,
       DET: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20617,6 +21433,7 @@ export default [
       CRT: 25,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20636,6 +21453,7 @@ export default [
       PIE: 27,
       SPS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20655,6 +21473,7 @@ export default [
       PIE: 18,
       SPS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20673,6 +21492,7 @@ export default [
       PIE: 9,
       DET: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20692,6 +21512,7 @@ export default [
       DET: 25,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20711,6 +21532,7 @@ export default [
       CRT: 39,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20730,6 +21552,7 @@ export default [
       CRT: 18,
       SPS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20749,6 +21572,7 @@ export default [
       CRT: 27,
       DET: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20768,6 +21592,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20786,6 +21611,7 @@ export default [
       DET: 9,
       SPS: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20805,6 +21631,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20824,6 +21651,7 @@ export default [
       DET: 27,
       SPS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20843,6 +21671,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20862,6 +21691,7 @@ export default [
       DET: 39,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20881,6 +21711,7 @@ export default [
       DET: 18,
       SPS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20899,6 +21730,7 @@ export default [
       DET: 12,
       SPS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20918,6 +21750,7 @@ export default [
       PIE: 18,
       SPS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20937,6 +21770,7 @@ export default [
       PIE: 27,
       CRT: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20956,6 +21790,7 @@ export default [
       PIE: 18,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20975,6 +21810,7 @@ export default [
       DET: 27,
       SPS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -20994,6 +21830,7 @@ export default [
       DET: 25,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21012,6 +21849,7 @@ export default [
       CRT: 17,
       DET: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21030,6 +21868,7 @@ export default [
       CRT: 19,
       DET: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21048,6 +21887,7 @@ export default [
       CRT: 19,
       DET: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21066,6 +21906,7 @@ export default [
       CRT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21084,6 +21925,7 @@ export default [
       CRT: 13,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21102,6 +21944,7 @@ export default [
       DET: 19,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21120,6 +21963,7 @@ export default [
       DET: 19,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21138,6 +21982,7 @@ export default [
       CRT: 19,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21156,6 +22001,7 @@ export default [
       CRT: 19,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21174,6 +22020,7 @@ export default [
       DET: 19,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21192,6 +22039,7 @@ export default [
       DET: 13,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21210,6 +22058,7 @@ export default [
       CRT: 13,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21228,6 +22077,7 @@ export default [
       CRT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21246,6 +22096,7 @@ export default [
       PIE: 13,
       SPS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21264,6 +22115,7 @@ export default [
       CRT: 13,
       SPS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21282,6 +22134,7 @@ export default [
       CRT: 13,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21300,6 +22153,7 @@ export default [
       CRT: 19,
       SPS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21318,6 +22172,7 @@ export default [
       CRT: 19,
       SPS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21336,6 +22191,7 @@ export default [
       DET: 19,
       SPS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21354,6 +22210,7 @@ export default [
       DET: 13,
       SPS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21372,6 +22229,7 @@ export default [
       DET: 13,
       SPS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21390,6 +22248,7 @@ export default [
       CRT: 8,
       DET: 11,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21411,6 +22270,7 @@ export default [
       PDMG: 62,
       DLY: 2240,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21432,6 +22292,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21453,6 +22314,7 @@ export default [
       PDMG: 62,
       DLY: 3280,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21474,6 +22336,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21495,6 +22358,7 @@ export default [
       PDMG: 62,
       DLY: 3280,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21515,6 +22379,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21535,6 +22400,7 @@ export default [
       SPS: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21555,6 +22421,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21575,6 +22442,7 @@ export default [
       DET: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -21593,6 +22461,7 @@ export default [
       TEN: 19,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/莫古力',
   },
   {
@@ -21611,6 +22480,7 @@ export default [
       DHT: 19,
       DET: 13,
     },
+    unique: true,
     source: '歼殛战/莫古力',
   },
   {
@@ -21629,6 +22499,7 @@ export default [
       CRT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '歼殛战/莫古力',
   },
   {
@@ -21647,6 +22518,7 @@ export default [
       DHT: 13,
       DET: 19,
     },
+    unique: true,
     source: '歼殛战/莫古力',
   },
   {
@@ -21666,6 +22538,7 @@ export default [
       DHT: 4,
       DET: 19,
     },
+    unique: true,
     source: '歼殛战/莫古力',
   },
   {
@@ -21686,6 +22559,7 @@ export default [
       PDMG: 62,
       DLY: 2080,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21706,6 +22580,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21726,6 +22601,7 @@ export default [
       PDMG: 62,
       DLY: 3200,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21746,6 +22622,7 @@ export default [
       PDMG: 62,
       DLY: 2880,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21766,6 +22643,7 @@ export default [
       PDMG: 62,
       DLY: 2800,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21786,6 +22664,7 @@ export default [
       SPS: 20,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21805,6 +22684,7 @@ export default [
       DET: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21824,6 +22704,7 @@ export default [
       DET: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21844,6 +22725,7 @@ export default [
       DET: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21862,6 +22744,7 @@ export default [
       CRT: 8,
       DET: 11,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21881,6 +22764,7 @@ export default [
       DHT: 2,
       SPS: 8,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -21901,6 +22785,7 @@ export default [
       PDMG: 61,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -21921,6 +22806,7 @@ export default [
       PDMG: 61,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -21941,6 +22827,7 @@ export default [
       PDMG: 61,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -21961,6 +22848,7 @@ export default [
       PDMG: 61,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -21981,6 +22869,7 @@ export default [
       PDMG: 61,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22000,6 +22889,7 @@ export default [
       SPS: 26,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22019,6 +22909,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22038,6 +22929,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22057,6 +22949,7 @@ export default [
       SPS: 37,
       MDMG: 61,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22075,6 +22968,7 @@ export default [
       TEN: 11,
       SKS: 8,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22095,6 +22989,7 @@ export default [
       PDMG: 62,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22115,6 +23010,7 @@ export default [
       PDMG: 62,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22135,6 +23031,7 @@ export default [
       PDMG: 62,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22155,6 +23052,7 @@ export default [
       PDMG: 62,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22175,6 +23073,7 @@ export default [
       PDMG: 62,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22195,6 +23094,7 @@ export default [
       SPS: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22214,6 +23114,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22233,6 +23134,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22253,6 +23155,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22271,6 +23174,7 @@ export default [
       TEN: 11,
       SKS: 8,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -22289,6 +23193,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22307,6 +23212,7 @@ export default [
       DET: 39,
       SKS: 27,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22325,6 +23231,7 @@ export default [
       TEN: 25,
       DHT: 18,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22343,6 +23250,7 @@ export default [
       TEN: 27,
       SKS: 39,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22361,6 +23269,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22379,6 +23288,7 @@ export default [
       DHT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22397,6 +23307,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22415,6 +23326,7 @@ export default [
       DHT: 27,
       DET: 39,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22433,6 +23345,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22451,6 +23364,7 @@ export default [
       DHT: 27,
       DET: 39,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22469,6 +23383,7 @@ export default [
       CRT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22487,6 +23402,7 @@ export default [
       DHT: 12,
       DET: 12,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22506,6 +23422,7 @@ export default [
       DET: 18,
       SKS: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22525,6 +23442,7 @@ export default [
       DHT: 39,
       DET: 27,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22544,6 +23462,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22563,6 +23482,7 @@ export default [
       DHT: 27,
       SKS: 39,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22582,6 +23502,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22601,6 +23522,7 @@ export default [
       CRT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22619,6 +23541,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22637,6 +23560,7 @@ export default [
       DHT: 39,
       CRT: 27,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22655,6 +23579,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22673,6 +23598,7 @@ export default [
       DHT: 39,
       DET: 27,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22691,6 +23617,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22709,6 +23636,7 @@ export default [
       DHT: 17,
       DET: 9,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22728,6 +23656,7 @@ export default [
       DHT: 5,
       CRT: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22747,6 +23676,7 @@ export default [
       DET: 27,
       SPS: 39,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22766,6 +23696,7 @@ export default [
       DHT: 5,
       CRT: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22785,6 +23716,7 @@ export default [
       DHT: 8,
       DET: 27,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22804,6 +23736,7 @@ export default [
       DHT: 5,
       CRT: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22823,6 +23756,7 @@ export default [
       CRT: 12,
       SPS: 17,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22841,6 +23775,7 @@ export default [
       DET: 18,
       SPS: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22859,6 +23794,7 @@ export default [
       DHT: 27,
       CRT: 39,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22877,6 +23813,7 @@ export default [
       DET: 18,
       SPS: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22895,6 +23832,7 @@ export default [
       DHT: 39,
       SPS: 27,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22913,6 +23851,7 @@ export default [
       DHT: 18,
       DET: 25,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22931,6 +23870,7 @@ export default [
       CRT: 17,
       DET: 9,
     },
+    unique: true,
     source: '团队任务/希尔科斯塔',
   },
   {
@@ -22951,6 +23891,7 @@ export default [
       PDMG: 62,
       DLY: 1920,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -22971,6 +23912,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -22991,6 +23933,7 @@ export default [
       PDMG: 62,
       DLY: 3280,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23011,6 +23954,7 @@ export default [
       PDMG: 62,
       DLY: 2800,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23031,6 +23975,7 @@ export default [
       PDMG: 62,
       DLY: 2800,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23051,6 +23996,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23070,6 +24016,7 @@ export default [
       DET: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23089,6 +24036,7 @@ export default [
       SPS: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23109,6 +24057,7 @@ export default [
       SPS: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23127,6 +24076,7 @@ export default [
       DET: 8,
       SKS: 11,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23147,6 +24097,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -23167,6 +24118,7 @@ export default [
       PDMG: 62,
       DLY: 2400,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -23188,6 +24140,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -23208,6 +24161,7 @@ export default [
       PDMG: 62,
       DLY: 2560,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -23229,6 +24183,7 @@ export default [
       PDMG: 61,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -23249,6 +24204,7 @@ export default [
       PDMG: 62,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -23268,6 +24224,7 @@ export default [
       CRT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -23287,6 +24244,7 @@ export default [
       DET: 27,
       SKS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -23306,6 +24264,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -23325,6 +24284,7 @@ export default [
       DET: 39,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -23344,6 +24304,7 @@ export default [
       CRT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -23362,6 +24323,7 @@ export default [
       DET: 12,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -23380,6 +24342,7 @@ export default [
       TEN: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23398,6 +24361,7 @@ export default [
       TEN: 27,
       DET: 39,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23416,6 +24380,7 @@ export default [
       DHT: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23434,6 +24399,7 @@ export default [
       CRT: 39,
       DET: 27,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23452,6 +24418,7 @@ export default [
       TEN: 25,
       DET: 18,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23470,6 +24437,7 @@ export default [
       TEN: 12,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23488,6 +24456,7 @@ export default [
       DHT: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23506,6 +24475,7 @@ export default [
       CRT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23524,6 +24494,7 @@ export default [
       DHT: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23542,6 +24513,7 @@ export default [
       DHT: 39,
       CRT: 27,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23560,6 +24532,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23578,6 +24551,7 @@ export default [
       CRT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23596,6 +24570,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23614,6 +24589,7 @@ export default [
       DHT: 27,
       SKS: 39,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23632,6 +24608,7 @@ export default [
       CRT: 25,
       DET: 18,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23650,6 +24627,7 @@ export default [
       CRT: 27,
       DET: 39,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23668,6 +24646,7 @@ export default [
       DHT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23686,6 +24665,7 @@ export default [
       DHT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23704,6 +24684,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23722,6 +24703,7 @@ export default [
       DHT: 27,
       SKS: 39,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23740,6 +24722,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23758,6 +24741,7 @@ export default [
       DHT: 27,
       SKS: 39,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23776,6 +24760,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23794,6 +24779,7 @@ export default [
       DHT: 12,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23812,6 +24798,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23830,6 +24817,7 @@ export default [
       DHT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23848,6 +24836,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23866,6 +24855,7 @@ export default [
       CRT: 39,
       DET: 27,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23884,6 +24874,7 @@ export default [
       DHT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23902,6 +24893,7 @@ export default [
       DHT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23921,6 +24913,7 @@ export default [
       DHT: 5,
       DET: 18,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23940,6 +24933,7 @@ export default [
       CRT: 39,
       SPS: 27,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23959,6 +24953,7 @@ export default [
       DHT: 5,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23978,6 +24973,7 @@ export default [
       CRT: 27,
       DET: 39,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -23997,6 +24993,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24016,6 +25013,7 @@ export default [
       DET: 9,
       SPS: 17,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24034,6 +25032,7 @@ export default [
       DHT: 18,
       SPS: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24052,6 +25051,7 @@ export default [
       DHT: 39,
       DET: 27,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24070,6 +25070,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24088,6 +25089,7 @@ export default [
       DHT: 27,
       CRT: 39,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24106,6 +25108,7 @@ export default [
       DHT: 18,
       SPS: 25,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24124,6 +25127,7 @@ export default [
       DHT: 12,
       DET: 12,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24142,6 +25146,7 @@ export default [
       TEN: 19,
       DHT: 13,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24160,6 +25165,7 @@ export default [
       TEN: 13,
       DET: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24178,6 +25184,7 @@ export default [
       TEN: 13,
       DET: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24196,6 +25203,7 @@ export default [
       DHT: 13,
       CRT: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24214,6 +25222,7 @@ export default [
       DHT: 19,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24232,6 +25241,7 @@ export default [
       DHT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24250,6 +25260,7 @@ export default [
       DHT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24268,6 +25279,7 @@ export default [
       DET: 19,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24286,6 +25298,7 @@ export default [
       DET: 19,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24304,6 +25317,7 @@ export default [
       DHT: 19,
       DET: 13,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24322,6 +25336,7 @@ export default [
       CRT: 19,
       DET: 13,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24340,6 +25355,7 @@ export default [
       CRT: 13,
       DET: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24359,6 +25375,7 @@ export default [
       CRT: 13,
       SPS: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24378,6 +25395,7 @@ export default [
       DHT: 4,
       SPS: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24397,6 +25415,7 @@ export default [
       DHT: 4,
       CRT: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24416,6 +25435,7 @@ export default [
       CRT: 13,
       DET: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24434,6 +25454,7 @@ export default [
       DHT: 13,
       CRT: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24452,6 +25473,7 @@ export default [
       DHT: 13,
       CRT: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24470,6 +25492,7 @@ export default [
       DHT: 13,
       SPS: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24488,6 +25511,7 @@ export default [
       CRT: 13,
       DET: 19,
     },
+    unique: true,
     source: '迷宫挑战/密约之塔、放浪神古神殿、无限城古堡',
   },
   {
@@ -24509,6 +25533,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -24529,6 +25554,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -24549,6 +25575,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -24569,6 +25596,7 @@ export default [
       PDMG: 62,
       DLY: 2960,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -24591,6 +25619,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -24611,6 +25640,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -24631,6 +25661,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -24651,6 +25682,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -24672,6 +25704,7 @@ export default [
       DET: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -24692,6 +25725,7 @@ export default [
       CRT: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -24712,6 +25746,7 @@ export default [
       DET: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -24732,6 +25767,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '点数/战记→已废弃',
     obsolete: true,
   },
@@ -25123,6 +26159,7 @@ export default [
       CRT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25142,6 +26179,7 @@ export default [
       CRT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25161,6 +26199,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25180,6 +26219,7 @@ export default [
       DET: 39,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25199,6 +26239,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25217,6 +26258,7 @@ export default [
       CRT: 17,
       SKS: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25236,6 +26278,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25255,6 +26298,7 @@ export default [
       CRT: 27,
       DET: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25274,6 +26318,7 @@ export default [
       CRT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25293,6 +26338,7 @@ export default [
       CRT: 39,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25312,6 +26358,7 @@ export default [
       DET: 25,
       SKS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25330,6 +26377,7 @@ export default [
       CRT: 12,
       DET: 12,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25349,6 +26397,7 @@ export default [
       PIE: 18,
       SPS: 25,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25368,6 +26417,7 @@ export default [
       PIE: 39,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25387,6 +26437,7 @@ export default [
       CRT: 25,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25406,6 +26457,7 @@ export default [
       DET: 27,
       SPS: 39,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25425,6 +26477,7 @@ export default [
       CRT: 25,
       SPS: 18,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25443,6 +26496,7 @@ export default [
       PIE: 9,
       CRT: 17,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -25463,6 +26517,7 @@ export default [
       SPS: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -25482,6 +26537,7 @@ export default [
       INT: 20,
       MND: 20,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -25501,6 +26557,7 @@ export default [
       INT: 32,
       MND: 32,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -25520,6 +26577,7 @@ export default [
       INT: 20,
       MND: 20,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -25539,6 +26597,7 @@ export default [
       INT: 32,
       MND: 32,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -25558,6 +26617,7 @@ export default [
       INT: 20,
       MND: 20,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -25577,6 +26637,7 @@ export default [
       INT: 32,
       MND: 32,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -25597,6 +26658,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -25616,6 +26678,7 @@ export default [
       DET: 28,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/水神',
   },
   {
@@ -25636,6 +26699,7 @@ export default [
       PDMG: 62,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -25655,6 +26719,7 @@ export default [
       SPS: 40,
       MDMG: 62,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -25675,6 +26740,7 @@ export default [
       PDMG: 62,
       DLY: 2240,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -25698,6 +26764,7 @@ export default [
       DHT: 11,
       DET: 8,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -25721,6 +26788,7 @@ export default [
       DHT: 25,
       DET: 18,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -25744,6 +26812,7 @@ export default [
       DHT: 27,
       DET: 39,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -25767,6 +26836,7 @@ export default [
       DHT: 25,
       DET: 18,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -25790,6 +26860,7 @@ export default [
       DHT: 39,
       DET: 27,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -25813,6 +26884,7 @@ export default [
       DHT: 18,
       DET: 25,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -25836,6 +26908,7 @@ export default [
       DHT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25854,6 +26927,7 @@ export default [
       TEN: 42,
       CRT: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25872,6 +26946,7 @@ export default [
       TEN: 19,
       CRT: 27,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25890,6 +26965,7 @@ export default [
       DHT: 42,
       DET: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25908,6 +26984,7 @@ export default [
       TEN: 19,
       DHT: 27,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25926,6 +27003,7 @@ export default [
       DHT: 19,
       CRT: 13,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25944,6 +27022,7 @@ export default [
       TEN: 21,
       DHT: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25962,6 +27041,7 @@ export default [
       TEN: 21,
       SKS: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25980,6 +27060,7 @@ export default [
       DHT: 15,
       DET: 21,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -25998,6 +27079,7 @@ export default [
       TEN: 15,
       DET: 21,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26016,6 +27098,7 @@ export default [
       DHT: 27,
       CRT: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26034,6 +27117,7 @@ export default [
       DET: 29,
       SKS: 42,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26052,6 +27136,7 @@ export default [
       DHT: 27,
       CRT: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26070,6 +27155,7 @@ export default [
       DHT: 29,
       SKS: 42,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26088,6 +27174,7 @@ export default [
       DET: 27,
       SKS: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26106,6 +27193,7 @@ export default [
       CRT: 19,
       DET: 9,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26125,6 +27213,7 @@ export default [
       DHT: 19,
       DET: 27,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26144,6 +27233,7 @@ export default [
       CRT: 42,
       SKS: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26163,6 +27253,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26182,6 +27273,7 @@ export default [
       DET: 42,
       SKS: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26201,6 +27293,7 @@ export default [
       CRT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26220,6 +27313,7 @@ export default [
       DHT: 19,
       CRT: 13,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26238,6 +27332,7 @@ export default [
       CRT: 15,
       DET: 21,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26256,6 +27351,7 @@ export default [
       DHT: 21,
       DET: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26274,6 +27370,7 @@ export default [
       DHT: 15,
       CRT: 21,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26292,6 +27389,7 @@ export default [
       DHT: 21,
       SKS: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26310,6 +27408,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26328,6 +27427,7 @@ export default [
       CRT: 42,
       SKS: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26346,6 +27446,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26364,6 +27465,7 @@ export default [
       CRT: 42,
       SKS: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26382,6 +27484,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26400,6 +27503,7 @@ export default [
       CRT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26418,6 +27522,7 @@ export default [
       CRT: 15,
       SKS: 21,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26436,6 +27541,7 @@ export default [
       DHT: 15,
       SKS: 21,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26454,6 +27560,7 @@ export default [
       CRT: 21,
       DET: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26472,6 +27579,7 @@ export default [
       DHT: 21,
       DET: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26491,6 +27599,7 @@ export default [
       DHT: 5,
       SPS: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26510,6 +27619,7 @@ export default [
       DHT: 8,
       DET: 42,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26529,6 +27639,7 @@ export default [
       DHT: 5,
       SPS: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26548,6 +27659,7 @@ export default [
       CRT: 42,
       SPS: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26567,6 +27679,7 @@ export default [
       DHT: 5,
       DET: 27,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26586,6 +27699,7 @@ export default [
       DHT: 4,
       DET: 9,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26605,6 +27719,7 @@ export default [
       CRT: 21,
       SPS: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26624,6 +27739,7 @@ export default [
       DHT: 4,
       CRT: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26643,6 +27759,7 @@ export default [
       DET: 15,
       SPS: 21,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26662,6 +27779,7 @@ export default [
       DHT: 4,
       SPS: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26680,6 +27798,7 @@ export default [
       DHT: 27,
       CRT: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26698,6 +27817,7 @@ export default [
       DET: 42,
       SPS: 29,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26716,6 +27836,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26734,6 +27855,7 @@ export default [
       CRT: 29,
       SPS: 42,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26752,6 +27874,7 @@ export default [
       DHT: 27,
       CRT: 19,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26770,6 +27893,7 @@ export default [
       DET: 13,
       SPS: 13,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26788,6 +27912,7 @@ export default [
       DHT: 21,
       CRT: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26806,6 +27931,7 @@ export default [
       CRT: 21,
       DET: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26824,6 +27950,7 @@ export default [
       DHT: 21,
       SPS: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26842,6 +27969,7 @@ export default [
       DHT: 21,
       SPS: 15,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -26860,6 +27988,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -26878,6 +28007,7 @@ export default [
       TEN: 42,
       DHT: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -26896,6 +28026,7 @@ export default [
       DHT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -26914,6 +28045,7 @@ export default [
       TEN: 42,
       CRT: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -26932,6 +28064,7 @@ export default [
       DHT: 19,
       DET: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -26950,6 +28083,7 @@ export default [
       TEN: 19,
       DET: 9,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -26968,6 +28102,7 @@ export default [
       DHT: 21,
       SKS: 15,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -26986,6 +28121,7 @@ export default [
       DHT: 15,
       CRT: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27004,6 +28140,7 @@ export default [
       TEN: 21,
       SKS: 15,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27040,6 +28177,7 @@ export default [
       DHT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27058,6 +28196,7 @@ export default [
       DHT: 42,
       SKS: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27076,6 +28215,7 @@ export default [
       CRT: 27,
       DET: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27094,6 +28234,7 @@ export default [
       CRT: 42,
       SKS: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27112,6 +28253,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27130,6 +28272,7 @@ export default [
       DHT: 13,
       SKS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27149,6 +28292,7 @@ export default [
       CRT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27168,6 +28312,7 @@ export default [
       CRT: 42,
       DET: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27187,6 +28332,7 @@ export default [
       DET: 27,
       SKS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27206,6 +28352,7 @@ export default [
       DHT: 42,
       DET: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27225,6 +28372,7 @@ export default [
       DET: 19,
       SKS: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27244,6 +28392,7 @@ export default [
       DHT: 13,
       DET: 13,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27262,6 +28411,7 @@ export default [
       DHT: 21,
       CRT: 15,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27280,6 +28430,7 @@ export default [
       DHT: 15,
       CRT: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27298,6 +28449,7 @@ export default [
       DET: 15,
       SKS: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27334,6 +28486,7 @@ export default [
       DHT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27352,6 +28505,7 @@ export default [
       CRT: 42,
       DET: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27370,6 +28524,7 @@ export default [
       DHT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27388,6 +28543,7 @@ export default [
       DET: 29,
       SKS: 42,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27406,6 +28562,7 @@ export default [
       DHT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27424,6 +28581,7 @@ export default [
       CRT: 19,
       DET: 9,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27442,6 +28600,7 @@ export default [
       DHT: 21,
       CRT: 15,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27460,6 +28619,7 @@ export default [
       DHT: 21,
       CRT: 15,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27478,6 +28638,7 @@ export default [
       DHT: 15,
       DET: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27515,6 +28676,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27534,6 +28696,7 @@ export default [
       DHT: 8,
       CRT: 29,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27553,6 +28716,7 @@ export default [
       DET: 19,
       SPS: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27572,6 +28736,7 @@ export default [
       DHT: 8,
       CRT: 42,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27591,6 +28756,7 @@ export default [
       CRT: 19,
       SPS: 27,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27610,6 +28776,7 @@ export default [
       DHT: 4,
       CRT: 13,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27629,6 +28796,7 @@ export default [
       DHT: 4,
       DET: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27648,6 +28816,7 @@ export default [
       DET: 21,
       SPS: 15,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27667,6 +28836,7 @@ export default [
       DHT: 4,
       SPS: 15,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27704,6 +28874,7 @@ export default [
       CRT: 27,
       SPS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27722,6 +28893,7 @@ export default [
       CRT: 29,
       DET: 42,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27740,6 +28912,7 @@ export default [
       CRT: 27,
       SPS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27758,6 +28931,7 @@ export default [
       DHT: 29,
       DET: 42,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27776,6 +28950,7 @@ export default [
       CRT: 27,
       SPS: 19,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27794,6 +28969,7 @@ export default [
       DHT: 19,
       CRT: 13,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27812,6 +28988,7 @@ export default [
       CRT: 15,
       DET: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27830,6 +29007,7 @@ export default [
       DHT: 15,
       DET: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27848,6 +29026,7 @@ export default [
       CRT: 15,
       SPS: 21,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27884,6 +29063,7 @@ export default [
       TEN: 9,
       DHT: 13,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27904,6 +29084,7 @@ export default [
       PDMG: 63,
       DLY: 2320,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27924,6 +29105,7 @@ export default [
       PDMG: 63,
       DLY: 2400,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27944,6 +29126,7 @@ export default [
       PDMG: 63,
       DLY: 3360,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27964,6 +29147,7 @@ export default [
       PDMG: 63,
       DLY: 2800,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -27984,6 +29168,7 @@ export default [
       PDMG: 63,
       DLY: 3200,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -28004,6 +29189,7 @@ export default [
       DET: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -28023,6 +29209,7 @@ export default [
       SPS: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -28042,6 +29229,7 @@ export default [
       DET: 44,
       MDMG: 63,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -28062,6 +29250,7 @@ export default [
       SPS: 44,
       MDMG: 63,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -28080,6 +29269,7 @@ export default [
       PDMG: 63,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28099,6 +29289,7 @@ export default [
       PDMG: 63,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28118,6 +29309,7 @@ export default [
       PDMG: 63,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28137,6 +29329,7 @@ export default [
       PDMG: 63,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28156,6 +29349,7 @@ export default [
       PDMG: 63,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28175,6 +29369,7 @@ export default [
       DHT: 9,
       MDMG: 63,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -28192,6 +29387,7 @@ export default [
       INT: 42,
       MDMG: 63,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28210,6 +29406,7 @@ export default [
       INT: 42,
       MDMG: 63,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28229,6 +29426,7 @@ export default [
       DHT: 9,
       MDMG: 63,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -28245,6 +29443,7 @@ export default [
       STR: 12,
       VIT: 12,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -28264,6 +29463,7 @@ export default [
       DHT: 15,
       CRT: 21,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -28282,6 +29482,7 @@ export default [
       CRT: 21,
       DET: 15,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -28300,6 +29501,7 @@ export default [
       CRT: 21,
       SKS: 15,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -28319,6 +29521,7 @@ export default [
       CRT: 15,
       DET: 21,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -28337,6 +29540,7 @@ export default [
       CRT: 21,
       DET: 15,
     },
+    unique: true,
     source: '歼殛战/雷神',
   },
   {
@@ -28355,6 +29559,7 @@ export default [
       TEN: 13,
       CRT: 9,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28375,6 +29580,7 @@ export default [
       PDMG: 63,
       DLY: 2000,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28395,6 +29601,7 @@ export default [
       PDMG: 63,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28415,6 +29622,7 @@ export default [
       PDMG: 63,
       DLY: 3200,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28435,6 +29643,7 @@ export default [
       PDMG: 63,
       DLY: 2880,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28455,6 +29664,7 @@ export default [
       PDMG: 63,
       DLY: 2880,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28475,6 +29685,7 @@ export default [
       PDMG: 63,
       DLY: 2320,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28495,6 +29706,7 @@ export default [
       CRT: 44,
       MDMG: 63,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28514,6 +29726,7 @@ export default [
       DET: 44,
       MDMG: 63,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28533,6 +29746,7 @@ export default [
       CRT: 44,
       MDMG: 63,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -28553,6 +29767,7 @@ export default [
       DET: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -29914,6 +31129,7 @@ export default [
       CRT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -29933,6 +31149,7 @@ export default [
       DET: 29,
       SKS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -29952,6 +31169,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -29971,6 +31189,7 @@ export default [
       CRT: 42,
       SKS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -29990,6 +31209,7 @@ export default [
       CRT: 27,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30008,6 +31228,7 @@ export default [
       DET: 13,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30027,6 +31248,7 @@ export default [
       DHT: 27,
       CRT: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30046,6 +31268,7 @@ export default [
       DET: 42,
       SKS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30065,6 +31288,7 @@ export default [
       CRT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30084,6 +31308,7 @@ export default [
       CRT: 29,
       SKS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30103,6 +31328,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30121,6 +31347,7 @@ export default [
       DET: 9,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30140,6 +31367,7 @@ export default [
       DET: 19,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30159,6 +31387,7 @@ export default [
       CRT: 42,
       DET: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30178,6 +31407,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30197,6 +31427,7 @@ export default [
       DET: 29,
       SKS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30216,6 +31447,7 @@ export default [
       DHT: 27,
       CRT: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30234,6 +31466,7 @@ export default [
       CRT: 19,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30253,6 +31486,7 @@ export default [
       DET: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30272,6 +31506,7 @@ export default [
       CRT: 42,
       DET: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30291,6 +31526,7 @@ export default [
       DET: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30310,6 +31546,7 @@ export default [
       CRT: 42,
       DET: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30329,6 +31566,7 @@ export default [
       DHT: 27,
       CRT: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30347,6 +31585,7 @@ export default [
       DET: 13,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30366,6 +31605,7 @@ export default [
       CRT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30385,6 +31625,7 @@ export default [
       DET: 42,
       SKS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30404,6 +31645,7 @@ export default [
       CRT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30423,6 +31665,7 @@ export default [
       CRT: 29,
       DET: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30442,6 +31685,7 @@ export default [
       CRT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30460,6 +31704,7 @@ export default [
       DHT: 19,
       DET: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30479,6 +31724,7 @@ export default [
       DET: 19,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30498,6 +31744,7 @@ export default [
       DET: 29,
       SPS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30517,6 +31764,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30536,6 +31784,7 @@ export default [
       DET: 42,
       SPS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30555,6 +31804,7 @@ export default [
       CRT: 27,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30573,6 +31823,7 @@ export default [
       DET: 9,
       SPS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30592,6 +31843,7 @@ export default [
       DET: 19,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30611,6 +31863,7 @@ export default [
       CRT: 42,
       SPS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30630,6 +31883,7 @@ export default [
       DET: 19,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30649,6 +31903,7 @@ export default [
       CRT: 42,
       SPS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30668,6 +31923,7 @@ export default [
       DET: 19,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30686,6 +31942,7 @@ export default [
       CRT: 13,
       SPS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30705,6 +31962,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30724,6 +31982,7 @@ export default [
       CRT: 29,
       SPS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30743,6 +32002,7 @@ export default [
       DET: 19,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30762,6 +32022,7 @@ export default [
       CRT: 29,
       DET: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30781,6 +32042,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30799,6 +32061,7 @@ export default [
       CRT: 19,
       SPS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30818,6 +32081,7 @@ export default [
       CRT: 27,
       SPS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30837,6 +32101,7 @@ export default [
       CRT: 42,
       DET: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30856,6 +32121,7 @@ export default [
       CRT: 27,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30875,6 +32141,7 @@ export default [
       DET: 29,
       SPS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30894,6 +32161,7 @@ export default [
       CRT: 27,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30912,6 +32180,7 @@ export default [
       CRT: 19,
       DET: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30931,6 +32200,7 @@ export default [
       DHT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30950,6 +32220,7 @@ export default [
       DET: 29,
       SKS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30969,6 +32240,7 @@ export default [
       CRT: 27,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -30988,6 +32260,7 @@ export default [
       CRT: 42,
       SKS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31007,6 +32280,7 @@ export default [
       CRT: 19,
       DET: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31025,6 +32299,7 @@ export default [
       CRT: 13,
       DET: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31043,6 +32318,7 @@ export default [
       DET: 15,
       SKS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31061,6 +32337,7 @@ export default [
       CRT: 15,
       SKS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31079,6 +32356,7 @@ export default [
       CRT: 21,
       DET: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31097,6 +32375,7 @@ export default [
       CRT: 15,
       SKS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31115,6 +32394,7 @@ export default [
       DET: 15,
       SKS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31133,6 +32413,7 @@ export default [
       CRT: 15,
       SKS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31151,6 +32432,7 @@ export default [
       CRT: 15,
       DET: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31169,6 +32451,7 @@ export default [
       CRT: 21,
       SKS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31187,6 +32470,7 @@ export default [
       DHT: 15,
       DET: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31205,6 +32489,7 @@ export default [
       DET: 21,
       SKS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31223,6 +32508,7 @@ export default [
       CRT: 15,
       SKS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31241,6 +32527,7 @@ export default [
       CRT: 21,
       DET: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31259,6 +32546,7 @@ export default [
       DET: 15,
       SPS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31277,6 +32565,7 @@ export default [
       CRT: 15,
       DET: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31295,6 +32584,7 @@ export default [
       CRT: 21,
       DET: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31313,6 +32603,7 @@ export default [
       CRT: 21,
       SPS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31331,6 +32622,7 @@ export default [
       DET: 21,
       SPS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31349,6 +32641,7 @@ export default [
       CRT: 21,
       SPS: 15,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31367,6 +32660,7 @@ export default [
       CRT: 15,
       DET: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31385,6 +32679,7 @@ export default [
       CRT: 15,
       SPS: 21,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31403,6 +32698,7 @@ export default [
       DET: 13,
       SKS: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31424,6 +32720,7 @@ export default [
       PDMG: 63,
       DLY: 2240,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31445,6 +32742,7 @@ export default [
       PDMG: 63,
       DLY: 2560,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31466,6 +32764,7 @@ export default [
       PDMG: 63,
       DLY: 3280,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31487,6 +32786,7 @@ export default [
       PDMG: 63,
       DLY: 2960,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31508,6 +32808,7 @@ export default [
       PDMG: 63,
       DLY: 3280,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31529,6 +32830,7 @@ export default [
       PDMG: 63,
       DLY: 2560,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31549,6 +32851,7 @@ export default [
       SPS: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31569,6 +32872,7 @@ export default [
       DET: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31589,6 +32893,7 @@ export default [
       SPS: 44,
       MDMG: 63,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31609,6 +32914,7 @@ export default [
       SPS: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31629,6 +32935,7 @@ export default [
       PDMG: 63,
       DLY: 2560,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -31647,6 +32954,7 @@ export default [
       PDMG: 63,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -31810,6 +33118,7 @@ export default [
       PDMG: 63,
       DLY: 2960,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31830,6 +33139,7 @@ export default [
       PDMG: 63,
       DLY: 2960,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -31850,6 +33160,7 @@ export default [
       PDMG: 63,
       DLY: 2960,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -31893,6 +33204,7 @@ export default [
       PDMG: 63,
       DLY: 2640,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31913,6 +33225,7 @@ export default [
       PDMG: 63,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -31933,6 +33246,7 @@ export default [
       PDMG: 63,
       DLY: 2640,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -31975,6 +33289,7 @@ export default [
       SPS: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -31995,6 +33310,7 @@ export default [
       DET: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -32015,6 +33331,7 @@ export default [
       SPS: 44,
       MDMG: 63,
     },
+    unique: true,
     source: '点数强化/战记→同盟',
   },
   {
@@ -32248,6 +33565,7 @@ export default [
       CRT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32267,6 +33585,7 @@ export default [
       CRT: 42,
       DET: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32286,6 +33605,7 @@ export default [
       CRT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32305,6 +33625,7 @@ export default [
       CRT: 29,
       DET: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32324,6 +33645,7 @@ export default [
       DHT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32342,6 +33664,7 @@ export default [
       DET: 13,
       SKS: 13,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32361,6 +33684,7 @@ export default [
       CRT: 19,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32380,6 +33704,7 @@ export default [
       DET: 42,
       SKS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32399,6 +33724,7 @@ export default [
       CRT: 27,
       SKS: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32418,6 +33744,7 @@ export default [
       CRT: 29,
       DET: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32437,6 +33764,7 @@ export default [
       DET: 19,
       SKS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32455,6 +33783,7 @@ export default [
       DHT: 13,
       CRT: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32474,6 +33803,7 @@ export default [
       CRT: 19,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32493,6 +33823,7 @@ export default [
       DET: 42,
       SPS: 29,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32512,6 +33843,7 @@ export default [
       CRT: 19,
       SPS: 27,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32531,6 +33863,7 @@ export default [
       DET: 29,
       SPS: 42,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32550,6 +33883,7 @@ export default [
       CRT: 27,
       DET: 19,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32568,6 +33902,7 @@ export default [
       CRT: 19,
       DET: 9,
     },
+    unique: true,
     source: '狼印战绩',
   },
   {
@@ -32935,6 +34270,7 @@ export default [
       PDMG: 63,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -32954,6 +34290,7 @@ export default [
       SPS: 31,
       MDMG: 63,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -32974,6 +34311,7 @@ export default [
       PDMG: 63,
       DLY: 2240,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -32997,6 +34335,7 @@ export default [
       DHT: 13,
       DET: 9,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -33020,6 +34359,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -33043,6 +34383,7 @@ export default [
       DHT: 29,
       DET: 42,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -33066,6 +34407,7 @@ export default [
       DHT: 27,
       DET: 19,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -33089,6 +34431,7 @@ export default [
       DHT: 42,
       DET: 29,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -33112,6 +34455,7 @@ export default [
       DHT: 19,
       DET: 27,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -33135,6 +34479,7 @@ export default [
       TEN: 13,
       DET: 9,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33155,6 +34500,7 @@ export default [
       PDMG: 64,
       DLY: 2160,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33175,6 +34521,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33195,6 +34542,7 @@ export default [
       PDMG: 64,
       DLY: 3200,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33215,6 +34563,7 @@ export default [
       PDMG: 64,
       DLY: 2960,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33235,6 +34584,7 @@ export default [
       PDMG: 64,
       DLY: 3360,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33255,6 +34605,7 @@ export default [
       SPS: 46,
       MDMG: 64,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33274,6 +34625,7 @@ export default [
       SPS: 46,
       MDMG: 64,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33293,6 +34645,7 @@ export default [
       SPS: 32,
       MDMG: 64,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33313,6 +34666,7 @@ export default [
       CRT: 46,
       MDMG: 64,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33331,6 +34685,7 @@ export default [
       PDMG: 64,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33350,6 +34705,7 @@ export default [
       PDMG: 64,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33369,6 +34725,7 @@ export default [
       PDMG: 64,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33388,6 +34745,7 @@ export default [
       PDMG: 64,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33407,6 +34765,7 @@ export default [
       PDMG: 64,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33426,6 +34785,7 @@ export default [
       DHT: 9,
       MDMG: 64,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -33443,6 +34803,7 @@ export default [
       INT: 45,
       MDMG: 64,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33461,6 +34822,7 @@ export default [
       INT: 45,
       MDMG: 64,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33480,6 +34842,7 @@ export default [
       DHT: 9,
       MDMG: 64,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -33496,6 +34859,7 @@ export default [
       STR: 13,
       VIT: 13,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33517,6 +34881,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33535,6 +34900,7 @@ export default [
       PDMG: 64,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -33554,6 +34920,7 @@ export default [
       TEN: 13,
       CRT: 9,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33574,6 +34941,7 @@ export default [
       PDMG: 64,
       DLY: 2000,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33594,6 +34962,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33614,6 +34983,7 @@ export default [
       PDMG: 64,
       DLY: 3200,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33634,6 +35004,7 @@ export default [
       PDMG: 64,
       DLY: 2880,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33654,6 +35025,7 @@ export default [
       PDMG: 64,
       DLY: 2880,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33674,6 +35046,7 @@ export default [
       PDMG: 64,
       DLY: 2320,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33694,6 +35067,7 @@ export default [
       CRT: 46,
       MDMG: 64,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33713,6 +35087,7 @@ export default [
       DET: 46,
       MDMG: 64,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33732,6 +35107,7 @@ export default [
       CRT: 46,
       MDMG: 64,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33752,6 +35128,7 @@ export default [
       DET: 32,
       MDMG: 64,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33772,6 +35149,7 @@ export default [
       PDMG: 64,
       DLY: 2960,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33792,6 +35170,7 @@ export default [
       PDMG: 64,
       DLY: 2960,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33812,6 +35191,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33832,6 +35212,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -33852,6 +35233,7 @@ export default [
       DET: 32,
       MDMG: 64,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -33872,6 +35254,7 @@ export default [
       CRT: 46,
       MDMG: 64,
     },
+    unique: true,
     source: '大型任务/入侵之章',
   },
   {
@@ -35424,6 +36807,7 @@ export default [
       PDMG: 64,
       DLY: 2560,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -35444,6 +36828,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -35463,6 +36848,7 @@ export default [
       SPS: 32,
       MDMG: 64,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -35524,6 +36910,7 @@ export default [
       DHT: 20,
       CRT: 28,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35542,6 +36929,7 @@ export default [
       CRT: 31,
       DET: 44,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35560,6 +36948,7 @@ export default [
       CRT: 20,
       DET: 28,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35578,6 +36967,7 @@ export default [
       DET: 31,
       SKS: 44,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35596,6 +36986,7 @@ export default [
       DET: 28,
       SKS: 20,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35614,6 +37005,7 @@ export default [
       DHT: 28,
       DET: 20,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35632,6 +37024,7 @@ export default [
       DET: 44,
       SPS: 31,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35650,6 +37043,7 @@ export default [
       CRT: 20,
       SPS: 28,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35668,6 +37062,7 @@ export default [
       DHT: 31,
       CRT: 44,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35686,6 +37081,7 @@ export default [
       DHT: 20,
       CRT: 28,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -35704,6 +37100,7 @@ export default [
       DHT: 20,
       CRT: 29,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35723,6 +37120,7 @@ export default [
       TEN: 46,
       DHT: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35742,6 +37140,7 @@ export default [
       TEN: 29,
       DET: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35761,6 +37160,7 @@ export default [
       TEN: 32,
       DHT: 46,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35780,6 +37180,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35799,6 +37200,7 @@ export default [
       DHT: 20,
       CRT: 14,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35818,6 +37220,7 @@ export default [
       TEN: 16,
       DHT: 23,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35837,6 +37240,7 @@ export default [
       TEN: 23,
       DHT: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35856,6 +37260,7 @@ export default [
       TEN: 23,
       SKS: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35875,6 +37280,7 @@ export default [
       TEN: 23,
       DET: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35894,6 +37300,7 @@ export default [
       DHT: 29,
       CRT: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35913,6 +37320,7 @@ export default [
       DHT: 46,
       DET: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35932,6 +37340,7 @@ export default [
       CRT: 20,
       SKS: 29,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35951,6 +37360,7 @@ export default [
       CRT: 32,
       DET: 46,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35970,6 +37380,7 @@ export default [
       CRT: 29,
       DET: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -35989,6 +37400,7 @@ export default [
       DET: 14,
       SKS: 14,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36008,6 +37420,7 @@ export default [
       DHT: 29,
       CRT: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36027,6 +37440,7 @@ export default [
       CRT: 32,
       DET: 46,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36046,6 +37460,7 @@ export default [
       CRT: 29,
       SKS: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36065,6 +37480,7 @@ export default [
       DHT: 46,
       DET: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36084,6 +37500,7 @@ export default [
       CRT: 29,
       SKS: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36103,6 +37520,7 @@ export default [
       DHT: 20,
       DET: 10,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36122,6 +37540,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36141,6 +37560,7 @@ export default [
       DHT: 23,
       CRT: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36160,6 +37580,7 @@ export default [
       DHT: 16,
       SKS: 23,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36179,6 +37600,7 @@ export default [
       DHT: 23,
       CRT: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36198,6 +37620,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36217,6 +37640,7 @@ export default [
       DHT: 32,
       SKS: 46,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36236,6 +37660,7 @@ export default [
       CRT: 20,
       DET: 29,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36255,6 +37680,7 @@ export default [
       DHT: 46,
       SKS: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36274,6 +37700,7 @@ export default [
       DHT: 20,
       CRT: 29,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36293,6 +37720,7 @@ export default [
       CRT: 14,
       DET: 14,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36312,6 +37740,7 @@ export default [
       DHT: 23,
       SKS: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36331,6 +37760,7 @@ export default [
       DHT: 23,
       SKS: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36350,6 +37780,7 @@ export default [
       DHT: 16,
       DET: 23,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36369,6 +37800,7 @@ export default [
       DHT: 23,
       CRT: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36389,6 +37821,7 @@ export default [
       DHT: 6,
       CRT: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36409,6 +37842,7 @@ export default [
       DHT: 9,
       DET: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36429,6 +37863,7 @@ export default [
       DET: 20,
       SPS: 29,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36449,6 +37884,7 @@ export default [
       DET: 46,
       SPS: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36469,6 +37905,7 @@ export default [
       DHT: 6,
       CRT: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36489,6 +37926,7 @@ export default [
       DHT: 4,
       CRT: 14,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36509,6 +37947,7 @@ export default [
       CRT: 23,
       DET: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36529,6 +37968,7 @@ export default [
       DHT: 5,
       SPS: 23,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36549,6 +37989,7 @@ export default [
       DHT: 5,
       SPS: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36569,6 +38010,7 @@ export default [
       DHT: 5,
       DET: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36588,6 +38030,7 @@ export default [
       DET: 20,
       SPS: 29,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36607,6 +38050,7 @@ export default [
       CRT: 46,
       SPS: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36626,6 +38070,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36645,6 +38090,7 @@ export default [
       DHT: 46,
       DET: 32,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36664,6 +38110,7 @@ export default [
       DHT: 20,
       SPS: 29,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36683,6 +38130,7 @@ export default [
       DHT: 20,
       CRT: 14,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36702,6 +38150,7 @@ export default [
       DHT: 16,
       CRT: 23,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36721,6 +38170,7 @@ export default [
       DHT: 16,
       SPS: 23,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36740,6 +38190,7 @@ export default [
       DET: 23,
       SPS: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36759,6 +38210,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36778,6 +38230,7 @@ export default [
       TEN: 13,
       DHT: 9,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36799,6 +38252,7 @@ export default [
       PDMG: 64,
       DLY: 2000,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36820,6 +38274,7 @@ export default [
       PDMG: 64,
       DLY: 2320,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36841,6 +38296,7 @@ export default [
       PDMG: 64,
       DLY: 3280,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36862,6 +38318,7 @@ export default [
       PDMG: 64,
       DLY: 2960,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36883,6 +38340,7 @@ export default [
       PDMG: 64,
       DLY: 3040,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36904,6 +38362,7 @@ export default [
       PDMG: 64,
       DLY: 2560,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36925,6 +38384,7 @@ export default [
       CRT: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36945,6 +38405,7 @@ export default [
       CRT: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36965,6 +38426,7 @@ export default [
       SPS: 33,
       MDMG: 64,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -36986,6 +38448,7 @@ export default [
       SPS: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37005,6 +38468,7 @@ export default [
       CRT: 23,
       SKS: 16,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -37023,6 +38487,7 @@ export default [
       CRT: 16,
       DET: 23,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -37041,6 +38506,7 @@ export default [
       CRT: 16,
       SKS: 23,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -37060,6 +38526,7 @@ export default [
       DHT: 5,
       DET: 23,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -37078,6 +38545,7 @@ export default [
       CRT: 16,
       SPS: 23,
     },
+    unique: true,
     source: '歼殛战/冰神',
   },
   {
@@ -37096,6 +38564,7 @@ export default [
       DHT: 29,
       SKS: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37115,6 +38584,7 @@ export default [
       DHT: 32,
       DET: 46,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37134,6 +38604,7 @@ export default [
       CRT: 29,
       SKS: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37153,6 +38624,7 @@ export default [
       CRT: 32,
       DET: 46,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37172,6 +38644,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37191,6 +38664,7 @@ export default [
       CRT: 14,
       SKS: 20,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37210,6 +38684,7 @@ export default [
       DET: 29,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37228,6 +38703,7 @@ export default [
       CRT: 46,
       DET: 32,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37246,6 +38722,7 @@ export default [
       TEN: 20,
       CRT: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37264,6 +38741,7 @@ export default [
       TEN: 46,
       SKS: 32,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37282,6 +38760,7 @@ export default [
       CRT: 29,
       DET: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37300,6 +38779,7 @@ export default [
       DHT: 14,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37318,6 +38798,7 @@ export default [
       DET: 20,
       SKS: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37336,6 +38817,7 @@ export default [
       DHT: 32,
       CRT: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37354,6 +38836,7 @@ export default [
       DET: 29,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37372,6 +38855,7 @@ export default [
       DHT: 32,
       CRT: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37390,6 +38874,7 @@ export default [
       DHT: 20,
       DET: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37408,6 +38893,7 @@ export default [
       CRT: 14,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37426,6 +38912,7 @@ export default [
       DET: 29,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37444,6 +38931,7 @@ export default [
       DHT: 32,
       CRT: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37462,6 +38950,7 @@ export default [
       DET: 20,
       SKS: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37480,6 +38969,7 @@ export default [
       DHT: 32,
       CRT: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37498,6 +38988,7 @@ export default [
       DHT: 20,
       SKS: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37516,6 +39007,7 @@ export default [
       DHT: 14,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37534,6 +39026,7 @@ export default [
       DHT: 20,
       CRT: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37552,6 +39045,7 @@ export default [
       CRT: 46,
       DET: 32,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37570,6 +39064,7 @@ export default [
       CRT: 20,
       SKS: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37588,6 +39083,7 @@ export default [
       DET: 32,
       SKS: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37606,6 +39102,7 @@ export default [
       CRT: 20,
       DET: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37624,6 +39121,7 @@ export default [
       DHT: 14,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37642,6 +39140,7 @@ export default [
       CRT: 20,
       SKS: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37660,6 +39159,7 @@ export default [
       DHT: 46,
       CRT: 32,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37678,6 +39178,7 @@ export default [
       DET: 20,
       SKS: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37696,6 +39197,7 @@ export default [
       DHT: 32,
       CRT: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37714,6 +39216,7 @@ export default [
       DET: 29,
       SKS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37732,6 +39235,7 @@ export default [
       DHT: 14,
       DET: 14,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37751,6 +39255,7 @@ export default [
       CRT: 29,
       DET: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37770,6 +39275,7 @@ export default [
       DHT: 9,
       SPS: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37789,6 +39295,7 @@ export default [
       CRT: 20,
       DET: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37808,6 +39315,7 @@ export default [
       CRT: 46,
       DET: 32,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37827,6 +39335,7 @@ export default [
       DHT: 6,
       DET: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37846,6 +39355,7 @@ export default [
       CRT: 20,
       DET: 10,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37864,6 +39374,7 @@ export default [
       CRT: 29,
       SPS: 20,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37882,6 +39393,7 @@ export default [
       CRT: 32,
       DET: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37900,6 +39412,7 @@ export default [
       DHT: 20,
       CRT: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37918,6 +39431,7 @@ export default [
       DHT: 32,
       SPS: 46,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37936,6 +39450,7 @@ export default [
       CRT: 20,
       DET: 29,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37954,6 +39469,7 @@ export default [
       DHT: 14,
       DET: 14,
     },
+    unique: true,
     source: '团队任务/暗之世界',
   },
   {
@@ -37974,6 +39490,7 @@ export default [
       PDMG: 64,
       DLY: 2960,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -37995,6 +39512,7 @@ export default [
       PDMG: 64,
       DLY: 2480,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -38016,6 +39534,7 @@ export default [
       SPS: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -38037,6 +39556,7 @@ export default [
       PDMG: 64,
       DLY: 2240,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38057,6 +39577,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38077,6 +39598,7 @@ export default [
       PDMG: 64,
       DLY: 3360,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38097,6 +39619,7 @@ export default [
       PDMG: 64,
       DLY: 2880,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38117,6 +39640,7 @@ export default [
       PDMG: 64,
       DLY: 2800,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38137,6 +39661,7 @@ export default [
       PDMG: 64,
       DLY: 2560,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38157,6 +39682,7 @@ export default [
       PDMG: 64,
       DLY: 2960,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38177,6 +39703,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38196,6 +39723,7 @@ export default [
       DET: 33,
       MDMG: 64,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38215,6 +39743,7 @@ export default [
       SPS: 33,
       MDMG: 64,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38234,6 +39763,7 @@ export default [
       SPS: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38253,6 +39783,7 @@ export default [
       DET: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38272,6 +39803,7 @@ export default [
       DET: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38290,6 +39822,7 @@ export default [
       TEN: 13,
       DET: 9,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38308,6 +39841,7 @@ export default [
       CRT: 20,
       DET: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38326,6 +39860,7 @@ export default [
       DHT: 29,
       SKS: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38344,6 +39879,7 @@ export default [
       CRT: 29,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38362,6 +39898,7 @@ export default [
       CRT: 20,
       SKS: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38380,6 +39917,7 @@ export default [
       DHT: 20,
       DET: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38398,6 +39936,7 @@ export default [
       PIE: 20,
       SPS: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38416,6 +39955,7 @@ export default [
       DHT: 20,
       DET: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38434,6 +39974,7 @@ export default [
       DHT: 46,
       SKS: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38452,6 +39993,7 @@ export default [
       CRT: 46,
       DET: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38470,6 +40012,7 @@ export default [
       DHT: 32,
       SKS: 46,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38488,6 +40031,7 @@ export default [
       DHT: 46,
       DET: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38506,6 +40050,7 @@ export default [
       CRT: 46,
       SKS: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38524,6 +40069,7 @@ export default [
       PIE: 46,
       CRT: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38542,6 +40088,7 @@ export default [
       DHT: 46,
       SPS: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38560,6 +40107,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38578,6 +40126,7 @@ export default [
       DHT: 20,
       SKS: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38596,6 +40145,7 @@ export default [
       DHT: 29,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38614,6 +40164,7 @@ export default [
       DHT: 20,
       CRT: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38632,6 +40183,7 @@ export default [
       DHT: 29,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38650,6 +40202,7 @@ export default [
       PIE: 29,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38668,6 +40221,7 @@ export default [
       CRT: 20,
       SPS: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38686,6 +40240,7 @@ export default [
       DHT: 14,
       DET: 14,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38704,6 +40259,7 @@ export default [
       DHT: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38722,6 +40278,7 @@ export default [
       CRT: 20,
       SKS: 14,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38740,6 +40297,7 @@ export default [
       DHT: 20,
       DET: 10,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38758,6 +40316,7 @@ export default [
       CRT: 20,
       DET: 10,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38776,6 +40335,7 @@ export default [
       PIE: 15,
       DET: 10,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38794,6 +40354,7 @@ export default [
       CRT: 14,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38812,6 +40373,7 @@ export default [
       TEN: 46,
       CRT: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38830,6 +40392,7 @@ export default [
       DHT: 46,
       DET: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38848,6 +40411,7 @@ export default [
       DHT: 32,
       SKS: 46,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38866,6 +40430,7 @@ export default [
       CRT: 32,
       DET: 46,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38884,6 +40449,7 @@ export default [
       DHT: 46,
       DET: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38902,6 +40468,7 @@ export default [
       PIE: 46,
       DET: 32,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38920,6 +40487,7 @@ export default [
       DHT: 32,
       CRT: 46,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38938,6 +40506,7 @@ export default [
       DHT: 29,
       CRT: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38956,6 +40525,7 @@ export default [
       DET: 29,
       SKS: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38974,6 +40544,7 @@ export default [
       DHT: 20,
       DET: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -38992,6 +40563,7 @@ export default [
       DHT: 29,
       SKS: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39010,6 +40582,7 @@ export default [
       DHT: 20,
       SKS: 29,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39028,6 +40601,7 @@ export default [
       DET: 29,
       SPS: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39046,6 +40620,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39296,6 +40871,7 @@ export default [
       TEN: 16,
       DHT: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39314,6 +40890,7 @@ export default [
       TEN: 23,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39332,6 +40909,7 @@ export default [
       CRT: 16,
       SKS: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39350,6 +40928,7 @@ export default [
       DHT: 16,
       CRT: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39368,6 +40947,7 @@ export default [
       DHT: 16,
       CRT: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39386,6 +40966,7 @@ export default [
       DHT: 23,
       SKS: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39404,6 +40985,7 @@ export default [
       DET: 16,
       SKS: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39422,6 +41004,7 @@ export default [
       CRT: 16,
       DET: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39440,6 +41023,7 @@ export default [
       DHT: 23,
       CRT: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39458,6 +41042,7 @@ export default [
       DET: 23,
       SKS: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39476,6 +41061,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39494,6 +41080,7 @@ export default [
       DET: 16,
       SKS: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39512,6 +41099,7 @@ export default [
       DET: 16,
       SPS: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39530,6 +41118,7 @@ export default [
       PIE: 23,
       SPS: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39548,6 +41137,7 @@ export default [
       PIE: 23,
       CRT: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39566,6 +41156,7 @@ export default [
       PIE: 16,
       SPS: 23,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39584,6 +41175,7 @@ export default [
       CRT: 23,
       SPS: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39602,6 +41194,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39620,6 +41213,7 @@ export default [
       DET: 23,
       SPS: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39638,6 +41232,7 @@ export default [
       CRT: 23,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39658,6 +41253,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -39678,6 +41274,7 @@ export default [
       CRT: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '点数/诗学→已废弃',
     obsolete: true,
   },
@@ -39699,6 +41296,7 @@ export default [
       PDMG: 64,
       DLY: 2640,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39718,6 +41316,7 @@ export default [
       SPS: 47,
       MDMG: 64,
     },
+    unique: true,
     source: '迷宫挑战/暮卫塔',
   },
   {
@@ -39738,6 +41337,7 @@ export default [
       PDMG: 64,
       DLY: 2240,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -39761,6 +41361,7 @@ export default [
       DHT: 13,
       DET: 9,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -39784,6 +41385,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -39807,6 +41409,7 @@ export default [
       DHT: 32,
       DET: 46,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -39830,6 +41433,7 @@ export default [
       DHT: 29,
       DET: 20,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -39853,6 +41457,7 @@ export default [
       DHT: 46,
       DET: 32,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -39876,6 +41481,7 @@ export default [
       DHT: 20,
       DET: 29,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -39899,6 +41505,7 @@ export default [
       PDMG: 65,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -39918,6 +41525,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -39937,6 +41545,7 @@ export default [
       PDMG: 65,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -39956,6 +41565,7 @@ export default [
       PDMG: 65,
       DLY: 2960,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -39975,6 +41585,7 @@ export default [
       PDMG: 65,
       DLY: 3040,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -39994,6 +41605,7 @@ export default [
       DHT: 10,
       MDMG: 65,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -40011,6 +41623,7 @@ export default [
       INT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -40029,6 +41642,7 @@ export default [
       INT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -40048,6 +41662,7 @@ export default [
       DHT: 10,
       MDMG: 65,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -40064,6 +41679,7 @@ export default [
       STR: 15,
       VIT: 15,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -40083,6 +41699,7 @@ export default [
       PDMG: 65,
       DLY: 2400,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -41679,6 +43296,7 @@ export default [
       DHT: 22,
       CRT: 31,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41697,6 +43315,7 @@ export default [
       TEN: 49,
       DHT: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41715,6 +43334,7 @@ export default [
       TEN: 31,
       DET: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41733,6 +43353,7 @@ export default [
       TEN: 34,
       DHT: 49,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41751,6 +43372,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41769,6 +43391,7 @@ export default [
       DHT: 22,
       CRT: 15,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41787,6 +43410,7 @@ export default [
       TEN: 17,
       DHT: 24,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41805,6 +43429,7 @@ export default [
       TEN: 24,
       DHT: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41823,6 +43448,7 @@ export default [
       TEN: 24,
       SKS: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41859,6 +43485,7 @@ export default [
       DHT: 31,
       CRT: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41877,6 +43504,7 @@ export default [
       DHT: 49,
       DET: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41895,6 +43523,7 @@ export default [
       CRT: 22,
       SKS: 31,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41913,6 +43542,7 @@ export default [
       CRT: 34,
       DET: 49,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41931,6 +43561,7 @@ export default [
       CRT: 31,
       DET: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41949,6 +43580,7 @@ export default [
       DET: 15,
       SKS: 15,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41967,6 +43599,7 @@ export default [
       DHT: 31,
       CRT: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -41985,6 +43618,7 @@ export default [
       CRT: 34,
       DET: 49,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42003,6 +43637,7 @@ export default [
       CRT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42021,6 +43656,7 @@ export default [
       DHT: 49,
       DET: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42039,6 +43675,7 @@ export default [
       CRT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42057,6 +43694,7 @@ export default [
       DHT: 22,
       DET: 11,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42075,6 +43713,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42093,6 +43732,7 @@ export default [
       DHT: 24,
       CRT: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42111,6 +43751,7 @@ export default [
       DHT: 17,
       SKS: 24,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42147,6 +43788,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42165,6 +43807,7 @@ export default [
       DHT: 34,
       SKS: 49,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42183,6 +43826,7 @@ export default [
       CRT: 22,
       DET: 31,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42201,6 +43845,7 @@ export default [
       DHT: 49,
       SKS: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42219,6 +43864,7 @@ export default [
       DHT: 22,
       CRT: 31,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42237,6 +43883,7 @@ export default [
       CRT: 15,
       DET: 15,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42255,6 +43902,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42273,6 +43921,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42291,6 +43940,7 @@ export default [
       DHT: 17,
       DET: 24,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42328,6 +43978,7 @@ export default [
       DHT: 6,
       CRT: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42347,6 +43998,7 @@ export default [
       DHT: 10,
       DET: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42366,6 +44018,7 @@ export default [
       DET: 22,
       SPS: 31,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42385,6 +44038,7 @@ export default [
       DET: 49,
       SPS: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42404,6 +44058,7 @@ export default [
       DHT: 6,
       CRT: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42423,6 +44078,7 @@ export default [
       DHT: 4,
       CRT: 15,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42442,6 +44098,7 @@ export default [
       CRT: 24,
       DET: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42461,6 +44118,7 @@ export default [
       DHT: 5,
       SPS: 24,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42480,6 +44138,7 @@ export default [
       DHT: 5,
       SPS: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42517,6 +44176,7 @@ export default [
       DET: 22,
       SPS: 31,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42535,6 +44195,7 @@ export default [
       CRT: 49,
       SPS: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42553,6 +44214,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42571,6 +44233,7 @@ export default [
       DHT: 49,
       DET: 34,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42589,6 +44252,7 @@ export default [
       DHT: 22,
       SPS: 31,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42607,6 +44271,7 @@ export default [
       DHT: 22,
       CRT: 15,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42625,6 +44290,7 @@ export default [
       DHT: 17,
       CRT: 24,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42643,6 +44309,7 @@ export default [
       DHT: 17,
       SPS: 24,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42661,6 +44328,7 @@ export default [
       DET: 24,
       SPS: 17,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42697,6 +44365,7 @@ export default [
       TEN: 15,
       DHT: 11,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42717,6 +44386,7 @@ export default [
       PDMG: 65,
       DLY: 2000,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42737,6 +44407,7 @@ export default [
       PDMG: 65,
       DLY: 2320,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42757,6 +44428,7 @@ export default [
       PDMG: 65,
       DLY: 3280,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42777,6 +44449,7 @@ export default [
       PDMG: 65,
       DLY: 2960,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42797,6 +44470,7 @@ export default [
       PDMG: 65,
       DLY: 3040,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42817,6 +44491,7 @@ export default [
       PDMG: 65,
       DLY: 2560,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42837,6 +44512,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42856,6 +44532,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42875,6 +44552,7 @@ export default [
       SPS: 36,
       MDMG: 65,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42895,6 +44573,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -42913,6 +44592,7 @@ export default [
       TEN: 22,
       DHT: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -42931,6 +44611,7 @@ export default [
       DHT: 34,
       DET: 49,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -42949,6 +44630,7 @@ export default [
       DHT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -42967,6 +44649,7 @@ export default [
       CRT: 49,
       DET: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -42985,6 +44668,7 @@ export default [
       TEN: 31,
       DHT: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43003,6 +44687,7 @@ export default [
       TEN: 22,
       DET: 11,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43021,6 +44706,7 @@ export default [
       TEN: 24,
       DET: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43039,6 +44725,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43057,6 +44744,7 @@ export default [
       DHT: 17,
       CRT: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43075,6 +44763,7 @@ export default [
       DHT: 17,
       CRT: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43093,6 +44782,7 @@ export default [
       DHT: 22,
       DET: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43111,6 +44801,7 @@ export default [
       CRT: 34,
       SKS: 49,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43129,6 +44820,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43147,6 +44839,7 @@ export default [
       DHT: 49,
       SKS: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43165,6 +44858,7 @@ export default [
       CRT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43183,6 +44877,7 @@ export default [
       DHT: 22,
       DET: 11,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43201,6 +44896,7 @@ export default [
       DHT: 22,
       SKS: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43219,6 +44915,7 @@ export default [
       DHT: 49,
       SKS: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43237,6 +44934,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43255,6 +44953,7 @@ export default [
       DET: 34,
       SKS: 49,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43273,6 +44972,7 @@ export default [
       DHT: 22,
       DET: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43291,6 +44991,7 @@ export default [
       CRT: 22,
       SKS: 15,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43309,6 +45010,7 @@ export default [
       DHT: 17,
       SKS: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43327,6 +45029,7 @@ export default [
       DET: 24,
       SKS: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43345,6 +45048,7 @@ export default [
       CRT: 24,
       DET: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43363,6 +45067,7 @@ export default [
       DHT: 17,
       DET: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43381,6 +45086,7 @@ export default [
       CRT: 22,
       SKS: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43399,6 +45105,7 @@ export default [
       DET: 49,
       SKS: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43417,6 +45124,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43435,6 +45143,7 @@ export default [
       DHT: 34,
       CRT: 49,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43453,6 +45162,7 @@ export default [
       DHT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43471,6 +45181,7 @@ export default [
       DHT: 22,
       DET: 11,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43489,6 +45200,7 @@ export default [
       CRT: 24,
       DET: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43507,6 +45219,7 @@ export default [
       DHT: 17,
       DET: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43525,6 +45238,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43543,6 +45257,7 @@ export default [
       DET: 17,
       SKS: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43562,6 +45277,7 @@ export default [
       DHT: 6,
       SPS: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43581,6 +45297,7 @@ export default [
       CRT: 49,
       SPS: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43600,6 +45317,7 @@ export default [
       DHT: 6,
       SPS: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43619,6 +45337,7 @@ export default [
       DHT: 10,
       CRT: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43638,6 +45357,7 @@ export default [
       DET: 22,
       SPS: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43657,6 +45377,7 @@ export default [
       DHT: 4,
       SPS: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43676,6 +45397,7 @@ export default [
       DHT: 5,
       SPS: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43695,6 +45417,7 @@ export default [
       DHT: 5,
       CRT: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43714,6 +45437,7 @@ export default [
       DET: 24,
       SPS: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43733,6 +45457,7 @@ export default [
       CRT: 17,
       SPS: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43751,6 +45476,7 @@ export default [
       DHT: 31,
       CRT: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43769,6 +45495,7 @@ export default [
       DHT: 34,
       SPS: 49,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43787,6 +45514,7 @@ export default [
       CRT: 22,
       SPS: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43805,6 +45533,7 @@ export default [
       CRT: 49,
       SPS: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43823,6 +45552,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43841,6 +45571,7 @@ export default [
       CRT: 22,
       SPS: 15,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43859,6 +45590,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43877,6 +45609,7 @@ export default [
       CRT: 17,
       DET: 24,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43895,6 +45628,7 @@ export default [
       DHT: 24,
       CRT: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43913,6 +45647,7 @@ export default [
       CRT: 24,
       SPS: 17,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -43931,6 +45666,7 @@ export default [
       DHT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -43949,6 +45685,7 @@ export default [
       DHT: 34,
       DET: 49,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -43967,6 +45704,7 @@ export default [
       CRT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -43985,6 +45723,7 @@ export default [
       CRT: 34,
       DET: 49,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -44003,6 +45742,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -44021,6 +45761,7 @@ export default [
       CRT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -44039,6 +45780,7 @@ export default [
       CRT: 31,
       DET: 22,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -44057,6 +45799,7 @@ export default [
       CRT: 49,
       SKS: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -44075,6 +45818,7 @@ export default [
       DHT: 22,
       DET: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -44093,6 +45837,7 @@ export default [
       DHT: 49,
       SKS: 34,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -44111,6 +45856,7 @@ export default [
       DHT: 22,
       CRT: 31,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -44129,6 +45875,7 @@ export default [
       DHT: 22,
       SKS: 15,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -44149,6 +45896,7 @@ export default [
       PDMG: 65,
       DLY: 2960,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -44169,6 +45917,7 @@ export default [
       PDMG: 65,
       DLY: 2480,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -44189,6 +45938,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -44209,6 +45959,7 @@ export default [
       PDMG: 65,
       DLY: 2320,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44229,6 +45980,7 @@ export default [
       PDMG: 65,
       DLY: 2240,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44249,6 +46001,7 @@ export default [
       PDMG: 65,
       DLY: 3200,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44269,6 +46022,7 @@ export default [
       PDMG: 65,
       DLY: 2800,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44289,6 +46043,7 @@ export default [
       PDMG: 65,
       DLY: 2800,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44309,6 +46064,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44329,6 +46085,7 @@ export default [
       PDMG: 65,
       DLY: 2960,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44349,6 +46106,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44368,6 +46126,7 @@ export default [
       DET: 36,
       MDMG: 65,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44387,6 +46146,7 @@ export default [
       SPS: 36,
       MDMG: 65,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44406,6 +46166,7 @@ export default [
       SPS: 36,
       MDMG: 65,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44425,6 +46186,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44444,6 +46206,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44462,6 +46225,7 @@ export default [
       TEN: 11,
       SKS: 15,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44480,6 +46244,7 @@ export default [
       DET: 31,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44498,6 +46263,7 @@ export default [
       DET: 22,
       SKS: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44516,6 +46282,7 @@ export default [
       DET: 31,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44534,6 +46301,7 @@ export default [
       DHT: 22,
       CRT: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44552,6 +46320,7 @@ export default [
       DHT: 22,
       DET: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44570,6 +46339,7 @@ export default [
       CRT: 22,
       SPS: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44588,6 +46358,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44606,6 +46377,7 @@ export default [
       DHT: 49,
       CRT: 34,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44624,6 +46396,7 @@ export default [
       DHT: 34,
       CRT: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44642,6 +46415,7 @@ export default [
       DHT: 34,
       CRT: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44660,6 +46434,7 @@ export default [
       DHT: 49,
       CRT: 34,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44678,6 +46453,7 @@ export default [
       DET: 34,
       SKS: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44696,6 +46472,7 @@ export default [
       PIE: 34,
       SPS: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44714,6 +46491,7 @@ export default [
       DHT: 34,
       DET: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44732,6 +46510,7 @@ export default [
       TEN: 22,
       CRT: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44750,6 +46529,7 @@ export default [
       CRT: 22,
       DET: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44768,6 +46548,7 @@ export default [
       DHT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44786,6 +46567,7 @@ export default [
       DET: 22,
       SKS: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44804,6 +46586,7 @@ export default [
       DHT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44822,6 +46605,7 @@ export default [
       PIE: 31,
       CRT: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44840,6 +46624,7 @@ export default [
       DET: 31,
       SPS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44858,6 +46643,7 @@ export default [
       TEN: 22,
       SKS: 15,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44876,6 +46662,7 @@ export default [
       DHT: 15,
       CRT: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44894,6 +46681,7 @@ export default [
       DHT: 22,
       CRT: 15,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44912,6 +46700,7 @@ export default [
       DHT: 15,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44930,6 +46719,7 @@ export default [
       DHT: 15,
       DET: 15,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44948,6 +46738,7 @@ export default [
       PIE: 17,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44966,6 +46757,7 @@ export default [
       DHT: 15,
       DET: 15,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -44984,6 +46776,7 @@ export default [
       DHT: 49,
       SKS: 34,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45002,6 +46795,7 @@ export default [
       DHT: 34,
       CRT: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45020,6 +46814,7 @@ export default [
       DHT: 34,
       SKS: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45038,6 +46833,7 @@ export default [
       DET: 49,
       SKS: 34,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45056,6 +46852,7 @@ export default [
       DHT: 49,
       CRT: 34,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45074,6 +46871,7 @@ export default [
       PIE: 49,
       DET: 34,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45092,6 +46890,7 @@ export default [
       DHT: 34,
       CRT: 49,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45110,6 +46909,7 @@ export default [
       CRT: 22,
       SKS: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45128,6 +46928,7 @@ export default [
       DHT: 31,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45146,6 +46947,7 @@ export default [
       DET: 31,
       SKS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45164,6 +46966,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45182,6 +46985,7 @@ export default [
       CRT: 31,
       DET: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45200,6 +47004,7 @@ export default [
       CRT: 31,
       SPS: 22,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45218,6 +47023,7 @@ export default [
       CRT: 22,
       SPS: 31,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45423,6 +47229,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45441,6 +47248,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45459,6 +47267,7 @@ export default [
       DHT: 17,
       CRT: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45477,6 +47286,7 @@ export default [
       CRT: 17,
       DET: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45495,6 +47305,7 @@ export default [
       DHT: 17,
       DET: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45513,6 +47324,7 @@ export default [
       CRT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45531,6 +47343,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45549,6 +47362,7 @@ export default [
       DET: 17,
       SKS: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45567,6 +47381,7 @@ export default [
       CRT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45585,6 +47400,7 @@ export default [
       DHT: 24,
       CRT: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45603,6 +47419,7 @@ export default [
       DHT: 17,
       SKS: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45621,6 +47438,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45639,6 +47457,7 @@ export default [
       PIE: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45657,6 +47476,7 @@ export default [
       PIE: 17,
       CRT: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45675,6 +47495,7 @@ export default [
       CRT: 17,
       DET: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45693,6 +47514,7 @@ export default [
       DET: 17,
       SPS: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45711,6 +47533,7 @@ export default [
       CRT: 17,
       SPS: 24,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45729,6 +47552,7 @@ export default [
       DET: 24,
       SPS: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45747,6 +47571,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45765,6 +47590,7 @@ export default [
       DHT: 24,
       CRT: 17,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45785,6 +47611,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -45804,6 +47631,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '点数强化/诗学',
   },
   {
@@ -45824,6 +47652,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45843,6 +47672,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '迷宫挑战/索姆阿尔灵峰',
   },
   {
@@ -45862,6 +47692,7 @@ export default [
       PDMG: 65,
       DLY: 2240,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -45881,6 +47712,7 @@ export default [
       PDMG: 65,
       DLY: 2240,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -45900,6 +47732,7 @@ export default [
       PDMG: 65,
       DLY: 2240,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -45919,6 +47752,7 @@ export default [
       PDMG: 65,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -45938,6 +47772,7 @@ export default [
       PDMG: 65,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -45957,6 +47792,7 @@ export default [
       PDMG: 65,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -45976,6 +47812,7 @@ export default [
       PDMG: 65,
       DLY: 3360,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -45995,6 +47832,7 @@ export default [
       PDMG: 65,
       DLY: 3360,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46014,6 +47852,7 @@ export default [
       PDMG: 65,
       DLY: 3360,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46033,6 +47872,7 @@ export default [
       PDMG: 65,
       DLY: 2800,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46052,6 +47892,7 @@ export default [
       PDMG: 65,
       DLY: 2800,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46071,6 +47912,7 @@ export default [
       PDMG: 65,
       DLY: 2800,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46090,6 +47932,7 @@ export default [
       PDMG: 65,
       DLY: 3040,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46109,6 +47952,7 @@ export default [
       PDMG: 65,
       DLY: 3040,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46128,6 +47972,7 @@ export default [
       PDMG: 65,
       DLY: 3040,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46147,6 +47992,7 @@ export default [
       PDMG: 65,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46166,6 +48012,7 @@ export default [
       PDMG: 65,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46185,6 +48032,7 @@ export default [
       PDMG: 65,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46204,6 +48052,7 @@ export default [
       PDMG: 65,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46223,6 +48072,7 @@ export default [
       PDMG: 65,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46242,6 +48092,7 @@ export default [
       PDMG: 65,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46261,6 +48112,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46280,6 +48132,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46299,6 +48152,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46317,6 +48171,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46335,6 +48190,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46353,6 +48209,7 @@ export default [
       SPS: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46371,6 +48228,7 @@ export default [
       DHT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46389,6 +48247,7 @@ export default [
       DHT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46407,6 +48266,7 @@ export default [
       DHT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46425,6 +48285,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46443,6 +48304,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46461,6 +48323,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46479,6 +48342,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46497,6 +48361,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46515,6 +48380,7 @@ export default [
       CRT: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46533,6 +48399,7 @@ export default [
       PIE: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46551,6 +48418,7 @@ export default [
       PIE: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46569,6 +48437,7 @@ export default [
       PIE: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46588,6 +48457,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46607,6 +48477,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46626,6 +48497,7 @@ export default [
       PDMG: 65,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46644,6 +48516,7 @@ export default [
       DET: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46662,6 +48535,7 @@ export default [
       DET: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46680,6 +48554,7 @@ export default [
       DET: 51,
       MDMG: 65,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -46695,6 +48570,7 @@ export default [
     stats: {
       MDMG: 1,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -46713,6 +48589,7 @@ export default [
       CRT: 31,
       SPS: 22,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -46731,6 +48608,7 @@ export default [
       DHT: 34,
       DET: 49,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -46749,6 +48627,7 @@ export default [
       CRT: 31,
       DET: 22,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -46767,6 +48646,7 @@ export default [
       CRT: 49,
       DET: 34,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -46785,6 +48665,7 @@ export default [
       DHT: 22,
       CRT: 31,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -46805,6 +48686,7 @@ export default [
       PDMG: 65,
       DLY: 2240,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -46828,6 +48710,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -46851,6 +48734,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -46874,6 +48758,7 @@ export default [
       DHT: 34,
       DET: 49,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -46897,6 +48782,7 @@ export default [
       DHT: 31,
       DET: 22,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -46920,6 +48806,7 @@ export default [
       DHT: 49,
       DET: 34,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -46943,6 +48830,7 @@ export default [
       DHT: 22,
       DET: 31,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -48543,6 +50431,7 @@ export default [
       DET: 11,
       SKS: 15,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48563,6 +50452,7 @@ export default [
       PDMG: 66,
       DLY: 2080,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48583,6 +50473,7 @@ export default [
       PDMG: 66,
       DLY: 2560,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48603,6 +50494,7 @@ export default [
       PDMG: 66,
       DLY: 3200,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48623,6 +50515,7 @@ export default [
       PDMG: 66,
       DLY: 2880,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48643,6 +50536,7 @@ export default [
       PDMG: 66,
       DLY: 3200,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48663,6 +50557,7 @@ export default [
       PDMG: 66,
       DLY: 2400,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48683,6 +50578,7 @@ export default [
       SPS: 38,
       MDMG: 66,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48702,6 +50598,7 @@ export default [
       SPS: 54,
       MDMG: 66,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48721,6 +50618,7 @@ export default [
       SPS: 38,
       MDMG: 66,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48741,6 +50639,7 @@ export default [
       CRT: 54,
       MDMG: 66,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48759,6 +50658,7 @@ export default [
       PDMG: 66,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48778,6 +50678,7 @@ export default [
       PDMG: 66,
       DLY: 2640,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48797,6 +50698,7 @@ export default [
       PDMG: 66,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48816,6 +50718,7 @@ export default [
       PDMG: 66,
       DLY: 2960,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48835,6 +50738,7 @@ export default [
       PDMG: 66,
       DLY: 3040,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48854,6 +50758,7 @@ export default [
       DHT: 11,
       MDMG: 66,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -48871,6 +50776,7 @@ export default [
       INT: 55,
       MDMG: 66,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48889,6 +50795,7 @@ export default [
       INT: 55,
       MDMG: 66,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48908,6 +50815,7 @@ export default [
       DHT: 11,
       MDMG: 66,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -48924,6 +50832,7 @@ export default [
       STR: 16,
       VIT: 17,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48943,6 +50852,7 @@ export default [
       PDMG: 66,
       DLY: 2400,
     },
+    unique: true,
     source: '古武',
     customizable: true,
   },
@@ -48964,6 +50874,7 @@ export default [
       PDMG: 66,
       DLY: 2960,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -48984,6 +50895,7 @@ export default [
       PDMG: 66,
       DLY: 2800,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -49004,6 +50916,7 @@ export default [
       CRT: 54,
       MDMG: 66,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -49024,6 +50937,7 @@ export default [
       PDMG: 66,
       DLY: 2640,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -49043,6 +50957,7 @@ export default [
       CRT: 38,
       MDMG: 66,
     },
+    unique: true,
     source: '大型任务/真源之章',
   },
   {
@@ -49063,6 +50978,7 @@ export default [
       PDMG: 66,
       DLY: 2240,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -49086,6 +51002,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -49111,6 +51028,7 @@ export default [
       PDMG: 66,
       DLY: 2240,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -49134,6 +51052,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -49159,6 +51078,7 @@ export default [
       PDMG: 66,
       DLY: 2240,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -49182,6 +51102,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {
@@ -49205,6 +51126,7 @@ export default [
       DHT: 18,
       DET: 26,
     },
+    unique: true,
     source: '斗兽奇弈',
     bonusType: 11,
     bonusStats: {

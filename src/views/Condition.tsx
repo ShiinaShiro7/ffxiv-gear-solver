@@ -136,6 +136,13 @@ export const Condition = mobxReact.observer(() => {
           placement="bottom-start"
         />
       )}
+      {editing && (
+        <Button
+          className="condition_button"
+          onClick={store.toggleSolverPanel}
+          children={store.solverPanelShown ? '收起求解' : '求解'}
+        />
+      )}
       <span className="condition_right">
         {editing && (
           <Dropdown

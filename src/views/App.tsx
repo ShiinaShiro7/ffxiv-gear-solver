@@ -6,6 +6,7 @@ import { Slot } from './Slot';
 import { SlotCompact } from './SlotCompact';
 import { Condition } from './Condition';
 import { Summary } from './Summary';
+import { SolverPanel } from './SolverPanel';
 import { About } from './About';
 
 export const App = mobxReact.observer<{ store: IStore }>(({ store }) => {
@@ -15,6 +16,7 @@ export const App = mobxReact.observer<{ store: IStore }>(({ store }) => {
       {store.loadingStatus !== 'loading' && (
         <div className={`app app-${store.mode}`}>
           <Condition />
+          {!store.isViewing && store.job !== undefined && store.solverPanelShown && <SolverPanel key={store.job} />}
           {store.job !== undefined && (
             store.isViewing ? (
               <SlotCompact />

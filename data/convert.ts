@@ -142,6 +142,7 @@ const gears = Item
     ret.materiaAdvanced = x['IsAdvancedMeldingPermitted'] === 'True' ? true : undefined;
     ret.stats = {};
     ret.hq = x['CanBeHq'] === 'True' ? true : undefined;
+    ret.unique = x['IsUnique'] === 'True' ? true : undefined;
     ret.source = sourceOfId[ret.id];
     ret.obsolete = (ret.rarity === 7 && ret.source !== '危命任务' && !(ret.slot >= 9 && ret.slot <= 12)) ||
       ret.source?.endsWith('已废弃') || ret.source === '旧空岛' ? true : undefined;
@@ -396,10 +397,13 @@ if (sourcesMissingIds.length > 0) {
 
 fs.writeFileSync('./out/gearGroupBasis.js', stringify(levelGroupBasis).replace(/null,/g, ','));
 fs.writeFileSync('./out/gearGroups.js', stringify(gearGroups).replace(/null,/g, ','));
+const anyDataDeclaration = 'declare const data: any;\nexport default data;\n';
 for (const groupId of levelGroupBasis) {
-  fs.writeFileSync(`./out/gears-${groupId === levelGroupLast ? 'recent' : groupId}.js`,
-    stringify(groupedGears[groupId]));
+  const groupName = groupId === levelGroupLast ? 'recent' : groupId;
+  fs.writeFileSync(`./out/gears-${groupName}.js`, stringify(groupedGears[groupId]));
+  fs.writeFileSync(`./out/gears-${groupName}.d.ts`, anyDataDeclaration);
 }
+fs.writeFileSync('./out/gearGroupBasis.d.ts', anyDataDeclaration);
 fs.writeFileSync('./out/foods.js', stringify(foods));
 fs.writeFileSync('./out/jobCategories.js', stringify(jobCategoriesUsed).replace(/null,/g, ','));
 fs.writeFileSync('./out/levelCaps.js', stringify(levelCaps));

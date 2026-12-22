@@ -2,8 +2,9 @@ import * as mobx from 'mobx';
 import * as mst from 'mobx-state-tree';
 import * as G from '../game';
 import * as share from '../share';
+import type { SolverResult } from '../solver/types.ts';
 import { floor, ceil, Setting, Promotion, GearUnion, GearUnionReference,
-  gearDataOrdered, gearDataLoading, loadGearDataOfGearId, loadGearDataOfLevelRange } from '.';
+  gearData, gearDataOrdered, gearDataLoading, loadGearDataOfGearId, loadGearDataOfLevelRange } from '.';
 import type { IGear, IFood, IGearUnion, IMateria } from '.';
 
 const clanStorageKey = 'ffxiv-gearing.dt.clan';
@@ -38,6 +39,7 @@ export const Store = mst.types
     tiersShown: localStorage.getItem(tiersShownStorageKey) === 'true',
     materiaOverallActiveTab: 0,
     autoSelectScheduled: false,
+    solverPanelShown: false,
   }))
   .views(self => ({
     get filteredIds(): G.GearId[] {
@@ -716,6 +718,9 @@ export const Store = mst.types
     setMateriaOverallActiveTab(activeTab: number) {
       self.materiaOverallActiveTab = activeTab;
     },
+    toggleSolverPanel() {
+      self.solverPanelShown = !self.solverPanelShown;
+    },
     setMateriaDetDhtOptimization(gearMateriaStats: Map<G.GearId, G.Stat[]>): void {
       for (const [ gearId, materiaStats ] of gearMateriaStats.entries()) {
         const gear = self.gears.get(gearId as any) as IGear;
@@ -763,6 +768,54 @@ export const Store = mst.types
       } else {
         self.equippedGears.set(key, gear);
       }
+    },
+    applySolverResult(result: SolverResult): number[] {
+      const missing: number[] = [];
+      const resolved: { item: SolverResult['gears'][number], gear: IGear, signedId: number }[] = [];
+      for (const item of result.gears) {
+        const signedId = item.slot < 0 ? -item.id : item.id;
+        let gear = self.gears.get(signedId.toString());
+        if (gear === undefined && gearData.has(Math.abs(signedId) as G.GearId)) {
+          self.gears.put(GearUnion.create({ id: signedId as G.GearId }));
+          gear = self.gears.get(signedId.toString());
+        }
+        if (gear === undefined || gear.isFood) {
+          missing.push(signedId);
+        } else {
+          resolved.push({ item, gear, signedId });
+        }
+      }
+      let food: IGearUnion | undefined;
+      if (result.foodId !== undefined) {
+        food = self.gears.get(result.foodId.toString());
+        if (food === undefined && gearData.has(result.foodId)) {
+          self.gears.put(GearUnion.create({ id: result.foodId }));
+          food = self.gears.get(result.foodId.toString());
+        }
+        if (food === undefined || !food.isFood) missing.push(result.foodId);
+      }
+      if (missing.length > 0) return missing;
+
+      for (const { item, gear } of resolved) {
+        gear.initialize();
+        for (let index = 0; index < gear.materias.length; index++) {
+          const materia = item.materias[index];
+          gear.materias[index].meld(materia?.stat, materia?.grade);
+        }
+        gear.customStats?.clear();
+        if (item.customStats !== undefined) {
+          for (const [stat, value] of Object.entries(item.customStats) as G.StatPairs) {
+            gear.setCustomStat(stat, value);
+          }
+        }
+        self.equippedGears.set(gear.slot.toString(), gear);
+      }
+      if (food !== undefined) {
+        self.equippedGears.set(food.slot.toString(), food);
+      } else {
+        self.equippedGears.delete('-1');
+      }
+      return [];
     },
     setClan(clan: number): void {
       self.clan = clan;

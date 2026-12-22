@@ -421,6 +421,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -439,6 +440,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -457,6 +459,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -475,6 +478,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -493,6 +497,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -511,6 +516,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -529,6 +535,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -547,6 +554,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -565,6 +573,7 @@ export default [
       PDMG: 9,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -583,6 +592,7 @@ export default [
       PDMG: 9,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -601,6 +611,7 @@ export default [
       PDMG: 9,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -619,6 +630,7 @@ export default [
       PDMG: 9,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -637,6 +649,7 @@ export default [
       PDMG: 9,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -655,6 +668,7 @@ export default [
       PDMG: 9,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -673,6 +687,7 @@ export default [
       PDMG: 9,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -691,6 +706,7 @@ export default [
       PDMG: 9,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -709,6 +725,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -727,6 +744,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -745,6 +763,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -763,6 +782,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -781,6 +801,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -799,6 +820,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -817,6 +839,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -835,6 +858,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -853,6 +877,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -871,6 +896,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -889,6 +915,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -907,6 +934,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -925,6 +953,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -943,6 +972,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -961,6 +991,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -979,6 +1010,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -997,6 +1029,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1015,6 +1048,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1033,6 +1067,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1051,6 +1086,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1069,6 +1105,7 @@ export default [
       PDMG: 9,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1087,6 +1124,7 @@ export default [
       PDMG: 9,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1105,6 +1143,7 @@ export default [
       PDMG: 9,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1123,6 +1162,7 @@ export default [
       PDMG: 9,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1141,6 +1181,7 @@ export default [
       PDMG: 9,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1159,6 +1200,7 @@ export default [
       PDMG: 9,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1177,6 +1219,7 @@ export default [
       PDMG: 9,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1195,6 +1238,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1213,6 +1257,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1231,6 +1276,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1249,6 +1295,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1267,6 +1314,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1285,6 +1333,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1303,6 +1352,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1321,6 +1371,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1339,6 +1390,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1357,6 +1409,7 @@ export default [
       PDMG: 9,
       DLY: 2400,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1375,6 +1428,7 @@ export default [
       PDMG: 9,
       DLY: 2400,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1392,6 +1446,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1409,6 +1464,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1426,6 +1482,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1443,6 +1500,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1460,6 +1518,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1477,6 +1536,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1494,6 +1554,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1511,6 +1572,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1528,6 +1590,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1545,6 +1608,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1562,6 +1626,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1579,6 +1644,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1596,6 +1662,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1613,6 +1680,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1630,6 +1698,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1647,6 +1716,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1664,6 +1734,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1681,6 +1752,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1698,6 +1770,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1715,6 +1788,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1732,6 +1806,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1749,6 +1824,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1766,6 +1842,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1783,6 +1860,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1800,6 +1878,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1817,6 +1896,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1834,6 +1914,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1851,6 +1932,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1868,6 +1950,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1885,6 +1968,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1902,6 +1986,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1919,6 +2004,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1936,6 +2022,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1953,6 +2040,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1970,6 +2058,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -1987,6 +2076,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2003,6 +2093,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2019,6 +2110,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2035,6 +2127,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2051,6 +2144,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2067,6 +2161,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2083,6 +2178,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2099,6 +2195,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2115,6 +2212,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -2131,6 +2229,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 13775,
@@ -2165,6 +2264,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2183,6 +2283,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2201,6 +2302,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2219,6 +2321,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2237,6 +2340,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2255,6 +2359,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2273,6 +2378,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2291,6 +2397,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2308,6 +2415,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2325,6 +2433,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2342,6 +2451,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2359,6 +2469,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2376,6 +2487,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2392,6 +2504,7 @@ export default [
       STR: 17,
       VIT: 17,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2410,6 +2523,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
   },
   {
     id: 15115,
@@ -2427,6 +2541,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2445,6 +2560,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2463,6 +2579,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2481,6 +2598,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2499,6 +2617,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2517,6 +2636,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2535,6 +2655,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2553,6 +2674,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2570,6 +2692,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2587,6 +2710,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2604,6 +2728,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2621,6 +2746,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2638,6 +2764,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2654,6 +2781,7 @@ export default [
       STR: 17,
       VIT: 17,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2672,6 +2800,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2690,6 +2819,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2708,6 +2838,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2726,6 +2857,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2744,6 +2876,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2762,6 +2895,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2780,6 +2914,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2798,6 +2933,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2815,6 +2951,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2832,6 +2969,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2849,6 +2987,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2866,6 +3005,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2883,6 +3023,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2899,6 +3040,7 @@ export default [
       STR: 17,
       VIT: 17,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2917,6 +3059,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2935,6 +3078,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2953,6 +3097,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2971,6 +3116,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -2989,6 +3135,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3007,6 +3154,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3025,6 +3173,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3043,6 +3192,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3060,6 +3210,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3077,6 +3228,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3094,6 +3246,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3111,6 +3264,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3128,6 +3282,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3144,6 +3299,7 @@ export default [
       STR: 17,
       VIT: 17,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3162,6 +3318,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3180,6 +3337,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3198,6 +3356,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3216,6 +3375,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3234,6 +3394,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3252,6 +3413,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3270,6 +3432,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3288,6 +3451,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3305,6 +3469,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3322,6 +3487,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3339,6 +3505,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3356,6 +3523,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3373,6 +3541,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3389,6 +3558,7 @@ export default [
       STR: 17,
       VIT: 17,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3407,6 +3577,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3425,6 +3596,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3443,6 +3615,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3461,6 +3634,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3479,6 +3653,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3497,6 +3672,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3515,6 +3691,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3533,6 +3710,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3550,6 +3728,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3567,6 +3746,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3584,6 +3764,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3601,6 +3782,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3618,6 +3800,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3634,6 +3817,7 @@ export default [
       STR: 17,
       VIT: 17,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3652,6 +3836,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3670,6 +3855,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3688,6 +3874,7 @@ export default [
       PDMG: 9,
       DLY: 3440,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3706,6 +3893,7 @@ export default [
       PDMG: 9,
       DLY: 2880,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3724,6 +3912,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3742,6 +3931,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3760,6 +3950,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3778,6 +3969,7 @@ export default [
       PDMG: 9,
       DLY: 2480,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3795,6 +3987,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3812,6 +4005,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3829,6 +4023,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3846,6 +4041,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3863,6 +4059,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3879,6 +4076,7 @@ export default [
       STR: 17,
       VIT: 17,
     },
+    unique: true,
     source: '魂武',
   },
   {
@@ -3894,6 +4092,7 @@ export default [
     stats: {
       MDMG: 1,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -3912,6 +4111,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -3930,6 +4130,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -3948,6 +4149,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -3966,6 +4168,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -3984,6 +4187,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4002,6 +4206,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4020,6 +4225,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4038,6 +4244,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4055,6 +4262,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4072,6 +4280,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4089,6 +4298,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4106,6 +4316,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4123,6 +4334,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4141,6 +4353,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4158,6 +4371,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4174,6 +4388,7 @@ export default [
       STR: 31,
       VIT: 30,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4192,6 +4407,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4210,6 +4426,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4228,6 +4445,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4246,6 +4464,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4264,6 +4483,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4282,6 +4502,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4300,6 +4521,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4318,6 +4540,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4335,6 +4558,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4352,6 +4576,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4369,6 +4594,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4386,6 +4612,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4403,6 +4630,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4421,6 +4649,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4438,6 +4667,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4454,6 +4684,7 @@ export default [
       STR: 31,
       VIT: 30,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4469,6 +4700,7 @@ export default [
     stats: {
       MDMG: 1,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -4487,6 +4719,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4505,6 +4738,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4523,6 +4757,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4541,6 +4776,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4559,6 +4795,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4577,6 +4814,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4595,6 +4833,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4613,6 +4852,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4630,6 +4870,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4647,6 +4888,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4664,6 +4906,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4681,6 +4924,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4698,6 +4942,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4716,6 +4961,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4733,6 +4979,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4749,6 +4996,7 @@ export default [
       STR: 31,
       VIT: 30,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -4849,6 +5097,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 25014,
@@ -4866,6 +5115,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 25015,
@@ -4883,6 +5133,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 25016,
@@ -4900,6 +5151,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 25017,
@@ -4916,6 +5168,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 25018,
@@ -4933,6 +5186,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 25019,
@@ -4950,6 +5204,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 25020,
@@ -5015,6 +5270,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5033,6 +5289,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5051,6 +5308,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5069,6 +5327,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5087,6 +5346,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5105,6 +5365,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5123,6 +5384,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5141,6 +5403,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5158,6 +5421,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5175,6 +5439,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5192,6 +5457,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5209,6 +5475,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5226,6 +5493,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5244,6 +5512,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5261,6 +5530,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5277,6 +5547,7 @@ export default [
       STR: 31,
       VIT: 30,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5295,6 +5566,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5313,6 +5585,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5331,6 +5604,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5349,6 +5623,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5367,6 +5642,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5385,6 +5661,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5403,6 +5680,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5421,6 +5699,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5438,6 +5717,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5455,6 +5735,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5472,6 +5753,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5489,6 +5771,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5506,6 +5789,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5524,6 +5808,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5541,6 +5826,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5557,6 +5843,7 @@ export default [
       STR: 31,
       VIT: 30,
     },
+    unique: true,
     source: '优雷卡',
   },
   {
@@ -5589,6 +5876,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 30304,
@@ -5604,6 +5892,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5620,6 +5909,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5636,6 +5926,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5652,6 +5943,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5668,6 +5960,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5684,6 +5977,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5700,6 +5994,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5716,6 +6011,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5732,6 +6028,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5748,6 +6045,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5764,6 +6062,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -5782,6 +6081,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 31395,
@@ -5799,6 +6099,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
   },
   {
     id: 31631,
@@ -5816,6 +6117,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5834,6 +6136,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5852,6 +6155,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5870,6 +6174,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5888,6 +6193,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5906,6 +6212,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5924,6 +6231,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5942,6 +6250,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5959,6 +6268,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5976,6 +6286,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -5993,6 +6304,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6010,6 +6322,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6027,6 +6340,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6045,6 +6359,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6062,6 +6377,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6080,6 +6396,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6098,6 +6415,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6114,6 +6432,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6130,6 +6449,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6146,6 +6466,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6162,6 +6483,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6178,6 +6500,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6194,6 +6517,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6210,6 +6534,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6226,6 +6551,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6242,6 +6568,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6258,6 +6585,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6274,6 +6602,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6290,6 +6619,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -6308,6 +6638,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6326,6 +6657,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6344,6 +6676,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6362,6 +6695,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6380,6 +6714,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6398,6 +6733,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6416,6 +6752,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6434,6 +6771,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6451,6 +6789,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6468,6 +6807,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6485,6 +6825,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6502,6 +6843,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6519,6 +6861,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6537,6 +6880,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6554,6 +6898,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6572,6 +6917,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6590,6 +6936,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6606,6 +6953,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6624,6 +6972,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6642,6 +6991,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6660,6 +7010,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6678,6 +7029,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6696,6 +7048,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6714,6 +7067,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6732,6 +7086,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6750,6 +7105,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6767,6 +7123,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6784,6 +7141,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6801,6 +7159,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6818,6 +7177,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6835,6 +7195,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6853,6 +7214,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6870,6 +7232,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6888,6 +7251,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6906,6 +7270,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6922,6 +7287,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6955,6 +7321,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6971,6 +7338,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -6989,6 +7357,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7007,6 +7376,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7025,6 +7395,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7043,6 +7414,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7061,6 +7433,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7079,6 +7452,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7097,6 +7471,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7114,6 +7489,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7131,6 +7507,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7148,6 +7525,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7165,6 +7543,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7182,6 +7561,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7200,6 +7580,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7217,6 +7598,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7235,6 +7617,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7253,6 +7636,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7271,6 +7655,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7287,6 +7672,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7305,6 +7691,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7323,6 +7710,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7341,6 +7729,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7359,6 +7748,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7377,6 +7767,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7395,6 +7786,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7413,6 +7805,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7430,6 +7823,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7447,6 +7841,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7464,6 +7859,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7481,6 +7877,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7498,6 +7895,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7516,6 +7914,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7533,6 +7932,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7551,6 +7951,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7569,6 +7970,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7587,6 +7989,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7603,6 +8006,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7621,6 +8025,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7639,6 +8044,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7657,6 +8063,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7675,6 +8082,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7693,6 +8101,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7711,6 +8120,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7729,6 +8139,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7746,6 +8157,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7763,6 +8175,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7780,6 +8193,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7797,6 +8211,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7814,6 +8229,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7832,6 +8248,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7849,6 +8266,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7867,6 +8285,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7885,6 +8304,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '义军武器',
   },
   {
@@ -7903,6 +8323,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 35755,
@@ -7920,6 +8341,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 35773,
@@ -7936,6 +8358,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36335,
@@ -7968,6 +8391,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -7984,6 +8408,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8000,6 +8425,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8016,6 +8442,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8032,6 +8459,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8048,6 +8476,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8064,6 +8493,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8080,6 +8510,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8096,6 +8527,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8112,6 +8544,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8128,6 +8561,7 @@ export default [
       GTH: 26,
       PCP: 14,
     },
+    unique: true,
     source: '天钢工具',
   },
   {
@@ -8146,6 +8580,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 36964,
@@ -8163,6 +8598,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 36965,
@@ -8180,6 +8616,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 36966,
@@ -8197,6 +8634,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 36967,
@@ -8214,6 +8652,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
   },
   {
     id: 36968,
@@ -8231,6 +8670,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 36969,
@@ -8248,6 +8688,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 36970,
@@ -8265,6 +8706,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 36971,
@@ -8281,6 +8723,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36972,
@@ -8297,6 +8740,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36973,
@@ -8313,6 +8757,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36974,
@@ -8329,6 +8774,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36975,
@@ -8345,6 +8791,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36976,
@@ -8362,6 +8809,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 36977,
@@ -8378,6 +8826,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36978,
@@ -8395,6 +8844,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 36979,
@@ -8412,6 +8862,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
   },
   {
     id: 36980,
@@ -8428,6 +8879,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 36981,
@@ -8445,6 +8897,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 36982,
@@ -8460,6 +8913,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 39329,
@@ -8477,6 +8931,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8495,6 +8950,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8513,6 +8969,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8531,6 +8988,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8549,6 +9007,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8567,6 +9026,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8585,6 +9045,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8603,6 +9064,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8620,6 +9082,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8637,6 +9100,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8654,6 +9118,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8671,6 +9136,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8688,6 +9154,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8706,6 +9173,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8723,6 +9191,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8741,6 +9210,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8759,6 +9229,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8776,6 +9247,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8794,6 +9266,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8810,6 +9283,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -8943,6 +9417,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -8959,6 +9434,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -8975,6 +9451,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -8991,6 +9468,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9007,6 +9485,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9023,6 +9502,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9039,6 +9519,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9055,6 +9536,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9071,6 +9553,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9087,6 +9570,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9103,6 +9587,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -9121,6 +9606,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9139,6 +9625,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9157,6 +9644,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9175,6 +9663,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9193,6 +9682,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9211,6 +9701,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9229,6 +9720,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9247,6 +9739,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9264,6 +9757,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9281,6 +9775,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9298,6 +9793,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9315,6 +9811,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9332,6 +9829,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9350,6 +9848,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9367,6 +9866,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9385,6 +9885,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9403,6 +9904,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9420,6 +9922,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9438,6 +9941,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9454,6 +9958,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9472,6 +9977,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 40457,
@@ -9489,6 +9995,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 40458,
@@ -9506,6 +10013,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 40459,
@@ -9523,6 +10031,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 40460,
@@ -9540,6 +10049,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
   },
   {
     id: 40461,
@@ -9557,6 +10067,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 40462,
@@ -9574,6 +10085,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 40463,
@@ -9591,6 +10103,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 40464,
@@ -9607,6 +10120,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 40465,
@@ -9623,6 +10137,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 40466,
@@ -9639,6 +10154,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 40467,
@@ -9655,6 +10171,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 40468,
@@ -9671,6 +10188,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 40469,
@@ -9688,6 +10206,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 40470,
@@ -9704,6 +10223,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 40471,
@@ -9721,6 +10241,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 40472,
@@ -9738,6 +10259,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
   },
   {
     id: 40473,
@@ -9754,6 +10276,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 40474,
@@ -9771,6 +10294,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 40475,
@@ -9786,6 +10310,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 40952,
@@ -9803,6 +10328,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9821,6 +10347,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9839,6 +10366,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9857,6 +10385,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9875,6 +10404,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9893,6 +10423,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9911,6 +10442,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9929,6 +10461,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9946,6 +10479,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9963,6 +10497,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9980,6 +10515,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -9997,6 +10533,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10014,6 +10551,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10032,6 +10570,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10049,6 +10588,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10067,6 +10607,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10085,6 +10626,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10102,6 +10644,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10120,6 +10663,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10136,6 +10680,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10154,6 +10699,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10172,6 +10718,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10190,6 +10737,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10208,6 +10756,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10226,6 +10775,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10244,6 +10794,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10262,6 +10813,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10280,6 +10832,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10297,6 +10850,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10314,6 +10868,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10331,6 +10886,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10348,6 +10904,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10365,6 +10922,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10383,6 +10941,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10400,6 +10959,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10418,6 +10978,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10436,6 +10997,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10453,6 +11015,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10471,6 +11034,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10487,6 +11051,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10505,6 +11070,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10523,6 +11089,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10541,6 +11108,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10559,6 +11127,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10577,6 +11146,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10595,6 +11165,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10613,6 +11184,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10631,6 +11203,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10648,6 +11221,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10665,6 +11239,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10682,6 +11257,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10699,6 +11275,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10716,6 +11293,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10734,6 +11312,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10751,6 +11330,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10769,6 +11349,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10787,6 +11368,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10804,6 +11386,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10822,6 +11405,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10838,6 +11422,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '曼德维尔武器',
   },
   {
@@ -10854,6 +11439,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10870,6 +11456,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10886,6 +11473,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10902,6 +11490,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10918,6 +11507,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10934,6 +11524,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10950,6 +11541,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10966,6 +11558,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10982,6 +11575,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -10998,6 +11592,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11014,6 +11609,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11030,6 +11626,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11046,6 +11643,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11062,6 +11660,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11078,6 +11677,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11094,6 +11694,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11110,6 +11711,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11126,6 +11728,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11142,6 +11745,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11158,6 +11762,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11174,6 +11779,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11190,6 +11796,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11206,6 +11813,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11222,6 +11830,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11238,6 +11847,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11254,6 +11864,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11270,6 +11881,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11286,6 +11898,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11302,6 +11915,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11318,6 +11932,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11334,6 +11949,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11350,6 +11966,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11366,6 +11983,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11382,6 +12000,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11398,6 +12017,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11414,6 +12034,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11430,6 +12051,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11446,6 +12068,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11462,6 +12085,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11478,6 +12102,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11494,6 +12119,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11510,6 +12136,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11526,6 +12153,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11542,6 +12170,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '莫雯卓越工具',
   },
   {
@@ -11559,6 +12188,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 43638,
@@ -11576,6 +12206,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 43639,
@@ -11593,6 +12224,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 43640,
@@ -11610,6 +12242,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 43659,
@@ -11626,6 +12259,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 43660,
@@ -11642,6 +12276,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 43661,
@@ -11658,6 +12293,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 44973,
@@ -11724,6 +12360,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 45048,
@@ -11741,6 +12378,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 45049,
@@ -11758,6 +12396,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 45050,
@@ -11775,6 +12414,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 45051,
@@ -11792,6 +12432,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
   },
   {
     id: 45052,
@@ -11808,6 +12449,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45053,
@@ -11824,6 +12466,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45054,
@@ -11840,6 +12483,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45055,
@@ -11856,6 +12500,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45056,
@@ -11873,6 +12518,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 45057,
@@ -11890,6 +12536,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 45058,
@@ -11907,6 +12554,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 45059,
@@ -11923,6 +12571,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45060,
@@ -11940,6 +12589,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 45061,
@@ -11956,6 +12606,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45062,
@@ -11973,6 +12624,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 45063,
@@ -11990,6 +12642,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
   },
   {
     id: 45064,
@@ -12007,6 +12660,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 45065,
@@ -12023,6 +12677,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45066,
@@ -12040,6 +12695,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 45067,
@@ -12056,6 +12712,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
   },
   {
     id: 45068,
@@ -12071,6 +12728,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 45069,
@@ -12085,6 +12743,7 @@ export default [
     stats: {
       MDMG: 1,
     },
+    unique: true,
   },
   {
     id: 49088,
@@ -12100,6 +12759,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12116,6 +12776,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12132,6 +12793,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12148,6 +12810,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12164,6 +12827,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12180,6 +12844,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12196,6 +12861,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12212,6 +12878,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12228,6 +12895,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12244,6 +12912,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12260,6 +12929,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12278,6 +12948,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12296,6 +12967,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12314,6 +12986,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12332,6 +13005,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12350,6 +13024,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12367,6 +13042,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12384,6 +13060,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12401,6 +13078,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12418,6 +13096,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12436,6 +13115,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12454,6 +13134,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12472,6 +13153,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12489,6 +13171,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12507,6 +13190,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12524,6 +13208,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12542,6 +13227,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12560,6 +13246,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12578,6 +13265,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12595,6 +13283,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12613,6 +13302,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12630,6 +13320,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12646,6 +13337,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12662,6 +13354,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12678,6 +13371,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12694,6 +13388,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12710,6 +13405,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12726,6 +13422,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12742,6 +13439,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12758,6 +13456,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12774,6 +13473,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12790,6 +13490,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12806,6 +13507,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12822,6 +13524,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -12840,6 +13543,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12858,6 +13562,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12876,6 +13581,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12894,6 +13600,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12912,6 +13619,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12929,6 +13637,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12946,6 +13655,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12963,6 +13673,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12980,6 +13691,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -12998,6 +13710,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13016,6 +13729,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13034,6 +13748,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13051,6 +13766,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13069,6 +13785,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13086,6 +13803,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13104,6 +13822,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13122,6 +13841,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13140,6 +13860,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13157,6 +13878,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13175,6 +13897,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13192,6 +13915,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13208,6 +13932,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13224,6 +13949,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 50728,
@@ -13239,6 +13965,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 50729,
@@ -13254,6 +13981,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 50730,
@@ -13269,6 +13997,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 50731,
@@ -13284,6 +14013,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
   },
   {
     id: 51022,
@@ -13301,6 +14031,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13319,6 +14050,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13337,6 +14069,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13355,6 +14088,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13373,6 +14107,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13390,6 +14125,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13407,6 +14143,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13424,6 +14161,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13441,6 +14179,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13459,6 +14198,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13477,6 +14217,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13495,6 +14236,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13512,6 +14254,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13530,6 +14273,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13547,6 +14291,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13565,6 +14310,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13583,6 +14329,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13601,6 +14348,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13618,6 +14366,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13636,6 +14385,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13653,6 +14403,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13669,6 +14420,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13687,6 +14439,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13705,6 +14458,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13723,6 +14477,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13741,6 +14496,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13759,6 +14515,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13776,6 +14533,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13793,6 +14551,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13810,6 +14569,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13827,6 +14587,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13845,6 +14606,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13863,6 +14625,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13881,6 +14644,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13898,6 +14662,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13916,6 +14681,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13933,6 +14699,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13951,6 +14718,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13969,6 +14737,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -13987,6 +14756,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14004,6 +14774,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14022,6 +14793,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14039,6 +14811,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14055,6 +14828,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14073,6 +14847,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14091,6 +14866,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14109,6 +14885,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14127,6 +14904,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14145,6 +14923,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14162,6 +14941,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14179,6 +14959,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14196,6 +14977,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14213,6 +14995,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14231,6 +15014,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14249,6 +15033,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14267,6 +15052,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14284,6 +15070,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14302,6 +15089,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14319,6 +15107,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14337,6 +15126,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14355,6 +15145,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14373,6 +15164,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14390,6 +15182,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14408,6 +15201,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14425,6 +15219,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14441,6 +15236,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14459,6 +15255,7 @@ export default [
       PDMG: 9,
       DLY: 2240,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14477,6 +15274,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14495,6 +15293,7 @@ export default [
       PDMG: 9,
       DLY: 3360,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14513,6 +15312,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14531,6 +15331,7 @@ export default [
       PDMG: 9,
       DLY: 3040,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14548,6 +15349,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14565,6 +15367,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14582,6 +15385,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14599,6 +15403,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14617,6 +15422,7 @@ export default [
       PDMG: 9,
       DLY: 2560,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14635,6 +15441,7 @@ export default [
       PDMG: 9,
       DLY: 2960,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14653,6 +15460,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14670,6 +15478,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14688,6 +15497,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14705,6 +15515,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14723,6 +15534,7 @@ export default [
       PDMG: 9,
       DLY: 2800,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14741,6 +15553,7 @@ export default [
       PDMG: 9,
       DLY: 3120,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14759,6 +15572,7 @@ export default [
       PDMG: 9,
       DLY: 3200,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14776,6 +15590,7 @@ export default [
       MND: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14794,6 +15609,7 @@ export default [
       PDMG: 9,
       DLY: 2640,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14811,6 +15627,7 @@ export default [
       INT: 0,
       MDMG: 9,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14827,6 +15644,7 @@ export default [
       STR: 0,
       VIT: 0,
     },
+    unique: true,
     source: '幻境武器',
   },
   {
@@ -14843,6 +15661,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14859,6 +15678,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14875,6 +15695,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14891,6 +15712,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14907,6 +15729,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14923,6 +15746,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14939,6 +15763,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14955,6 +15780,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14971,6 +15797,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -14987,6 +15814,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15003,6 +15831,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15019,6 +15848,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15035,6 +15865,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15051,6 +15882,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15067,6 +15899,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15083,6 +15916,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15099,6 +15933,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15115,6 +15950,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15131,6 +15967,7 @@ export default [
       CMS: 24,
       CRL: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15147,6 +15984,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15163,6 +16001,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15179,6 +16018,7 @@ export default [
       GTH: 25,
       PCP: 14,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -15850,6 +16690,7 @@ export default [
       PDMG: 12,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 47472,
@@ -15867,6 +16708,7 @@ export default [
       DHT: 0,
       DET: 0,
     },
+    unique: true,
   },
   {
     id: 1996,
@@ -15914,6 +16756,7 @@ export default [
       STR: 1,
       DET: 0,
     },
+    unique: true,
   },
   {
     id: 3003,
@@ -15930,6 +16773,7 @@ export default [
       DEX: 1,
       DET: 0,
     },
+    unique: true,
   },
   {
     id: 3004,
@@ -15945,6 +16789,7 @@ export default [
       MND: 1,
       SPS: 0,
     },
+    unique: true,
   },
   {
     id: 3005,
@@ -15960,6 +16805,7 @@ export default [
       STR: 1,
       TEN: 0,
     },
+    unique: true,
   },
   {
     id: 3006,
@@ -15975,6 +16821,7 @@ export default [
       STR: 1,
       SKS: 0,
     },
+    unique: true,
   },
   {
     id: 3007,
@@ -15990,6 +16837,7 @@ export default [
       INT: 1,
       SPS: 0,
     },
+    unique: true,
   },
   {
     id: 3532,
@@ -16034,6 +16882,7 @@ export default [
     stats: {
       CRL: 11,
     },
+    unique: true,
   },
   {
     id: 259,
@@ -16860,6 +17709,7 @@ export default [
       PDMG: 14,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 50733,
@@ -16877,6 +17727,7 @@ export default [
       DHT: 0,
       DET: 0,
     },
+    unique: true,
   },
   {
     id: 2057,
@@ -17615,6 +18466,7 @@ export default [
       INT: 1,
       MND: 1,
     },
+    unique: true,
   },
   {
     id: 8660,
@@ -17649,6 +18501,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45592,
@@ -17664,6 +18517,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45593,
@@ -17679,6 +18533,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45594,
@@ -17694,6 +18549,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45595,
@@ -17709,6 +18565,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45596,
@@ -17724,6 +18581,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45597,
@@ -17739,6 +18597,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45598,
@@ -17754,6 +18613,7 @@ export default [
       CMS: 37,
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 45599,
@@ -17770,6 +18630,7 @@ export default [
       GTH: 39,
       PCP: 22,
     },
+    unique: true,
   },
   {
     id: 45600,
@@ -17786,6 +18647,7 @@ export default [
       GTH: 39,
       PCP: 22,
     },
+    unique: true,
   },
   {
     id: 45601,
@@ -17802,6 +18664,7 @@ export default [
       GTH: 39,
       PCP: 22,
     },
+    unique: true,
   },
   {
     id: 1960,
@@ -18075,6 +18938,7 @@ export default [
       VIT: 1,
       PIE: 1,
     },
+    unique: true,
   },
   {
     id: 2633,
@@ -18090,6 +18954,7 @@ export default [
       DEX: 1,
       INT: 1,
     },
+    unique: true,
   },
   {
     id: 2634,
@@ -18105,6 +18970,7 @@ export default [
       STR: 1,
       MND: 1,
     },
+    unique: true,
   },
   {
     id: 2637,
@@ -18120,6 +18986,7 @@ export default [
       VIT: 1,
       PIE: 1,
     },
+    unique: true,
   },
   {
     id: 3519,
@@ -18139,6 +19006,7 @@ export default [
       CMS: 2,
       GTH: 16,
     },
+    unique: true,
   },
   {
     id: 3537,
@@ -18240,6 +19108,7 @@ export default [
       INT: 1,
       MND: 1,
     },
+    unique: true,
   },
   {
     id: 4202,
@@ -18258,6 +19127,7 @@ export default [
       INT: 1,
       MND: 1,
     },
+    unique: true,
   },
   {
     id: 4423,
@@ -20509,6 +21379,7 @@ export default [
     stats: {
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 4428,
@@ -20523,6 +21394,7 @@ export default [
     stats: {
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 4429,
@@ -20537,6 +21409,7 @@ export default [
     stats: {
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 8661,
@@ -20941,6 +21814,7 @@ export default [
       GTH: 14,
       PCP: 7,
     },
+    unique: true,
   },
   {
     id: 3547,
@@ -21133,6 +22007,7 @@ export default [
       PDMG: 23,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 50735,
@@ -21150,6 +22025,7 @@ export default [
       DHT: 1,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 261,
@@ -21434,6 +22310,7 @@ export default [
       TEN: 1,
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 2235,
@@ -21452,6 +22329,7 @@ export default [
       DHT: 1,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 2330,
@@ -21534,6 +22412,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 2680,
@@ -21586,6 +22465,7 @@ export default [
       DHT: 1,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 2683,
@@ -21604,6 +22484,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 2684,
@@ -21621,6 +22502,7 @@ export default [
       TEN: 2,
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 3030,
@@ -21639,6 +22521,7 @@ export default [
       DHT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 3031,
@@ -21656,6 +22539,7 @@ export default [
       DHT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 3032,
@@ -21674,6 +22558,7 @@ export default [
       DHT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 3033,
@@ -21691,6 +22576,7 @@ export default [
       TEN: 3,
       DHT: 2,
     },
+    unique: true,
   },
   {
     id: 3034,
@@ -21709,6 +22595,7 @@ export default [
       DET: 2,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 3035,
@@ -21727,6 +22614,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 3329,
@@ -21745,6 +22633,7 @@ export default [
       DHT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 3330,
@@ -21763,6 +22652,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 3331,
@@ -21780,6 +22670,7 @@ export default [
       DHT: 2,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 3332,
@@ -21904,6 +22795,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 3555,
@@ -21922,6 +22814,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 3556,
@@ -21939,6 +22832,7 @@ export default [
       DHT: 1,
       CRT: 2,
     },
+    unique: true,
   },
   {
     id: 3781,
@@ -21956,6 +22850,7 @@ export default [
       DHT: 1,
       SKS: 2,
     },
+    unique: true,
   },
   {
     id: 3782,
@@ -21974,6 +22869,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 3783,
@@ -21992,6 +22888,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 3784,
@@ -22046,6 +22943,7 @@ export default [
       CRT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 3787,
@@ -22064,6 +22962,7 @@ export default [
       CRT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 3976,
@@ -22081,6 +22980,7 @@ export default [
       TEN: 2,
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 3977,
@@ -22099,6 +22999,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 3978,
@@ -22117,6 +23018,7 @@ export default [
       DET: 1,
       SKS: 2,
     },
+    unique: true,
   },
   {
     id: 3979,
@@ -22251,6 +23153,7 @@ export default [
       VIT: 1,
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 4207,
@@ -22268,6 +23171,7 @@ export default [
       MND: 2,
       DHT: 1,
     },
+    unique: true,
   },
   {
     id: 4311,
@@ -22320,6 +23224,7 @@ export default [
       TEN: 3,
       DHT: 2,
     },
+    unique: true,
   },
   {
     id: 14032,
@@ -22337,6 +23242,7 @@ export default [
       DHT: 1,
       CRT: 2,
     },
+    unique: true,
   },
   {
     id: 14033,
@@ -22354,6 +23260,7 @@ export default [
       DHT: 2,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 14034,
@@ -22371,6 +23278,7 @@ export default [
       DHT: 1,
       SKS: 2,
     },
+    unique: true,
   },
   {
     id: 14035,
@@ -22389,6 +23297,7 @@ export default [
       DET: 2,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 14036,
@@ -22407,6 +23316,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 14037,
@@ -22425,6 +23335,7 @@ export default [
       DHT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 14038,
@@ -22443,6 +23354,7 @@ export default [
       CRT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 14039,
@@ -22461,6 +23373,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 14040,
@@ -22479,6 +23392,7 @@ export default [
       DHT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 14041,
@@ -22497,6 +23411,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 14042,
@@ -22515,6 +23430,7 @@ export default [
       CRT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 31420,
@@ -22534,6 +23450,7 @@ export default [
       PDMG: 24,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 31421,
@@ -22553,6 +23470,7 @@ export default [
       PDMG: 24,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 31422,
@@ -22572,6 +23490,7 @@ export default [
       PDMG: 24,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 31423,
@@ -22591,6 +23510,7 @@ export default [
       PDMG: 24,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 31424,
@@ -22610,6 +23530,7 @@ export default [
       PDMG: 24,
       DLY: 3040,
     },
+    unique: true,
   },
   {
     id: 31425,
@@ -22629,6 +23550,7 @@ export default [
       PDMG: 24,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 31426,
@@ -22647,6 +23569,7 @@ export default [
       DET: 4,
       MDMG: 24,
     },
+    unique: true,
   },
   {
     id: 31427,
@@ -22665,6 +23588,7 @@ export default [
       DET: 4,
       MDMG: 24,
     },
+    unique: true,
   },
   {
     id: 31428,
@@ -22684,6 +23608,7 @@ export default [
       SPS: 3,
       MDMG: 24,
     },
+    unique: true,
   },
   {
     id: 31429,
@@ -22701,6 +23626,7 @@ export default [
       DET: 1,
       SKS: 1,
     },
+    unique: true,
   },
   {
     id: 1609,
@@ -23311,6 +24237,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 4430,
@@ -24776,6 +25703,7 @@ export default [
       DHT: 2,
       CRT: 2,
     },
+    unique: true,
   },
   {
     id: 4209,
@@ -25183,6 +26111,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 2716,
@@ -25201,6 +26130,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 2717,
@@ -25219,6 +26149,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 3042,
@@ -25238,6 +26169,7 @@ export default [
       GTH: 28,
       PCP: 14,
     },
+    unique: true,
   },
   {
     id: 3047,
@@ -25256,6 +26188,7 @@ export default [
       INT: 4,
       MND: 4,
     },
+    unique: true,
   },
   {
     id: 3048,
@@ -25274,6 +26207,7 @@ export default [
       INT: 4,
       MND: 4,
     },
+    unique: true,
   },
   {
     id: 3049,
@@ -25292,6 +26226,7 @@ export default [
       INT: 4,
       MND: 4,
     },
+    unique: true,
   },
   {
     id: 3050,
@@ -25380,6 +26315,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 3566,
@@ -25398,6 +26334,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 3567,
@@ -25416,6 +26353,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 3568,
@@ -25470,6 +26408,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 3797,
@@ -25488,6 +26427,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 3798,
@@ -25506,6 +26446,7 @@ export default [
       INT: 2,
       MND: 2,
     },
+    unique: true,
   },
   {
     id: 3987,
@@ -25774,6 +26715,7 @@ export default [
       PDMG: 30,
       DLY: 2080,
     },
+    unique: true,
   },
   {
     id: 1690,
@@ -25792,6 +26734,7 @@ export default [
       PDMG: 30,
       DLY: 2320,
     },
+    unique: true,
   },
   {
     id: 1691,
@@ -25810,6 +26753,7 @@ export default [
       PDMG: 30,
       DLY: 2320,
     },
+    unique: true,
   },
   {
     id: 1692,
@@ -25828,6 +26772,7 @@ export default [
       PDMG: 30,
       DLY: 2320,
     },
+    unique: true,
   },
   {
     id: 1693,
@@ -25847,6 +26792,7 @@ export default [
       PDMG: 30,
       DLY: 2320,
     },
+    unique: true,
   },
   {
     id: 1760,
@@ -25865,6 +26811,7 @@ export default [
       PDMG: 30,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1761,
@@ -25883,6 +26830,7 @@ export default [
       PDMG: 30,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1762,
@@ -25901,6 +26849,7 @@ export default [
       PDMG: 30,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1763,
@@ -25920,6 +26869,7 @@ export default [
       PDMG: 30,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1829,
@@ -25938,6 +26888,7 @@ export default [
       PDMG: 30,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1830,
@@ -25956,6 +26907,7 @@ export default [
       PDMG: 30,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1831,
@@ -25974,6 +26926,7 @@ export default [
       PDMG: 30,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1832,
@@ -25993,6 +26946,7 @@ export default [
       PDMG: 30,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1901,
@@ -26012,6 +26966,7 @@ export default [
       PDMG: 30,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 2006,
@@ -26030,6 +26985,7 @@ export default [
       CRT: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2065,
@@ -26048,6 +27004,7 @@ export default [
       SPS: 4,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2151,
@@ -26085,6 +27042,7 @@ export default [
       SPS: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2524,
@@ -26137,6 +27095,7 @@ export default [
       CRT: 2,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 2719,
@@ -26190,6 +27149,7 @@ export default [
       TEN: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 2722,
@@ -26208,6 +27168,7 @@ export default [
       CRT: 3,
       SPS: 2,
     },
+    unique: true,
   },
   {
     id: 3054,
@@ -26225,6 +27186,7 @@ export default [
       TEN: 5,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 3055,
@@ -26243,6 +27205,7 @@ export default [
       DET: 5,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 3056,
@@ -26261,6 +27224,7 @@ export default [
       CRT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 3343,
@@ -26388,6 +27352,7 @@ export default [
       PDMG: 30,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 31430,
@@ -26405,6 +27370,7 @@ export default [
       CRT: 2,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 31431,
@@ -26422,6 +27388,7 @@ export default [
       CRT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 31432,
@@ -26439,6 +27406,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 31433,
@@ -26456,6 +27424,7 @@ export default [
       CRT: 1,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 31434,
@@ -26474,6 +27443,7 @@ export default [
       DET: 3,
       SKS: 2,
     },
+    unique: true,
   },
   {
     id: 31435,
@@ -26492,6 +27462,7 @@ export default [
       DET: 4,
       SKS: 5,
     },
+    unique: true,
   },
   {
     id: 31436,
@@ -26510,6 +27481,7 @@ export default [
       DET: 2,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 31437,
@@ -26528,6 +27500,7 @@ export default [
       CRT: 2,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 31438,
@@ -26546,6 +27519,7 @@ export default [
       CRT: 2,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 31439,
@@ -26564,6 +27538,7 @@ export default [
       CRT: 5,
       SPS: 4,
     },
+    unique: true,
   },
   {
     id: 31440,
@@ -26582,6 +27557,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 31441,
@@ -26600,6 +27576,7 @@ export default [
       CRT: 1,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 31649,
@@ -26617,6 +27594,7 @@ export default [
       TEN: 1,
       SKS: 1,
     },
+    unique: true,
   },
   {
     id: 50736,
@@ -26636,6 +27614,7 @@ export default [
       PDMG: 30,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 50737,
@@ -26653,6 +27632,7 @@ export default [
       DHT: 1,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 1618,
@@ -26671,6 +27651,7 @@ export default [
       PDMG: 30,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1619,
@@ -26689,6 +27670,7 @@ export default [
       PDMG: 30,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1620,
@@ -26707,6 +27689,7 @@ export default [
       PDMG: 30,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1694,
@@ -26839,6 +27822,7 @@ export default [
       PDMG: 30,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1903,
@@ -26857,6 +27841,7 @@ export default [
       PDMG: 30,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1904,
@@ -26875,6 +27860,7 @@ export default [
       PDMG: 30,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 2007,
@@ -26892,6 +27878,7 @@ export default [
       PIE: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2008,
@@ -26909,6 +27896,7 @@ export default [
       PIE: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2009,
@@ -26926,6 +27914,7 @@ export default [
       PIE: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2010,
@@ -26962,6 +27951,7 @@ export default [
       DHT: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2114,
@@ -26979,6 +27969,7 @@ export default [
       DHT: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2115,
@@ -26996,6 +27987,7 @@ export default [
       DHT: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2116,
@@ -27032,6 +28024,7 @@ export default [
       DHT: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2154,
@@ -27049,6 +28042,7 @@ export default [
       DHT: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2155,
@@ -27066,6 +28060,7 @@ export default [
       DHT: 5,
       MDMG: 30,
     },
+    unique: true,
   },
   {
     id: 2242,
@@ -27662,6 +28657,7 @@ export default [
       PDMG: 30,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 9191,
@@ -27680,6 +28676,7 @@ export default [
       PDMG: 30,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 9192,
@@ -27698,6 +28695,7 @@ export default [
       PDMG: 30,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 27653,
@@ -28798,6 +29796,7 @@ export default [
       VIT: 3,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 4437,
@@ -28815,6 +29814,7 @@ export default [
       VIT: 3,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 4438,
@@ -28832,6 +29832,7 @@ export default [
       VIT: 3,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 27638,
@@ -28870,6 +29871,7 @@ export default [
       PDMG: 33,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1625,
@@ -28927,6 +29929,7 @@ export default [
       PDMG: 33,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 1697,
@@ -28984,6 +29987,7 @@ export default [
       PDMG: 33,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1835,
@@ -29003,6 +30007,7 @@ export default [
       PDMG: 33,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1836,
@@ -29060,6 +30065,7 @@ export default [
       PDMG: 33,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1965,
@@ -29114,6 +30120,7 @@ export default [
       DET: 4,
       MDMG: 33,
     },
+    unique: true,
   },
   {
     id: 2066,
@@ -29168,6 +30175,7 @@ export default [
       SPS: 6,
       MDMG: 33,
     },
+    unique: true,
   },
   {
     id: 2118,
@@ -29258,6 +30266,7 @@ export default [
       DET: 4,
       MDMG: 33,
     },
+    unique: true,
   },
   {
     id: 2245,
@@ -29276,6 +30285,7 @@ export default [
       DET: 0,
       SPS: 1,
     },
+    unique: true,
   },
   {
     id: 2747,
@@ -29294,6 +30304,7 @@ export default [
       DHT: 4,
       CRT: 3,
     },
+    unique: true,
   },
   {
     id: 2748,
@@ -29312,6 +30323,7 @@ export default [
       CRT: 4,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 2749,
@@ -29329,6 +30341,7 @@ export default [
       DHT: 4,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 3070,
@@ -29344,6 +30357,7 @@ export default [
       GTH: 36,
       PCP: 18,
     },
+    unique: true,
   },
   {
     id: 3071,
@@ -29359,6 +30373,7 @@ export default [
       CMS: 51,
       CRL: 20,
     },
+    unique: true,
   },
   {
     id: 3072,
@@ -29374,6 +30389,7 @@ export default [
       GTH: 36,
       PCP: 18,
     },
+    unique: true,
   },
   {
     id: 3073,
@@ -29389,6 +30405,7 @@ export default [
       CMS: 51,
       CRL: 20,
     },
+    unique: true,
   },
   {
     id: 3074,
@@ -29404,6 +30421,7 @@ export default [
       CMS: 51,
       CRL: 20,
     },
+    unique: true,
   },
   {
     id: 3075,
@@ -29419,6 +30437,7 @@ export default [
       GTH: 36,
       PCP: 18,
     },
+    unique: true,
   },
   {
     id: 3077,
@@ -29453,6 +30472,7 @@ export default [
       TEN: 4,
       DHT: 6,
     },
+    unique: true,
   },
   {
     id: 3094,
@@ -29471,6 +30491,7 @@ export default [
       DHT: 6,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 3095,
@@ -29489,6 +30510,7 @@ export default [
       DET: 6,
       SPS: 4,
     },
+    unique: true,
   },
   {
     id: 3364,
@@ -29507,6 +30529,7 @@ export default [
       DET: 6,
       SPS: 4,
     },
+    unique: true,
   },
   {
     id: 3581,
@@ -29561,6 +30584,7 @@ export default [
       DHT: 3,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 3585,
@@ -29578,6 +30602,7 @@ export default [
       DHT: 4,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 3811,
@@ -29595,6 +30620,7 @@ export default [
       VIT: 3,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 3812,
@@ -29611,6 +30637,7 @@ export default [
       VIT: 3,
       TEN: 4,
     },
+    unique: true,
   },
   {
     id: 3813,
@@ -29628,6 +30655,7 @@ export default [
       MND: 3,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 3814,
@@ -29645,6 +30673,7 @@ export default [
       VIT: 3,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 3815,
@@ -29661,6 +30690,7 @@ export default [
       VIT: 3,
       TEN: 4,
     },
+    unique: true,
   },
   {
     id: 3816,
@@ -29678,6 +30708,7 @@ export default [
       MND: 3,
       SPS: 4,
     },
+    unique: true,
   },
   {
     id: 3817,
@@ -29692,6 +30723,7 @@ export default [
     stats: {
       CRL: 20,
     },
+    unique: true,
   },
   {
     id: 3818,
@@ -29708,6 +30740,7 @@ export default [
       VIT: 3,
       TEN: 4,
     },
+    unique: true,
   },
   {
     id: 3819,
@@ -29725,6 +30758,7 @@ export default [
       VIT: 3,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 3820,
@@ -29742,6 +30776,7 @@ export default [
       MND: 3,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 3821,
@@ -29796,6 +30831,7 @@ export default [
       CRT: 4,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 4001,
@@ -29992,6 +31028,7 @@ export default [
       PDMG: 33,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 27667,
@@ -30028,6 +31065,7 @@ export default [
       CRT: 4,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 31443,
@@ -30045,6 +31083,7 @@ export default [
       CRT: 4,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 31444,
@@ -30062,6 +31101,7 @@ export default [
       DET: 2,
       SKS: 2,
     },
+    unique: true,
   },
   {
     id: 31445,
@@ -30080,6 +31120,7 @@ export default [
       DET: 4,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 31446,
@@ -30098,6 +31139,7 @@ export default [
       DET: 4,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 31447,
@@ -30116,6 +31158,7 @@ export default [
       CRT: 3,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 31448,
@@ -30134,6 +31177,7 @@ export default [
       CRT: 4,
       SPS: 3,
     },
+    unique: true,
   },
   {
     id: 31449,
@@ -30152,6 +31196,7 @@ export default [
       CRT: 2,
       SPS: 3,
     },
+    unique: true,
   },
   {
     id: 38713,
@@ -30168,6 +31213,7 @@ export default [
       VIT: 2,
       TEN: 1,
     },
+    unique: true,
   },
   {
     id: 267,
@@ -30427,6 +31473,7 @@ export default [
       VIT: 6,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3079,
@@ -30445,6 +31492,7 @@ export default [
       MND: 9,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3080,
@@ -30462,6 +31510,7 @@ export default [
       VIT: 6,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3081,
@@ -30478,6 +31527,7 @@ export default [
       VIT: 6,
       CRT: 7,
     },
+    unique: true,
   },
   {
     id: 3082,
@@ -30494,6 +31544,7 @@ export default [
       VIT: 6,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3083,
@@ -30511,6 +31562,7 @@ export default [
       MND: 5,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3084,
@@ -30528,6 +31580,7 @@ export default [
       VIT: 6,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3085,
@@ -30545,6 +31598,7 @@ export default [
       VIT: 6,
       CRT: 7,
     },
+    unique: true,
   },
   {
     id: 3086,
@@ -30562,6 +31616,7 @@ export default [
       MND: 5,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3087,
@@ -30579,6 +31634,7 @@ export default [
       VIT: 6,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3088,
@@ -30596,6 +31652,7 @@ export default [
       VIT: 6,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3089,
@@ -30612,6 +31669,7 @@ export default [
       VIT: 6,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3090,
@@ -31475,6 +32533,7 @@ export default [
       GTH: 19,
       PCP: 9,
     },
+    unique: true,
   },
   {
     id: 3358,
@@ -31489,6 +32548,7 @@ export default [
     stats: {
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 3359,
@@ -31504,6 +32564,7 @@ export default [
       GTH: 19,
       PCP: 9,
     },
+    unique: true,
   },
   {
     id: 3360,
@@ -31518,6 +32579,7 @@ export default [
     stats: {
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 3361,
@@ -31532,6 +32594,7 @@ export default [
     stats: {
       CRL: 21,
     },
+    unique: true,
   },
   {
     id: 3362,
@@ -31547,6 +32610,7 @@ export default [
       GTH: 19,
       PCP: 9,
     },
+    unique: true,
   },
   {
     id: 3363,
@@ -32274,6 +33338,7 @@ export default [
       MND: 2,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 2253,
@@ -32290,6 +33355,7 @@ export default [
       VIT: 2,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 2254,
@@ -32306,6 +33372,7 @@ export default [
       VIT: 2,
       DHT: 2,
     },
+    unique: true,
   },
   {
     id: 2333,
@@ -32521,6 +33588,7 @@ export default [
       VIT: 4,
       SKS: 5,
     },
+    unique: true,
   },
   {
     id: 3589,
@@ -32537,6 +33605,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 3590,
@@ -32554,6 +33623,7 @@ export default [
       MND: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 3591,
@@ -32571,6 +33641,7 @@ export default [
       VIT: 4,
       CRT: 5,
     },
+    unique: true,
   },
   {
     id: 3592,
@@ -32587,6 +33658,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 3593,
@@ -32604,6 +33676,7 @@ export default [
       MND: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 3594,
@@ -32621,6 +33694,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 3595,
@@ -32637,6 +33711,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 3596,
@@ -32654,6 +33729,7 @@ export default [
       MND: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 4121,
@@ -33170,6 +34246,7 @@ export default [
       PDMG: 36,
       DLY: 1920,
     },
+    unique: true,
   },
   {
     id: 1705,
@@ -33189,6 +34266,7 @@ export default [
       PDMG: 36,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1775,
@@ -33208,6 +34286,7 @@ export default [
       PDMG: 36,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1844,
@@ -33227,6 +34306,7 @@ export default [
       PDMG: 36,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 1914,
@@ -33246,6 +34326,7 @@ export default [
       PDMG: 36,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 2020,
@@ -33264,6 +34345,7 @@ export default [
       SPS: 8,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 2068,
@@ -33298,6 +34380,7 @@ export default [
       CRT: 8,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 2158,
@@ -33372,6 +34455,7 @@ export default [
       DET: 8,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 2224,
@@ -33421,6 +34505,7 @@ export default [
       DHT: 2,
       SPS: 2,
     },
+    unique: true,
   },
   {
     id: 2256,
@@ -33438,6 +34523,7 @@ export default [
       DHT: 2,
       SKS: 2,
     },
+    unique: true,
   },
   {
     id: 2360,
@@ -33541,6 +34627,7 @@ export default [
       MND: 4,
       SPS: 5,
     },
+    unique: true,
   },
   {
     id: 2753,
@@ -34150,6 +35237,7 @@ export default [
       PDMG: 36,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10400,
@@ -34224,6 +35312,7 @@ export default [
       INT: 3,
       MND: 3,
     },
+    unique: true,
   },
   {
     id: 15208,
@@ -34241,6 +35330,7 @@ export default [
       PDMG: 36,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 15209,
@@ -34258,6 +35348,7 @@ export default [
       PDMG: 36,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 15210,
@@ -34275,6 +35366,7 @@ export default [
       PDMG: 36,
       DLY: 3440,
     },
+    unique: true,
   },
   {
     id: 15211,
@@ -34292,6 +35384,7 @@ export default [
       PDMG: 36,
       DLY: 2880,
     },
+    unique: true,
   },
   {
     id: 15212,
@@ -34309,6 +35402,7 @@ export default [
       PDMG: 36,
       DLY: 3040,
     },
+    unique: true,
   },
   {
     id: 15213,
@@ -34326,6 +35420,7 @@ export default [
       PDMG: 36,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 15214,
@@ -34343,6 +35438,7 @@ export default [
       PDMG: 36,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 15215,
@@ -34360,6 +35456,7 @@ export default [
       PDMG: 36,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 15216,
@@ -34376,6 +35473,7 @@ export default [
       MND: 6,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 15217,
@@ -34392,6 +35490,7 @@ export default [
       INT: 6,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 15218,
@@ -34408,6 +35507,7 @@ export default [
       INT: 6,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 15219,
@@ -34424,6 +35524,7 @@ export default [
       MND: 6,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 15220,
@@ -34440,6 +35541,7 @@ export default [
       MND: 6,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 15221,
@@ -34455,6 +35557,7 @@ export default [
       STR: 1,
       VIT: 2,
     },
+    unique: true,
   },
   {
     id: 30807,
@@ -34474,6 +35577,7 @@ export default [
       PDMG: 36,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 30808,
@@ -34492,6 +35596,7 @@ export default [
       CRT: 8,
       MDMG: 36,
     },
+    unique: true,
   },
   {
     id: 30809,
@@ -34509,6 +35614,7 @@ export default [
       PDMG: 36,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 30810,
@@ -34528,6 +35634,7 @@ export default [
       PDMG: 36,
       DLY: 3120,
     },
+    unique: true,
   },
   {
     id: 31450,
@@ -34545,6 +35652,7 @@ export default [
       CRT: 5,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 31451,
@@ -34562,6 +35670,7 @@ export default [
       CRT: 8,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 31452,
@@ -34579,6 +35688,7 @@ export default [
       CRT: 5,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 31453,
@@ -34596,6 +35706,7 @@ export default [
       CRT: 8,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 31454,
@@ -34613,6 +35724,7 @@ export default [
       CRT: 5,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 31455,
@@ -34630,6 +35742,7 @@ export default [
       DET: 2,
       SKS: 3,
     },
+    unique: true,
   },
   {
     id: 31456,
@@ -34648,6 +35761,7 @@ export default [
       DET: 4,
       SKS: 5,
     },
+    unique: true,
   },
   {
     id: 31457,
@@ -34666,6 +35780,7 @@ export default [
       CRT: 6,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 31458,
@@ -34684,6 +35799,7 @@ export default [
       DET: 5,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 31459,
@@ -34702,6 +35818,7 @@ export default [
       CRT: 6,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 31460,
@@ -34720,6 +35837,7 @@ export default [
       CRT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 31461,
@@ -34738,6 +35856,7 @@ export default [
       CRT: 4,
       DET: 1,
     },
+    unique: true,
   },
   {
     id: 31462,
@@ -34756,6 +35875,7 @@ export default [
       DET: 5,
       SPS: 4,
     },
+    unique: true,
   },
   {
     id: 31463,
@@ -34774,6 +35894,7 @@ export default [
       CRT: 6,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 31464,
@@ -34792,6 +35913,7 @@ export default [
       CRT: 5,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 31465,
@@ -34810,6 +35932,7 @@ export default [
       DET: 8,
       SPS: 6,
     },
+    unique: true,
   },
   {
     id: 31466,
@@ -34828,6 +35951,7 @@ export default [
       DET: 5,
       SPS: 4,
     },
+    unique: true,
   },
   {
     id: 31467,
@@ -34846,6 +35970,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 45602,
@@ -34861,6 +35986,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45603,
@@ -34876,6 +36002,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45604,
@@ -34891,6 +36018,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45605,
@@ -34906,6 +36034,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45606,
@@ -34921,6 +36050,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45607,
@@ -34936,6 +36066,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45608,
@@ -34951,6 +36082,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45609,
@@ -34966,6 +36098,7 @@ export default [
       CMS: 65,
       CRL: 37,
     },
+    unique: true,
   },
   {
     id: 45610,
@@ -34982,6 +36115,7 @@ export default [
       GTH: 68,
       PCP: 39,
     },
+    unique: true,
   },
   {
     id: 45611,
@@ -34998,6 +36132,7 @@ export default [
       GTH: 68,
       PCP: 39,
     },
+    unique: true,
   },
   {
     id: 45612,
@@ -35014,6 +36149,7 @@ export default [
       GTH: 68,
       PCP: 39,
     },
+    unique: true,
   },
   {
     id: 50738,
@@ -35033,6 +36169,7 @@ export default [
       PDMG: 36,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 50739,
@@ -35050,6 +36187,7 @@ export default [
       DHT: 2,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 1629,
@@ -35068,6 +36206,7 @@ export default [
       PDMG: 37,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1630,
@@ -35086,6 +36225,7 @@ export default [
       PDMG: 37,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1631,
@@ -35104,6 +36244,7 @@ export default [
       PDMG: 37,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1633,
@@ -35160,6 +36301,7 @@ export default [
       PDMG: 37,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1703,
@@ -35178,6 +36320,7 @@ export default [
       PDMG: 37,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1704,
@@ -35196,6 +36339,7 @@ export default [
       PDMG: 37,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1772,
@@ -35214,6 +36358,7 @@ export default [
       PDMG: 37,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1773,
@@ -35232,6 +36377,7 @@ export default [
       PDMG: 37,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1774,
@@ -35250,6 +36396,7 @@ export default [
       PDMG: 37,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1776,
@@ -35306,6 +36453,7 @@ export default [
       PDMG: 37,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1842,
@@ -35324,6 +36472,7 @@ export default [
       PDMG: 37,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1843,
@@ -35342,6 +36491,7 @@ export default [
       PDMG: 37,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1845,
@@ -35398,6 +36548,7 @@ export default [
       PDMG: 37,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1912,
@@ -35416,6 +36567,7 @@ export default [
       PDMG: 37,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1913,
@@ -35434,6 +36586,7 @@ export default [
       PDMG: 37,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 2017,
@@ -35451,6 +36604,7 @@ export default [
       PIE: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2018,
@@ -35468,6 +36622,7 @@ export default [
       PIE: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2019,
@@ -35485,6 +36640,7 @@ export default [
       PIE: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2071,
@@ -35538,6 +36694,7 @@ export default [
       DHT: 6,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2074,
@@ -35555,6 +36712,7 @@ export default [
       DHT: 6,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2075,
@@ -35572,6 +36730,7 @@ export default [
       DHT: 6,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2121,
@@ -35626,6 +36785,7 @@ export default [
       DHT: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2163,
@@ -35644,6 +36804,7 @@ export default [
       DHT: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2164,
@@ -35662,6 +36823,7 @@ export default [
       DHT: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 2257,
@@ -36080,6 +37242,7 @@ export default [
       PDMG: 37,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 9200,
@@ -36098,6 +37261,7 @@ export default [
       PDMG: 37,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 9201,
@@ -36116,6 +37280,7 @@ export default [
       PDMG: 37,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10419,
@@ -36134,6 +37299,7 @@ export default [
       PDMG: 37,
       DLY: 2880,
     },
+    unique: true,
   },
   {
     id: 10420,
@@ -36152,6 +37318,7 @@ export default [
       PDMG: 37,
       DLY: 2880,
     },
+    unique: true,
   },
   {
     id: 10421,
@@ -36170,6 +37337,7 @@ export default [
       PDMG: 37,
       DLY: 2880,
     },
+    unique: true,
   },
   {
     id: 10481,
@@ -36188,6 +37356,7 @@ export default [
       PDMG: 37,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10482,
@@ -36206,6 +37375,7 @@ export default [
       PDMG: 37,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10483,
@@ -36224,6 +37394,7 @@ export default [
       PDMG: 37,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10543,
@@ -36241,6 +37412,7 @@ export default [
       PIE: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 10544,
@@ -36258,6 +37430,7 @@ export default [
       PIE: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 10545,
@@ -36275,6 +37448,7 @@ export default [
       PIE: 9,
       MDMG: 37,
     },
+    unique: true,
   },
   {
     id: 27669,
@@ -36721,6 +37895,7 @@ export default [
     stats: {
       PCP: 41,
     },
+    unique: true,
   },
   {
     id: 2761,
@@ -36738,6 +37913,7 @@ export default [
       VIT: 5,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 2762,
@@ -36755,6 +37931,7 @@ export default [
       VIT: 5,
       DHT: 6,
     },
+    unique: true,
   },
   {
     id: 2763,
@@ -36842,6 +38019,7 @@ export default [
       VIT: 7,
       DET: 9,
     },
+    unique: true,
   },
   {
     id: 3110,
@@ -36858,6 +38036,7 @@ export default [
       VIT: 7,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 3111,
@@ -36875,6 +38054,7 @@ export default [
       MND: 7,
       DET: 9,
     },
+    unique: true,
   },
   {
     id: 3112,
@@ -36892,6 +38072,7 @@ export default [
       MND: 7,
       SPS: 9,
     },
+    unique: true,
   },
   {
     id: 3113,
@@ -36908,6 +38089,7 @@ export default [
       VIT: 7,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 3114,
@@ -36925,6 +38107,7 @@ export default [
       VIT: 7,
       DET: 9,
     },
+    unique: true,
   },
   {
     id: 3115,
@@ -36942,6 +38125,7 @@ export default [
       VIT: 7,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 3116,
@@ -36958,6 +38142,7 @@ export default [
       VIT: 7,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 3117,
@@ -36975,6 +38160,7 @@ export default [
       MND: 7,
       SPS: 9,
     },
+    unique: true,
   },
   {
     id: 3118,
@@ -37060,6 +38246,7 @@ export default [
       VIT: 7,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 3375,
@@ -37076,6 +38263,7 @@ export default [
       VIT: 7,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 3376,
@@ -37090,6 +38278,7 @@ export default [
     stats: {
       CRL: 23,
     },
+    unique: true,
   },
   {
     id: 3377,
@@ -37553,6 +38742,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 4229,
@@ -37570,6 +38760,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 4230,
@@ -37587,6 +38778,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 1637,
@@ -38032,6 +39224,7 @@ export default [
       CRT: 6,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 2771,
@@ -38050,6 +39243,7 @@ export default [
       DHT: 4,
       SPS: 6,
     },
+    unique: true,
   },
   {
     id: 2772,
@@ -38067,6 +39261,7 @@ export default [
       TEN: 4,
       DHT: 6,
     },
+    unique: true,
   },
   {
     id: 3122,
@@ -38084,6 +39279,7 @@ export default [
       DHT: 7,
       DET: 10,
     },
+    unique: true,
   },
   {
     id: 3123,
@@ -38102,6 +39298,7 @@ export default [
       DHT: 7,
       CRT: 10,
     },
+    unique: true,
   },
   {
     id: 3124,
@@ -38120,6 +39317,7 @@ export default [
       CRT: 10,
       DET: 7,
     },
+    unique: true,
   },
   {
     id: 3380,
@@ -38138,6 +39336,7 @@ export default [
       CRT: 7,
       DET: 10,
     },
+    unique: true,
   },
   {
     id: 3381,
@@ -38156,6 +39355,7 @@ export default [
       CRT: 7,
       SPS: 10,
     },
+    unique: true,
   },
   {
     id: 3382,
@@ -38173,6 +39373,7 @@ export default [
       TEN: 10,
       DHT: 7,
     },
+    unique: true,
   },
   {
     id: 3608,
@@ -38191,6 +39392,7 @@ export default [
       DET: 6,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 3609,
@@ -38209,6 +39411,7 @@ export default [
       DET: 4,
       SPS: 6,
     },
+    unique: true,
   },
   {
     id: 3610,
@@ -38226,6 +39429,7 @@ export default [
       TEN: 6,
       DHT: 4,
     },
+    unique: true,
   },
   {
     id: 3838,
@@ -38244,6 +39448,7 @@ export default [
       DET: 4,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 3839,
@@ -38262,6 +39467,7 @@ export default [
       DHT: 4,
       SPS: 6,
     },
+    unique: true,
   },
   {
     id: 3840,
@@ -38279,6 +39485,7 @@ export default [
       DHT: 4,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 4019,
@@ -38297,6 +39504,7 @@ export default [
       CRT: 5,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 4020,
@@ -38314,6 +39522,7 @@ export default [
       DHT: 3,
       CRT: 5,
     },
+    unique: true,
   },
   {
     id: 4021,
@@ -38332,6 +39541,7 @@ export default [
       CRT: 5,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 4457,
@@ -38348,6 +39558,7 @@ export default [
       VIT: 4,
       TEN: 5,
     },
+    unique: true,
   },
   {
     id: 4458,
@@ -38364,6 +39575,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 4459,
@@ -38380,6 +39592,7 @@ export default [
       VIT: 4,
       CRT: 5,
     },
+    unique: true,
   },
   {
     id: 4460,
@@ -38396,6 +39609,7 @@ export default [
       VIT: 4,
       SKS: 5,
     },
+    unique: true,
   },
   {
     id: 4461,
@@ -38412,6 +39626,7 @@ export default [
       MND: 4,
       SPS: 5,
     },
+    unique: true,
   },
   {
     id: 4462,
@@ -38428,6 +39643,7 @@ export default [
       INT: 4,
       SPS: 5,
     },
+    unique: true,
   },
   {
     id: 4463,
@@ -38444,6 +39660,7 @@ export default [
       VIT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 4464,
@@ -38461,6 +39678,7 @@ export default [
       MND: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 8665,
@@ -38515,6 +39733,7 @@ export default [
       VIT: 4,
       CRT: 5,
     },
+    unique: true,
   },
   {
     id: 10401,
@@ -38646,6 +39865,7 @@ export default [
       PDMG: 39,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 31469,
@@ -38665,6 +39885,7 @@ export default [
       PDMG: 39,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 31470,
@@ -38684,6 +39905,7 @@ export default [
       PDMG: 39,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 31471,
@@ -38703,6 +39925,7 @@ export default [
       PDMG: 39,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 31472,
@@ -38722,6 +39945,7 @@ export default [
       PDMG: 39,
       DLY: 3040,
     },
+    unique: true,
   },
   {
     id: 31473,
@@ -38741,6 +39965,7 @@ export default [
       PDMG: 39,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 31474,
@@ -38760,6 +39985,7 @@ export default [
       PDMG: 39,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 31475,
@@ -38779,6 +40005,7 @@ export default [
       PDMG: 39,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 31476,
@@ -38797,6 +40024,7 @@ export default [
       DET: 8,
       MDMG: 39,
     },
+    unique: true,
   },
   {
     id: 31477,
@@ -38815,6 +40043,7 @@ export default [
       SPS: 11,
       MDMG: 39,
     },
+    unique: true,
   },
   {
     id: 31478,
@@ -38834,6 +40063,7 @@ export default [
       DET: 11,
       MDMG: 39,
     },
+    unique: true,
   },
   {
     id: 31479,
@@ -38852,6 +40082,7 @@ export default [
       DET: 11,
       MDMG: 39,
     },
+    unique: true,
   },
   {
     id: 31480,
@@ -38869,6 +40100,7 @@ export default [
       CRT: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 1708,
@@ -39347,6 +40579,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3389,
@@ -39364,6 +40597,7 @@ export default [
       MND: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3390,
@@ -39380,6 +40614,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3391,
@@ -39397,6 +40632,7 @@ export default [
       MND: 8,
       SPS: 11,
     },
+    unique: true,
   },
   {
     id: 3392,
@@ -39414,6 +40650,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3393,
@@ -39430,6 +40667,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3394,
@@ -39447,6 +40685,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3395,
@@ -39464,6 +40703,7 @@ export default [
       MND: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3396,
@@ -39480,6 +40720,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3611,
@@ -39935,6 +41176,7 @@ export default [
       CMS: 2,
       CRL: 22,
     },
+    unique: true,
   },
   {
     id: 2779,
@@ -40463,6 +41705,7 @@ export default [
       PDMG: 41,
       DLY: 2080,
     },
+    unique: true,
   },
   {
     id: 1710,
@@ -40482,6 +41725,7 @@ export default [
       PDMG: 41,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1780,
@@ -40501,6 +41745,7 @@ export default [
       PDMG: 41,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1849,
@@ -40520,6 +41765,7 @@ export default [
       PDMG: 41,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1850,
@@ -40577,6 +41823,7 @@ export default [
       PDMG: 41,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1920,
@@ -40633,6 +41880,7 @@ export default [
       DET: 12,
       MDMG: 41,
     },
+    unique: true,
   },
   {
     id: 2080,
@@ -40651,6 +41899,7 @@ export default [
       CRT: 6,
       MDMG: 41,
     },
+    unique: true,
   },
   {
     id: 2168,
@@ -40670,6 +41919,7 @@ export default [
       SPS: 8,
       MDMG: 41,
     },
+    unique: true,
   },
   {
     id: 2450,
@@ -41036,6 +42286,7 @@ export default [
       VIT: 4,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 4128,
@@ -41053,6 +42304,7 @@ export default [
       VIT: 4,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 4129,
@@ -41070,6 +42322,7 @@ export default [
       MND: 4,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 4130,
@@ -41242,6 +42495,7 @@ export default [
       PDMG: 41,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10437,
@@ -41261,6 +42515,7 @@ export default [
       PDMG: 41,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10499,
@@ -41280,6 +42535,7 @@ export default [
       PDMG: 41,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10561,
@@ -41298,6 +42554,7 @@ export default [
       SPS: 8,
       MDMG: 41,
     },
+    unique: true,
   },
   {
     id: 27641,
@@ -41354,6 +42611,7 @@ export default [
       CRT: 8,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 31482,
@@ -41371,6 +42629,7 @@ export default [
       CRT: 12,
       SKS: 8,
     },
+    unique: true,
   },
   {
     id: 31483,
@@ -41388,6 +42647,7 @@ export default [
       CRT: 6,
       SKS: 8,
     },
+    unique: true,
   },
   {
     id: 31484,
@@ -41405,6 +42665,7 @@ export default [
       CRT: 12,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 31485,
@@ -41422,6 +42683,7 @@ export default [
       CRT: 6,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 31486,
@@ -41439,6 +42701,7 @@ export default [
       DET: 3,
       SKS: 4,
     },
+    unique: true,
   },
   {
     id: 31487,
@@ -41457,6 +42720,7 @@ export default [
       DET: 6,
       SKS: 8,
     },
+    unique: true,
   },
   {
     id: 31488,
@@ -41475,6 +42739,7 @@ export default [
       DET: 12,
       SKS: 8,
     },
+    unique: true,
   },
   {
     id: 31489,
@@ -41493,6 +42758,7 @@ export default [
       DET: 8,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 31490,
@@ -41511,6 +42777,7 @@ export default [
       CRT: 8,
       SKS: 12,
     },
+    unique: true,
   },
   {
     id: 31491,
@@ -41529,6 +42796,7 @@ export default [
       CRT: 8,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 31492,
@@ -41547,6 +42815,7 @@ export default [
       CRT: 4,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 31493,
@@ -41566,6 +42835,7 @@ export default [
       CRT: 20,
       DET: 14,
     },
+    unique: true,
   },
   {
     id: 31494,
@@ -41584,6 +42854,7 @@ export default [
       CRT: 6,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 31495,
@@ -41602,6 +42873,7 @@ export default [
       DET: 12,
       SPS: 8,
     },
+    unique: true,
   },
   {
     id: 31496,
@@ -41620,6 +42892,7 @@ export default [
       CRT: 8,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 31497,
@@ -41638,6 +42911,7 @@ export default [
       CRT: 5,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 31650,
@@ -41655,6 +42929,7 @@ export default [
       TEN: 3,
       DET: 2,
     },
+    unique: true,
   },
   {
     id: 1635,
@@ -42023,6 +43298,7 @@ export default [
       MND: 3,
       DHT: 4,
     },
+    unique: true,
   },
   {
     id: 2266,
@@ -42039,6 +43315,7 @@ export default [
       VIT: 3,
       DHT: 4,
     },
+    unique: true,
   },
   {
     id: 2267,
@@ -42055,6 +43332,7 @@ export default [
       MND: 3,
       PIE: 4,
     },
+    unique: true,
   },
   {
     id: 2350,
@@ -44125,6 +45403,7 @@ export default [
       PDMG: 43,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1646,
@@ -44143,6 +45422,7 @@ export default [
       PDMG: 43,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1647,
@@ -44161,6 +45441,7 @@ export default [
       PDMG: 43,
       DLY: 2080,
     },
+    unique: true,
   },
   {
     id: 1701,
@@ -44196,6 +45477,7 @@ export default [
       PDMG: 43,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1714,
@@ -44214,6 +45496,7 @@ export default [
       PDMG: 43,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 1715,
@@ -44232,6 +45515,7 @@ export default [
       PDMG: 43,
       DLY: 2320,
     },
+    unique: true,
   },
   {
     id: 1783,
@@ -44250,6 +45534,7 @@ export default [
       PDMG: 43,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1784,
@@ -44268,6 +45553,7 @@ export default [
       PDMG: 43,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1785,
@@ -44286,6 +45572,7 @@ export default [
       PDMG: 43,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1852,
@@ -44304,6 +45591,7 @@ export default [
       PDMG: 43,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1853,
@@ -44322,6 +45610,7 @@ export default [
       PDMG: 43,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 1854,
@@ -44340,6 +45629,7 @@ export default [
       PDMG: 43,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1855,
@@ -44396,6 +45686,7 @@ export default [
       PDMG: 43,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1923,
@@ -44414,6 +45705,7 @@ export default [
       PDMG: 43,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1924,
@@ -44432,6 +45724,7 @@ export default [
       PDMG: 43,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1925,
@@ -44487,6 +45780,7 @@ export default [
       SPS: 10,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2028,
@@ -44504,6 +45798,7 @@ export default [
       DET: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2029,
@@ -44521,6 +45816,7 @@ export default [
       DET: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2081,
@@ -44538,6 +45834,7 @@ export default [
       DET: 10,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2082,
@@ -44555,6 +45852,7 @@ export default [
       DHT: 10,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2127,
@@ -44572,6 +45870,7 @@ export default [
       DHT: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2171,
@@ -44590,6 +45889,7 @@ export default [
       SPS: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2172,
@@ -44608,6 +45908,7 @@ export default [
       SPS: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2173,
@@ -44626,6 +45927,7 @@ export default [
       DHT: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 2259,
@@ -44806,6 +46108,7 @@ export default [
       DET: 6,
       SPS: 9,
     },
+    unique: true,
   },
   {
     id: 2782,
@@ -44824,6 +46127,7 @@ export default [
       CRT: 9,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 2783,
@@ -44841,6 +46145,7 @@ export default [
       DHT: 9,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 2784,
@@ -44860,6 +46165,7 @@ export default [
       MND: 5,
       DHT: 9,
     },
+    unique: true,
   },
   {
     id: 2806,
@@ -45036,6 +46342,7 @@ export default [
       PIE: 7,
       SPS: 14,
     },
+    unique: true,
   },
   {
     id: 3134,
@@ -45054,6 +46361,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
   },
   {
     id: 3135,
@@ -45071,6 +46379,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
   },
   {
     id: 3136,
@@ -45089,6 +46398,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
   },
   {
     id: 3147,
@@ -45176,6 +46486,7 @@ export default [
       DHT: 14,
       DET: 10,
     },
+    unique: true,
   },
   {
     id: 3408,
@@ -45281,6 +46592,7 @@ export default [
       CRT: 9,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 3625,
@@ -45384,6 +46696,7 @@ export default [
       VIT: 7,
       DET: 9,
     },
+    unique: true,
   },
   {
     id: 3631,
@@ -45400,6 +46713,7 @@ export default [
       MND: 6,
       SPS: 9,
     },
+    unique: true,
   },
   {
     id: 3632,
@@ -45414,6 +46728,7 @@ export default [
     stats: {
       CRL: 27,
     },
+    unique: true,
   },
   {
     id: 3633,
@@ -45428,6 +46743,7 @@ export default [
     stats: {
       GTH: 36,
     },
+    unique: true,
   },
   {
     id: 3634,
@@ -45444,6 +46760,7 @@ export default [
       MND: 6,
       PIE: 9,
     },
+    unique: true,
   },
   {
     id: 3635,
@@ -45458,6 +46775,7 @@ export default [
     stats: {
       CRL: 27,
     },
+    unique: true,
   },
   {
     id: 3636,
@@ -45475,6 +46793,7 @@ export default [
       MND: 6,
       SPS: 9,
     },
+    unique: true,
   },
   {
     id: 3637,
@@ -45491,6 +46810,7 @@ export default [
       MND: 6,
       PIE: 9,
     },
+    unique: true,
   },
   {
     id: 3638,
@@ -45505,6 +46825,7 @@ export default [
     stats: {
       CRL: 27,
     },
+    unique: true,
   },
   {
     id: 3846,
@@ -45523,6 +46844,7 @@ export default [
       CRT: 6,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 3851,
@@ -45678,6 +47000,7 @@ export default [
       DET: 3,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 4034,
@@ -45815,6 +47138,7 @@ export default [
       PDMG: 43,
       DLY: 2720,
     },
+    unique: true,
   },
   {
     id: 9207,
@@ -45833,6 +47157,7 @@ export default [
       PDMG: 43,
       DLY: 2720,
     },
+    unique: true,
   },
   {
     id: 9208,
@@ -45851,6 +47176,7 @@ export default [
       PDMG: 43,
       DLY: 2720,
     },
+    unique: true,
   },
   {
     id: 10422,
@@ -45869,6 +47195,7 @@ export default [
       PDMG: 43,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10423,
@@ -45887,6 +47214,7 @@ export default [
       PDMG: 43,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10424,
@@ -45905,6 +47233,7 @@ export default [
       PDMG: 43,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10484,
@@ -45923,6 +47252,7 @@ export default [
       PDMG: 43,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10485,
@@ -45941,6 +47271,7 @@ export default [
       PDMG: 43,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10486,
@@ -45959,6 +47290,7 @@ export default [
       PDMG: 43,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10546,
@@ -45976,6 +47308,7 @@ export default [
       DET: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 10547,
@@ -45993,6 +47326,7 @@ export default [
       DET: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 10548,
@@ -46010,6 +47344,7 @@ export default [
       DET: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 27642,
@@ -46046,6 +47381,7 @@ export default [
       CRT: 9,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 31499,
@@ -46063,6 +47399,7 @@ export default [
       CRT: 6,
       SKS: 9,
     },
+    unique: true,
   },
   {
     id: 31500,
@@ -46081,6 +47418,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
   },
   {
     id: 31501,
@@ -46099,6 +47437,7 @@ export default [
       DET: 6,
       SPS: 9,
     },
+    unique: true,
   },
   {
     id: 31502,
@@ -46117,6 +47456,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
   },
   {
     id: 31503,
@@ -46135,6 +47475,7 @@ export default [
       CRT: 6,
       DET: 9,
     },
+    unique: true,
   },
   {
     id: 31504,
@@ -46153,6 +47494,7 @@ export default [
       CRT: 4,
       DET: 4,
     },
+    unique: true,
   },
   {
     id: 31505,
@@ -46172,6 +47514,7 @@ export default [
       PDMG: 43,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 31506,
@@ -46191,6 +47534,7 @@ export default [
       PDMG: 43,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 31507,
@@ -46210,6 +47554,7 @@ export default [
       PDMG: 43,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 31508,
@@ -46229,6 +47574,7 @@ export default [
       PDMG: 43,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 31509,
@@ -46248,6 +47594,7 @@ export default [
       PDMG: 43,
       DLY: 3040,
     },
+    unique: true,
   },
   {
     id: 31510,
@@ -46267,6 +47614,7 @@ export default [
       PDMG: 43,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 31511,
@@ -46286,6 +47634,7 @@ export default [
       PDMG: 43,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 31512,
@@ -46305,6 +47654,7 @@ export default [
       PDMG: 43,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 31513,
@@ -46323,6 +47673,7 @@ export default [
       SPS: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 31514,
@@ -46341,6 +47692,7 @@ export default [
       DET: 15,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 31515,
@@ -46360,6 +47712,7 @@ export default [
       DET: 11,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 31516,
@@ -46378,6 +47731,7 @@ export default [
       SPS: 11,
       MDMG: 43,
     },
+    unique: true,
   },
   {
     id: 31517,
@@ -46395,6 +47749,7 @@ export default [
       TEN: 4,
       SKS: 5,
     },
+    unique: true,
   },
   {
     id: 31651,
@@ -46412,6 +47767,7 @@ export default [
       CRT: 6,
       DET: 3,
     },
+    unique: true,
   },
   {
     id: 50740,
@@ -46431,6 +47787,7 @@ export default [
       PDMG: 43,
       DLY: 2240,
     },
+    unique: true,
   },
   {
     id: 50741,
@@ -46448,6 +47805,7 @@ export default [
       DHT: 4,
       DET: 5,
     },
+    unique: true,
   },
   {
     id: 1648,
@@ -46830,6 +48188,7 @@ export default [
       VIT: 12,
       CRT: 15,
     },
+    unique: true,
   },
   {
     id: 3152,
@@ -46846,6 +48205,7 @@ export default [
       VIT: 12,
       CRT: 15,
     },
+    unique: true,
   },
   {
     id: 3153,
@@ -46861,6 +48221,7 @@ export default [
       CMS: 69,
       CRL: 28,
     },
+    unique: true,
   },
   {
     id: 3154,
@@ -46878,6 +48239,7 @@ export default [
       MND: 10,
       DET: 15,
     },
+    unique: true,
   },
   {
     id: 3155,
@@ -46894,6 +48256,7 @@ export default [
       VIT: 12,
       DET: 15,
     },
+    unique: true,
   },
   {
     id: 3156,
@@ -46909,6 +48272,7 @@ export default [
       CMS: 69,
       CRL: 28,
     },
+    unique: true,
   },
   {
     id: 3157,
@@ -46926,6 +48290,7 @@ export default [
       VIT: 12,
       SKS: 15,
     },
+    unique: true,
   },
   {
     id: 3158,
@@ -46942,6 +48307,7 @@ export default [
       VIT: 12,
       SKS: 15,
     },
+    unique: true,
   },
   {
     id: 3159,
@@ -46957,6 +48323,7 @@ export default [
       CMS: 69,
       CRL: 28,
     },
+    unique: true,
   },
   {
     id: 3160,
@@ -48053,6 +49420,7 @@ export default [
       VIT: 6,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 4355,
@@ -48069,6 +49437,7 @@ export default [
       VIT: 6,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 4356,
@@ -48086,6 +49455,7 @@ export default [
       MND: 5,
       DET: 8,
     },
+    unique: true,
   },
   {
     id: 1652,
@@ -48105,6 +49475,7 @@ export default [
       PDMG: 47,
       DLY: 2080,
     },
+    unique: true,
   },
   {
     id: 1653,
@@ -48123,6 +49494,7 @@ export default [
       PDMG: 47,
       DLY: 2000,
     },
+    unique: true,
   },
   {
     id: 1654,
@@ -48141,6 +49513,7 @@ export default [
       PDMG: 47,
       DLY: 1920,
     },
+    unique: true,
   },
   {
     id: 1655,
@@ -48159,6 +49532,7 @@ export default [
       PDMG: 47,
       DLY: 2080,
     },
+    unique: true,
   },
   {
     id: 1656,
@@ -48177,6 +49551,7 @@ export default [
       PDMG: 47,
       DLY: 2080,
     },
+    unique: true,
   },
   {
     id: 1657,
@@ -48234,6 +49609,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1719,
@@ -48252,6 +49628,7 @@ export default [
       PDMG: 47,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 1720,
@@ -48270,6 +49647,7 @@ export default [
       PDMG: 47,
       DLY: 2320,
     },
+    unique: true,
   },
   {
     id: 1721,
@@ -48288,6 +49666,7 @@ export default [
       PDMG: 47,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1722,
@@ -48306,6 +49685,7 @@ export default [
       PDMG: 47,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 1723,
@@ -48363,6 +49743,7 @@ export default [
       PDMG: 47,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1789,
@@ -48381,6 +49762,7 @@ export default [
       PDMG: 47,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1790,
@@ -48399,6 +49781,7 @@ export default [
       PDMG: 47,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1791,
@@ -48417,6 +49800,7 @@ export default [
       PDMG: 47,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1792,
@@ -48435,6 +49819,7 @@ export default [
       PDMG: 47,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1857,
@@ -48454,6 +49839,7 @@ export default [
       PDMG: 47,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 1858,
@@ -48472,6 +49858,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1859,
@@ -48490,6 +49877,7 @@ export default [
       PDMG: 47,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1860,
@@ -48508,6 +49896,7 @@ export default [
       PDMG: 47,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 1861,
@@ -48526,6 +49915,7 @@ export default [
       PDMG: 47,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 1862,
@@ -48583,6 +49973,7 @@ export default [
       PDMG: 47,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1928,
@@ -48601,6 +49992,7 @@ export default [
       PDMG: 47,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1929,
@@ -48619,6 +50011,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1930,
@@ -48637,6 +50030,7 @@ export default [
       PDMG: 47,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1931,
@@ -48655,6 +50049,7 @@ export default [
       PDMG: 47,
       DLY: 3200,
     },
+    unique: true,
   },
   {
     id: 1932,
@@ -48710,6 +50105,7 @@ export default [
       PIE: 12,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2032,
@@ -48728,6 +50124,7 @@ export default [
       CRT: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2033,
@@ -48745,6 +50142,7 @@ export default [
       CRT: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2034,
@@ -48762,6 +50160,7 @@ export default [
       DET: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2035,
@@ -48779,6 +50178,7 @@ export default [
       PIE: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2085,
@@ -48796,6 +50196,7 @@ export default [
       SPS: 12,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2086,
@@ -48813,6 +50214,7 @@ export default [
       DET: 12,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2087,
@@ -48830,6 +50232,7 @@ export default [
       CRT: 12,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2088,
@@ -48884,6 +50287,7 @@ export default [
       SPS: 12,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2129,
@@ -48901,6 +50305,7 @@ export default [
       DET: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2176,
@@ -48919,6 +50324,7 @@ export default [
       DET: 12,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2177,
@@ -48937,6 +50343,7 @@ export default [
       CRT: 12,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2178,
@@ -48955,6 +50362,7 @@ export default [
       DET: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2179,
@@ -48973,6 +50381,7 @@ export default [
       CRT: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2180,
@@ -48991,6 +50400,7 @@ export default [
       DHT: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 2273,
@@ -49007,6 +50417,7 @@ export default [
       MND: 3,
       PIE: 5,
     },
+    unique: true,
   },
   {
     id: 2274,
@@ -49023,6 +50434,7 @@ export default [
       INT: 3,
       SPS: 5,
     },
+    unique: true,
   },
   {
     id: 2275,
@@ -49039,6 +50451,7 @@ export default [
       VIT: 3,
       CRT: 5,
     },
+    unique: true,
   },
   {
     id: 2276,
@@ -49055,6 +50468,7 @@ export default [
       VIT: 3,
       TEN: 5,
     },
+    unique: true,
   },
   {
     id: 2277,
@@ -49071,6 +50485,7 @@ export default [
       VIT: 3,
       SKS: 5,
     },
+    unique: true,
   },
   {
     id: 2278,
@@ -49978,6 +51393,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 9212,
@@ -49996,6 +51412,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 9213,
@@ -50014,6 +51431,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 9214,
@@ -50033,6 +51451,7 @@ export default [
       PDMG: 47,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10425,
@@ -50051,6 +51470,7 @@ export default [
       PDMG: 47,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10426,
@@ -50069,6 +51489,7 @@ export default [
       PDMG: 47,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10427,
@@ -50087,6 +51508,7 @@ export default [
       PDMG: 47,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10438,
@@ -50106,6 +51528,7 @@ export default [
       PDMG: 47,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10487,
@@ -50124,6 +51547,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10488,
@@ -50142,6 +51566,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10489,
@@ -50160,6 +51585,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10500,
@@ -50179,6 +51605,7 @@ export default [
       PDMG: 47,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10549,
@@ -50196,6 +51623,7 @@ export default [
       DET: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 10550,
@@ -50213,6 +51641,7 @@ export default [
       CRT: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 10551,
@@ -50230,6 +51659,7 @@ export default [
       SPS: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 10562,
@@ -50248,6 +51678,7 @@ export default [
       CRT: 17,
       MDMG: 47,
     },
+    unique: true,
   },
   {
     id: 27643,
@@ -50322,6 +51753,7 @@ export default [
       CRT: 10,
       SKS: 7,
     },
+    unique: true,
   },
   {
     id: 31519,
@@ -50339,6 +51771,7 @@ export default [
       DET: 16,
       SKS: 11,
     },
+    unique: true,
   },
   {
     id: 31520,
@@ -50356,6 +51789,7 @@ export default [
       CRT: 7,
       DET: 10,
     },
+    unique: true,
   },
   {
     id: 31521,
@@ -50373,6 +51807,7 @@ export default [
       DET: 16,
       SKS: 11,
     },
+    unique: true,
   },
   {
     id: 31522,
@@ -50390,6 +51825,7 @@ export default [
       DET: 10,
       SKS: 7,
     },
+    unique: true,
   },
   {
     id: 31523,
@@ -50407,6 +51843,7 @@ export default [
       CRT: 5,
       SKS: 7,
     },
+    unique: true,
   },
   {
     id: 31524,
@@ -50425,6 +51862,7 @@ export default [
       CRT: 10,
       DET: 7,
     },
+    unique: true,
   },
   {
     id: 31525,
@@ -50443,6 +51881,7 @@ export default [
       CRT: 16,
       SKS: 11,
     },
+    unique: true,
   },
   {
     id: 31526,
@@ -50461,6 +51900,7 @@ export default [
       CRT: 7,
       SKS: 10,
     },
+    unique: true,
   },
   {
     id: 31527,
@@ -50479,6 +51919,7 @@ export default [
       CRT: 16,
       DET: 11,
     },
+    unique: true,
   },
   {
     id: 31528,
@@ -50497,6 +51938,7 @@ export default [
       CRT: 10,
       SKS: 7,
     },
+    unique: true,
   },
   {
     id: 31529,
@@ -50515,6 +51957,7 @@ export default [
       CRT: 5,
       SKS: 7,
     },
+    unique: true,
   },
   {
     id: 31530,
@@ -50533,6 +51976,7 @@ export default [
       CRT: 7,
       DET: 10,
     },
+    unique: true,
   },
   {
     id: 31531,
@@ -50551,6 +51995,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
   },
   {
     id: 31532,
@@ -50569,6 +52014,7 @@ export default [
       CRT: 10,
       SPS: 7,
     },
+    unique: true,
   },
   {
     id: 31533,
@@ -50587,6 +52033,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
   },
   {
     id: 31534,
@@ -50605,6 +52052,7 @@ export default [
       DET: 7,
       SPS: 10,
     },
+    unique: true,
   },
   {
     id: 31535,
@@ -50623,6 +52071,7 @@ export default [
       DET: 5,
       SPS: 5,
     },
+    unique: true,
   },
   {
     id: 31554,
@@ -50640,6 +52089,7 @@ export default [
       TEN: 4,
       CRT: 5,
     },
+    unique: true,
   },
   {
     id: 2130,
@@ -51097,6 +52547,7 @@ export default [
       VIT: 8,
       SKS: 11,
     },
+    unique: true,
   },
   {
     id: 3873,
@@ -51111,6 +52562,7 @@ export default [
     stats: {
       CRL: 29,
     },
+    unique: true,
   },
   {
     id: 3874,
@@ -51128,6 +52580,7 @@ export default [
       VIT: 8,
       DET: 11,
     },
+    unique: true,
   },
   {
     id: 3875,
@@ -51145,6 +52598,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3876,
@@ -51159,6 +52613,7 @@ export default [
     stats: {
       CRL: 29,
     },
+    unique: true,
   },
   {
     id: 3877,
@@ -51176,6 +52631,7 @@ export default [
       VIT: 8,
       DHT: 11,
     },
+    unique: true,
   },
   {
     id: 3878,
@@ -51190,6 +52646,7 @@ export default [
     stats: {
       CRL: 29,
     },
+    unique: true,
   },
   {
     id: 3879,
@@ -51207,6 +52664,7 @@ export default [
       VIT: 8,
       CRT: 11,
     },
+    unique: true,
   },
   {
     id: 3880,
@@ -51224,6 +52682,7 @@ export default [
       VIT: 8,
       CRT: 11,
     },
+    unique: true,
   },
   {
     id: 3881,
@@ -51978,6 +53437,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1726,
@@ -51996,6 +53456,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1727,
@@ -52014,6 +53475,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1728,
@@ -52070,6 +53532,7 @@ export default [
       PDMG: 51,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1794,
@@ -52088,6 +53551,7 @@ export default [
       PDMG: 51,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1795,
@@ -52106,6 +53570,7 @@ export default [
       PDMG: 51,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1864,
@@ -52124,6 +53589,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1865,
@@ -52142,6 +53608,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1866,
@@ -52160,6 +53627,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1867,
@@ -52216,6 +53684,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1935,
@@ -52234,6 +53703,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1936,
@@ -52252,6 +53722,7 @@ export default [
       PDMG: 51,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 1937,
@@ -52415,6 +53886,7 @@ export default [
       CRT: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2037,
@@ -52432,6 +53904,7 @@ export default [
       SPS: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2038,
@@ -52449,6 +53922,7 @@ export default [
       PIE: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2090,
@@ -52466,6 +53940,7 @@ export default [
       CRT: 14,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2091,
@@ -52483,6 +53958,7 @@ export default [
       SPS: 14,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2092,
@@ -52500,6 +53976,7 @@ export default [
       DHT: 14,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2094,
@@ -52554,6 +54031,7 @@ export default [
       SPS: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2182,
@@ -52572,6 +54050,7 @@ export default [
       DHT: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2183,
@@ -52590,6 +54069,7 @@ export default [
       DET: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 2264,
@@ -52626,6 +54106,7 @@ export default [
       MND: 4,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 2282,
@@ -52642,6 +54123,7 @@ export default [
       VIT: 4,
       SKS: 6,
     },
+    unique: true,
   },
   {
     id: 2283,
@@ -52659,6 +54141,7 @@ export default [
       MND: 4,
       SPS: 6,
     },
+    unique: true,
   },
   {
     id: 2284,
@@ -52675,6 +54158,7 @@ export default [
       VIT: 4,
       CRT: 6,
     },
+    unique: true,
   },
   {
     id: 2285,
@@ -52692,6 +54176,7 @@ export default [
       MND: 4,
       CRT: 6,
     },
+    unique: true,
   },
   {
     id: 2286,
@@ -52708,6 +54193,7 @@ export default [
       VIT: 4,
       DET: 6,
     },
+    unique: true,
   },
   {
     id: 2289,
@@ -52757,6 +54243,7 @@ export default [
     stats: {
       PCP: 53,
     },
+    unique: true,
   },
   {
     id: 2839,
@@ -52773,6 +54260,7 @@ export default [
       MND: 7,
       SPS: 12,
     },
+    unique: true,
   },
   {
     id: 2840,
@@ -52789,6 +54277,7 @@ export default [
       INT: 7,
       DET: 12,
     },
+    unique: true,
   },
   {
     id: 2841,
@@ -52803,6 +54292,7 @@ export default [
     stats: {
       CRL: 30,
     },
+    unique: true,
   },
   {
     id: 2842,
@@ -52820,6 +54310,7 @@ export default [
       VIT: 9,
       DET: 12,
     },
+    unique: true,
   },
   {
     id: 2843,
@@ -52836,6 +54327,7 @@ export default [
       MND: 7,
       DET: 12,
     },
+    unique: true,
   },
   {
     id: 2844,
@@ -52852,6 +54344,7 @@ export default [
       INT: 7,
       DHT: 12,
     },
+    unique: true,
   },
   {
     id: 2845,
@@ -52866,6 +54359,7 @@ export default [
     stats: {
       CRL: 30,
     },
+    unique: true,
   },
   {
     id: 2846,
@@ -52882,6 +54376,7 @@ export default [
       VIT: 9,
       SKS: 12,
     },
+    unique: true,
   },
   {
     id: 2847,
@@ -52898,6 +54393,7 @@ export default [
       MND: 7,
       CRT: 12,
     },
+    unique: true,
   },
   {
     id: 2848,
@@ -52914,6 +54410,7 @@ export default [
       INT: 7,
       SPS: 12,
     },
+    unique: true,
   },
   {
     id: 2849,
@@ -52928,6 +54425,7 @@ export default [
     stats: {
       CRL: 30,
     },
+    unique: true,
   },
   {
     id: 2850,
@@ -53031,6 +54529,7 @@ export default [
       DHT: 12,
       CRT: 8,
     },
+    unique: true,
   },
   {
     id: 2887,
@@ -53368,6 +54867,7 @@ export default [
       VIT: 14,
       SKS: 19,
     },
+    unique: true,
   },
   {
     id: 3434,
@@ -53382,6 +54882,7 @@ export default [
     stats: {
       CRL: 30,
     },
+    unique: true,
   },
   {
     id: 3435,
@@ -53399,6 +54900,7 @@ export default [
       MND: 11,
       DET: 19,
     },
+    unique: true,
   },
   {
     id: 3436,
@@ -53415,6 +54917,7 @@ export default [
       VIT: 14,
       DET: 19,
     },
+    unique: true,
   },
   {
     id: 3437,
@@ -53429,6 +54932,7 @@ export default [
     stats: {
       CRL: 30,
     },
+    unique: true,
   },
   {
     id: 3438,
@@ -53446,6 +54950,7 @@ export default [
       VIT: 14,
       SKS: 19,
     },
+    unique: true,
   },
   {
     id: 3439,
@@ -53460,6 +54965,7 @@ export default [
     stats: {
       CRL: 30,
     },
+    unique: true,
   },
   {
     id: 3440,
@@ -53477,6 +54983,7 @@ export default [
       VIT: 14,
       SKS: 19,
     },
+    unique: true,
   },
   {
     id: 3441,
@@ -53493,6 +55000,7 @@ export default [
       VIT: 14,
       DET: 19,
     },
+    unique: true,
   },
   {
     id: 3442,
@@ -54173,6 +55681,7 @@ export default [
       MND: 6,
       CRT: 10,
     },
+    unique: true,
   },
   {
     id: 4252,
@@ -54190,6 +55699,7 @@ export default [
       VIT: 7,
       DHT: 10,
     },
+    unique: true,
   },
   {
     id: 4253,
@@ -54207,6 +55717,7 @@ export default [
       VIT: 7,
       SKS: 10,
     },
+    unique: true,
   },
   {
     id: 4361,
@@ -54260,6 +55771,7 @@ export default [
       PDMG: 51,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 9217,
@@ -54278,6 +55790,7 @@ export default [
       PDMG: 51,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 9218,
@@ -54296,6 +55809,7 @@ export default [
       PDMG: 51,
       DLY: 2400,
     },
+    unique: true,
   },
   {
     id: 10428,
@@ -54314,6 +55828,7 @@ export default [
       PDMG: 51,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10429,
@@ -54332,6 +55847,7 @@ export default [
       PDMG: 51,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10430,
@@ -54350,6 +55866,7 @@ export default [
       PDMG: 51,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 10490,
@@ -54368,6 +55885,7 @@ export default [
       PDMG: 51,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10491,
@@ -54386,6 +55904,7 @@ export default [
       PDMG: 51,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10492,
@@ -54404,6 +55923,7 @@ export default [
       PDMG: 51,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10552,
@@ -54421,6 +55941,7 @@ export default [
       SPS: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 10553,
@@ -54438,6 +55959,7 @@ export default [
       DET: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 10554,
@@ -54455,6 +55977,7 @@ export default [
       PIE: 20,
       MDMG: 51,
     },
+    unique: true,
   },
   {
     id: 27647,
@@ -55605,6 +57128,7 @@ export default [
     stats: {
       CP: 15,
     },
+    unique: true,
   },
   {
     id: 4489,
@@ -55619,6 +57143,7 @@ export default [
     stats: {
       GP: 21,
     },
+    unique: true,
   },
   {
     id: 4490,
@@ -55633,6 +57158,7 @@ export default [
     stats: {
       CP: 15,
     },
+    unique: true,
   },
   {
     id: 4491,
@@ -55647,6 +57173,7 @@ export default [
     stats: {
       GP: 21,
     },
+    unique: true,
   },
   {
     id: 4492,
@@ -55661,6 +57188,7 @@ export default [
     stats: {
       CP: 15,
     },
+    unique: true,
   },
   {
     id: 4493,
@@ -55675,6 +57203,7 @@ export default [
     stats: {
       GP: 21,
     },
+    unique: true,
   },
   {
     id: 4497,
@@ -57235,6 +58764,7 @@ export default [
       VIT: 8,
       DHT: 10,
     },
+    unique: true,
   },
   {
     id: 4495,
@@ -57251,6 +58781,7 @@ export default [
       INT: 6,
       CRT: 10,
     },
+    unique: true,
   },
   {
     id: 4496,
@@ -57268,6 +58799,7 @@ export default [
       VIT: 8,
       CRT: 10,
     },
+    unique: true,
   },
   {
     id: 10405,
@@ -57346,6 +58878,7 @@ export default [
       PDMG: 56,
       DLY: 2080,
     },
+    unique: true,
   },
   {
     id: 1663,
@@ -57403,6 +58936,7 @@ export default [
       PDMG: 56,
       DLY: 2320,
     },
+    unique: true,
   },
   {
     id: 1733,
@@ -57460,6 +58994,7 @@ export default [
       PDMG: 56,
       DLY: 3360,
     },
+    unique: true,
   },
   {
     id: 1803,
@@ -57517,6 +59052,7 @@ export default [
       PDMG: 56,
       DLY: 2960,
     },
+    unique: true,
   },
   {
     id: 1872,
@@ -57574,6 +59110,7 @@ export default [
       PDMG: 56,
       DLY: 2800,
     },
+    unique: true,
   },
   {
     id: 1942,
@@ -57666,6 +59203,7 @@ export default [
       SPS: 16,
       MDMG: 56,
     },
+    unique: true,
   },
   {
     id: 2044,
@@ -57720,6 +59258,7 @@ export default [
       SPS: 16,
       MDMG: 56,
     },
+    unique: true,
   },
   {
     id: 2097,
@@ -57811,6 +59350,7 @@ export default [
       SPS: 16,
       MDMG: 56,
     },
+    unique: true,
   },
   {
     id: 2189,
@@ -57866,6 +59406,7 @@ export default [
       TEN: 7,
       DHT: 5,
     },
+    unique: true,
   },
   {
     id: 2293,
@@ -57883,6 +59424,7 @@ export default [
       CRT: 5,
       SPS: 7,
     },
+    unique: true,
   },
   {
     id: 2296,
@@ -59225,6 +60767,7 @@ export default [
       PDMG: 56,
       DLY: 2640,
     },
+    unique: true,
   },
   {
     id: 10439,
@@ -59244,6 +60787,7 @@ export default [
       PDMG: 56,
       DLY: 2880,
     },
+    unique: true,
   },
   {
     id: 10501,
@@ -59263,6 +60807,7 @@ export default [
       PDMG: 56,
       DLY: 2560,
     },
+    unique: true,
   },
   {
     id: 10563,
@@ -59281,6 +60826,7 @@ export default [
       DET: 16,
       MDMG: 56,
     },
+    unique: true,
   },
   {
     id: 27648,
@@ -59578,6 +61124,7 @@ export default [
       DET: 10,
       SKS: 14,
     },
+    unique: true,
   },
   {
     id: 31556,
@@ -59595,6 +61142,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
   },
   {
     id: 31557,
@@ -59612,6 +61160,7 @@ export default [
       CRT: 14,
       SKS: 10,
     },
+    unique: true,
   },
   {
     id: 31558,
@@ -59629,6 +61178,7 @@ export default [
       CRT: 22,
       DET: 15,
     },
+    unique: true,
   },
   {
     id: 31559,
@@ -59646,6 +61196,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
   },
   {
     id: 31560,
@@ -59663,6 +61214,7 @@ export default [
       CRT: 7,
       SKS: 10,
     },
+    unique: true,
   },
   {
     id: 31561,
@@ -59681,6 +61233,7 @@ export default [
       CRT: 14,
       DET: 10,
     },
+    unique: true,
   },
   {
     id: 31562,
@@ -59699,6 +61252,7 @@ export default [
       DET: 15,
       SKS: 22,
     },
+    unique: true,
   },
   {
     id: 31563,
@@ -59717,6 +61271,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
   },
   {
     id: 31564,
@@ -59735,6 +61290,7 @@ export default [
       CRT: 15,
       DET: 22,
     },
+    unique: true,
   },
   {
     id: 31565,
@@ -59753,6 +61309,7 @@ export default [
       CRT: 14,
       SKS: 10,
     },
+    unique: true,
   },
   {
     id: 31566,
@@ -59771,6 +61328,7 @@ export default [
       CRT: 10,
       SKS: 7,
     },
+    unique: true,
   },
   {
     id: 31567,
@@ -59789,6 +61347,7 @@ export default [
       CRT: 10,
       SPS: 14,
     },
+    unique: true,
   },
   {
     id: 31568,
@@ -59807,6 +61366,7 @@ export default [
       CRT: 15,
       SPS: 22,
     },
+    unique: true,
   },
   {
     id: 31569,
@@ -59825,6 +61385,7 @@ export default [
       DET: 14,
       SPS: 10,
     },
+    unique: true,
   },
   {
     id: 31570,
@@ -59843,6 +61404,7 @@ export default [
       DET: 15,
       SPS: 22,
     },
+    unique: true,
   },
   {
     id: 31571,
@@ -59861,6 +61423,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
   },
   {
     id: 31572,
@@ -59879,6 +61442,7 @@ export default [
       DET: 6,
       SPS: 7,
     },
+    unique: true,
   },
   {
     id: 1665,
@@ -59896,6 +61460,7 @@ export default [
       PDMG: 57,
       DLY: 2320,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -59916,6 +61481,7 @@ export default [
       PDMG: 57,
       DLY: 2480,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -59936,6 +61502,7 @@ export default [
       PDMG: 57,
       DLY: 2400,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -59954,6 +61521,7 @@ export default [
       PDMG: 57,
       DLY: 2720,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -59992,6 +61560,7 @@ export default [
       PDMG: 57,
       DLY: 3440,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -60030,6 +61599,7 @@ export default [
       PDMG: 57,
       DLY: 3120,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -60050,6 +61620,7 @@ export default [
       PDMG: 57,
       DLY: 2800,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -60088,6 +61659,7 @@ export default [
       PDMG: 57,
       DLY: 3280,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -60105,6 +61677,7 @@ export default [
       MND: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -60142,6 +61715,7 @@ export default [
       INT: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -60159,6 +61733,7 @@ export default [
       INT: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -60176,6 +61751,7 @@ export default [
       MND: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -60194,6 +61770,7 @@ export default [
       INT: 3,
       MND: 3,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -60229,6 +61806,7 @@ export default [
       DHT: 14,
       CRT: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60247,6 +61825,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60265,6 +61844,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60283,6 +61863,7 @@ export default [
       DHT: 14,
       DET: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60301,6 +61882,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60319,6 +61901,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60337,6 +61920,7 @@ export default [
       CRT: 10,
       SPS: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60355,6 +61939,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60373,6 +61958,7 @@ export default [
       PIE: 10,
       DET: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60391,6 +61977,7 @@ export default [
       TEN: 14,
       DET: 10,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -60410,6 +61997,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -60429,6 +62017,7 @@ export default [
       CRT: 10,
       DET: 14,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -60447,6 +62036,7 @@ export default [
       TEN: 10,
       CRT: 14,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -60540,6 +62130,7 @@ export default [
       DET: 53,
       SKS: 53,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -60558,6 +62149,7 @@ export default [
       TEN: 23,
       DHT: 16,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60576,6 +62168,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60594,6 +62187,7 @@ export default [
       TEN: 16,
       DET: 23,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60612,6 +62206,7 @@ export default [
       CRT: 16,
       SKS: 23,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60630,6 +62225,7 @@ export default [
       CRT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60648,6 +62244,7 @@ export default [
       PIE: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60666,6 +62263,7 @@ export default [
       CRT: 16,
       SPS: 23,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60684,6 +62282,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60702,6 +62301,7 @@ export default [
       PIE: 23,
       CRT: 16,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60775,6 +62375,7 @@ export default [
       TEN: 14,
       CRT: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60793,6 +62394,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60811,6 +62413,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60829,6 +62432,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60847,6 +62451,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60865,6 +62470,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60883,6 +62489,7 @@ export default [
       DHT: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60901,6 +62508,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60919,6 +62527,7 @@ export default [
       DHT: 10,
       SPS: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60954,6 +62563,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60972,6 +62582,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -60990,6 +62601,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61008,6 +62620,7 @@ export default [
       DHT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61026,6 +62639,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61044,6 +62658,7 @@ export default [
       PIE: 10,
       DET: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61062,6 +62677,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61080,6 +62696,7 @@ export default [
       DHT: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61098,6 +62715,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61148,6 +62766,7 @@ export default [
       STR: 6,
       VIT: 8,
     },
+    unique: true,
     source: '危命任务',
   },
   {
@@ -61166,6 +62785,7 @@ export default [
       PDMG: 57,
       DLY: 2480,
     },
+    unique: true,
     source: '古武',
   },
   {
@@ -61184,6 +62804,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61202,6 +62823,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61220,6 +62842,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61238,6 +62861,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -61256,6 +62880,7 @@ export default [
       DHT: 14,
       CRT: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61274,6 +62899,7 @@ export default [
       TEN: 14,
       CRT: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61292,6 +62918,7 @@ export default [
       TEN: 23,
       DHT: 16,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61310,6 +62937,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61328,6 +62956,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61346,6 +62975,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61364,6 +62994,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61382,6 +63013,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61400,6 +63032,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61418,6 +63051,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61436,6 +63070,7 @@ export default [
       TEN: 16,
       DET: 23,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61454,6 +63089,7 @@ export default [
       TEN: 10,
       DHT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61472,6 +63108,7 @@ export default [
       DHT: 14,
       DET: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61490,6 +63127,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61508,6 +63146,7 @@ export default [
       CRT: 16,
       SKS: 23,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61526,6 +63165,7 @@ export default [
       DHT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61544,6 +63184,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61562,6 +63203,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61580,6 +63222,7 @@ export default [
       CRT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61598,6 +63241,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61616,6 +63260,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61634,6 +63279,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61652,6 +63298,7 @@ export default [
       PIE: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61670,6 +63317,7 @@ export default [
       PIE: 10,
       DET: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61688,6 +63336,7 @@ export default [
       CRT: 10,
       SPS: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61706,6 +63355,7 @@ export default [
       DHT: 10,
       SPS: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61724,6 +63374,7 @@ export default [
       CRT: 16,
       SPS: 23,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61742,6 +63393,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61760,6 +63412,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61778,6 +63431,7 @@ export default [
       DHT: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61796,6 +63450,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61814,6 +63469,7 @@ export default [
       DHT: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61832,6 +63488,7 @@ export default [
       PIE: 10,
       DET: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61850,6 +63507,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61868,6 +63526,7 @@ export default [
       PIE: 23,
       CRT: 16,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61886,6 +63545,7 @@ export default [
       PIE: 14,
       SPS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61904,6 +63564,7 @@ export default [
       DHT: 10,
       CRT: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61922,6 +63583,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61940,6 +63602,7 @@ export default [
       DET: 14,
       SKS: 10,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61958,6 +63621,7 @@ export default [
       CRT: 10,
       SKS: 14,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -61976,6 +63640,7 @@ export default [
       PDMG: 57,
       DLY: 2080,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -61994,6 +63659,7 @@ export default [
       PDMG: 57,
       DLY: 2960,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62012,6 +63678,7 @@ export default [
       PDMG: 57,
       DLY: 2560,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62030,6 +63697,7 @@ export default [
       PDMG: 57,
       DLY: 2640,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62048,6 +63716,7 @@ export default [
       PDMG: 57,
       DLY: 2640,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62065,6 +63734,7 @@ export default [
       MND: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62082,6 +63752,7 @@ export default [
       INT: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62100,6 +63771,7 @@ export default [
       PDMG: 57,
       DLY: 2480,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62117,6 +63789,7 @@ export default [
       DEX: 8,
       VIT: 10,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62134,6 +63807,7 @@ export default [
       DEX: 13,
       VIT: 16,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62153,6 +63827,7 @@ export default [
       INT: 7,
       MND: 7,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62170,6 +63845,7 @@ export default [
       DEX: 13,
       VIT: 16,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62189,6 +63865,7 @@ export default [
       INT: 7,
       MND: 7,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62207,6 +63884,7 @@ export default [
       MND: 7,
       PIE: 13,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62225,6 +63903,7 @@ export default [
       MND: 12,
       PIE: 21,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62243,6 +63922,7 @@ export default [
       MND: 12,
       PIE: 21,
     },
+    unique: true,
     source: '歼灭战/奥丁',
   },
   {
@@ -62261,6 +63941,7 @@ export default [
       PDMG: 57,
       DLY: 3440,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -62279,6 +63960,7 @@ export default [
       PDMG: 57,
       DLY: 2640,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64720,6 +66402,7 @@ export default [
       INT: 5,
       MND: 5,
     },
+    unique: true,
   },
   {
     id: 20499,
@@ -64737,6 +66420,7 @@ export default [
       PDMG: 57,
       DLY: 2240,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64755,6 +66439,7 @@ export default [
       PDMG: 57,
       DLY: 2560,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64773,6 +66458,7 @@ export default [
       PDMG: 57,
       DLY: 3360,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64791,6 +66477,7 @@ export default [
       PDMG: 57,
       DLY: 2800,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64809,6 +66496,7 @@ export default [
       PDMG: 57,
       DLY: 3040,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64827,6 +66515,7 @@ export default [
       PDMG: 57,
       DLY: 2560,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64845,6 +66534,7 @@ export default [
       PDMG: 57,
       DLY: 2960,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64863,6 +66553,7 @@ export default [
       PDMG: 57,
       DLY: 2640,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64880,6 +66571,7 @@ export default [
       MND: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64897,6 +66589,7 @@ export default [
       INT: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64914,6 +66607,7 @@ export default [
       INT: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64931,6 +66625,7 @@ export default [
       MND: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64948,6 +66643,7 @@ export default [
       MND: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64966,6 +66662,7 @@ export default [
       PDMG: 57,
       DLY: 2640,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64983,6 +66680,7 @@ export default [
       INT: 13,
       MDMG: 57,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -64999,6 +66697,7 @@ export default [
       STR: 3,
       VIT: 5,
     },
+    unique: true,
     source: '金碟币',
   },
   {
@@ -65019,6 +66718,7 @@ export default [
       PDMG: 57,
       DLY: 2000,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65039,6 +66739,7 @@ export default [
       PDMG: 57,
       DLY: 2560,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65059,6 +66760,7 @@ export default [
       PDMG: 57,
       DLY: 3440,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65079,6 +66781,7 @@ export default [
       PDMG: 57,
       DLY: 2880,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65099,6 +66802,7 @@ export default [
       PDMG: 57,
       DLY: 3280,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65118,6 +66822,7 @@ export default [
       DET: 24,
       MDMG: 57,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65137,6 +66842,7 @@ export default [
       SPS: 17,
       MDMG: 57,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65155,6 +66861,7 @@ export default [
       TEN: 7,
       DET: 5,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65174,6 +66881,7 @@ export default [
       DHT: 7,
       SPS: 5,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65192,6 +66900,7 @@ export default [
       TEN: 11,
       DHT: 15,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65208,6 +66917,7 @@ export default [
       CRL: 34,
       PCP: 59,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65227,6 +66937,7 @@ export default [
       DHT: 15,
       CRT: 11,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65245,6 +66956,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65264,6 +66976,7 @@ export default [
       DHT: 23,
       CRT: 16,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65282,6 +66995,7 @@ export default [
       DHT: 23,
       DET: 16,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65300,6 +67014,7 @@ export default [
       DHT: 23,
       SKS: 16,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65318,6 +67033,7 @@ export default [
       DET: 16,
       SPS: 23,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65336,6 +67052,7 @@ export default [
       TEN: 23,
       CRT: 16,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65354,6 +67071,7 @@ export default [
       DET: 16,
       SPS: 23,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65373,6 +67091,7 @@ export default [
       CRT: 23,
       SKS: 16,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65391,6 +67110,7 @@ export default [
       DET: 11,
       SPS: 15,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65409,6 +67129,7 @@ export default [
       TEN: 15,
       DHT: 11,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65427,6 +67148,7 @@ export default [
       DET: 11,
       SPS: 15,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65445,6 +67167,7 @@ export default [
       DHT: 11,
       DET: 15,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65464,6 +67187,7 @@ export default [
       DHT: 15,
       SKS: 11,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65483,6 +67207,7 @@ export default [
       DHT: 10,
       DET: 5,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65502,6 +67227,7 @@ export default [
       DHT: 7,
       SKS: 10,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65520,6 +67246,7 @@ export default [
       TEN: 10,
       DHT: 7,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65539,6 +67266,7 @@ export default [
       DHT: 10,
       CRT: 7,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65558,6 +67286,7 @@ export default [
       DET: 8,
       SKS: 12,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65576,6 +67305,7 @@ export default [
       DHT: 12,
       DET: 8,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65594,6 +67324,7 @@ export default [
       TEN: 8,
       DHT: 12,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65612,6 +67343,7 @@ export default [
       PIE: 8,
       SPS: 12,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65631,6 +67363,7 @@ export default [
       DET: 12,
       SKS: 8,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65650,6 +67383,7 @@ export default [
       DET: 12,
       SPS: 8,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65668,6 +67402,7 @@ export default [
       TEN: 8,
       DET: 12,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65687,6 +67422,7 @@ export default [
       DET: 8,
       SKS: 12,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65705,6 +67441,7 @@ export default [
       DHT: 12,
       DET: 8,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65723,6 +67460,7 @@ export default [
       TEN: 8,
       DHT: 12,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65741,6 +67479,7 @@ export default [
       PIE: 8,
       SPS: 12,
     },
+    unique: true,
     source: '遗产装备→雇员探险',
   },
   {
@@ -65760,6 +67499,7 @@ export default [
       PDMG: 58,
       DLY: 2080,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65779,6 +67519,7 @@ export default [
       PDMG: 58,
       DLY: 2080,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65798,6 +67539,7 @@ export default [
       PDMG: 58,
       DLY: 2320,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65839,6 +67581,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65858,6 +67601,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65877,6 +67621,7 @@ export default [
       PDMG: 58,
       DLY: 2720,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65918,6 +67663,7 @@ export default [
       PDMG: 58,
       DLY: 3280,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65937,6 +67683,7 @@ export default [
       PDMG: 58,
       DLY: 3360,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65956,6 +67703,7 @@ export default [
       PDMG: 58,
       DLY: 3440,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -65997,6 +67745,7 @@ export default [
       PDMG: 58,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66016,6 +67765,7 @@ export default [
       PDMG: 58,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66035,6 +67785,7 @@ export default [
       PDMG: 58,
       DLY: 3040,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66076,6 +67827,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66095,6 +67847,7 @@ export default [
       PDMG: 58,
       DLY: 3040,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66114,6 +67867,7 @@ export default [
       PDMG: 58,
       DLY: 3280,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66154,6 +67908,7 @@ export default [
       SPS: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66172,6 +67927,7 @@ export default [
       SPS: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66190,6 +67946,7 @@ export default [
       CRT: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66229,6 +67986,7 @@ export default [
       CRT: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66247,6 +68005,7 @@ export default [
       DHT: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66265,6 +68024,7 @@ export default [
       SPS: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66306,6 +68066,7 @@ export default [
       SPS: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -66324,6 +68085,7 @@ export default [
       SPS: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66342,6 +68104,7 @@ export default [
       SPS: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66360,6 +68123,7 @@ export default [
       CRT: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66378,6 +68142,7 @@ export default [
       CRT: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66396,6 +68161,7 @@ export default [
       DET: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66414,6 +68180,7 @@ export default [
       PIE: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -66472,6 +68239,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66488,6 +68256,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66522,6 +68291,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66538,6 +68308,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66572,6 +68343,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66588,6 +68360,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66622,6 +68395,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66638,6 +68412,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66672,6 +68447,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66688,6 +68464,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66722,6 +68499,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66738,6 +68516,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66772,6 +68551,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66788,6 +68568,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66822,6 +68603,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66838,6 +68620,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66872,6 +68655,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66888,6 +68672,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66922,6 +68707,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66938,6 +68724,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -66972,6 +68759,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '成就/制作次数',
   },
   {
@@ -66988,6 +68776,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67007,6 +68796,7 @@ export default [
       CRT: 15,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67025,6 +68815,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67044,6 +68835,7 @@ export default [
       CRT: 11,
       DET: 15,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67062,6 +68854,7 @@ export default [
       TEN: 15,
       DHT: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67081,6 +68874,7 @@ export default [
       INT: 8,
       MND: 8,
     },
+    unique: true,
     source: '成就/战职等级',
   },
   {
@@ -67161,6 +68955,7 @@ export default [
       DHT: 15,
       CRT: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -67180,6 +68975,7 @@ export default [
       DHT: 15,
       SKS: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -67199,6 +68995,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -67452,6 +69249,7 @@ export default [
       TEN: 17,
       DHT: 24,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67471,6 +69269,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67489,6 +69288,7 @@ export default [
       DET: 17,
       SKS: 24,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67508,6 +69308,7 @@ export default [
       CRT: 17,
       DET: 24,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67526,6 +69327,7 @@ export default [
       TEN: 24,
       DHT: 17,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -67544,6 +69346,7 @@ export default [
       TEN: 24,
       DET: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67562,6 +69365,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67580,6 +69384,7 @@ export default [
       TEN: 24,
       DHT: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67598,6 +69403,7 @@ export default [
       CRT: 17,
       DET: 24,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67616,6 +69422,7 @@ export default [
       DHT: 17,
       CRT: 24,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67634,6 +69441,7 @@ export default [
       PIE: 24,
       SPS: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67652,6 +69460,7 @@ export default [
       DHT: 24,
       SPS: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67670,6 +69479,7 @@ export default [
       CRT: 24,
       DET: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67688,6 +69498,7 @@ export default [
       PIE: 24,
       CRT: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -67977,6 +69788,7 @@ export default [
       DET: 17,
       SKS: 24,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -67995,6 +69807,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -68014,6 +69827,7 @@ export default [
       DET: 17,
       SPS: 24,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -68052,6 +69866,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68071,6 +69886,7 @@ export default [
       DHT: 24,
       DET: 17,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68090,6 +69906,7 @@ export default [
       DHT: 24,
       CRT: 17,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68108,6 +69925,7 @@ export default [
       TEN: 24,
       DHT: 17,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68386,6 +70204,7 @@ export default [
       DET: 11,
       SKS: 15,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68405,6 +70224,7 @@ export default [
       DHT: 15,
       CRT: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68424,6 +70244,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68505,6 +70326,7 @@ export default [
       DHT: 15,
       SPS: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -68524,6 +70346,7 @@ export default [
       DET: 15,
       SKS: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -68542,6 +70365,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -68759,6 +70583,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68777,6 +70602,7 @@ export default [
       DHT: 15,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68796,6 +70622,7 @@ export default [
       DHT: 15,
       CRT: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68814,6 +70641,7 @@ export default [
       TEN: 15,
       DHT: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -68894,6 +70722,7 @@ export default [
       DHT: 11,
       DET: 15,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -68913,6 +70742,7 @@ export default [
       DET: 15,
       SPS: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -68932,6 +70762,7 @@ export default [
       DET: 15,
       SKS: 11,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -69149,6 +70980,7 @@ export default [
       DET: 5,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69239,6 +71071,7 @@ export default [
     stats: {
       CP: 32,
     },
+    unique: true,
     source: '成就/大国防联军',
   },
   {
@@ -69254,6 +71087,7 @@ export default [
     stats: {
       CP: 32,
     },
+    unique: true,
     source: '成就/大国防联军',
   },
   {
@@ -69269,6 +71103,7 @@ export default [
     stats: {
       CP: 32,
     },
+    unique: true,
     source: '成就/大国防联军',
   },
   {
@@ -69345,6 +71180,7 @@ export default [
     stats: {
       GP: 22,
     },
+    unique: true,
     source: '成就/大国防联军',
   },
   {
@@ -69360,6 +71196,7 @@ export default [
     stats: {
       GP: 22,
     },
+    unique: true,
     source: '成就/大国防联军',
   },
   {
@@ -69375,6 +71212,7 @@ export default [
     stats: {
       GP: 22,
     },
+    unique: true,
     source: '成就/大国防联军',
   },
   {
@@ -69394,6 +71232,7 @@ export default [
       INT: 14,
       MND: 14,
     },
+    unique: true,
     source: '成就/危命任务',
   },
   {
@@ -69412,6 +71251,7 @@ export default [
       TEN: 12,
       CRT: 8,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69430,6 +71270,7 @@ export default [
       DET: 12,
       SKS: 8,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69448,6 +71289,7 @@ export default [
       TEN: 8,
       DHT: 12,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69466,6 +71308,7 @@ export default [
       CRT: 12,
       DET: 8,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69484,6 +71327,7 @@ export default [
       DHT: 12,
       CRT: 8,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69502,6 +71346,7 @@ export default [
       PIE: 12,
       DET: 8,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69520,6 +71365,7 @@ export default [
       DET: 12,
       SPS: 8,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69539,6 +71385,7 @@ export default [
       CRT: 8,
       SPS: 12,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -69554,6 +71401,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69569,6 +71417,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69584,6 +71433,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69599,6 +71449,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69614,6 +71465,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69629,6 +71481,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69644,6 +71497,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69659,6 +71513,7 @@ export default [
     stats: {
       CP: 17,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69674,6 +71529,7 @@ export default [
     stats: {
       GP: 22,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69689,6 +71545,7 @@ export default [
     stats: {
       GP: 22,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69704,6 +71561,7 @@ export default [
     stats: {
       GP: 22,
     },
+    unique: true,
     source: '成就/笔记完成度',
   },
   {
@@ -69741,6 +71599,7 @@ export default [
       PDMG: 58,
       DLY: 2000,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69761,6 +71620,7 @@ export default [
       PDMG: 58,
       DLY: 2560,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69781,6 +71641,7 @@ export default [
       PDMG: 58,
       DLY: 3440,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69801,6 +71662,7 @@ export default [
       PDMG: 58,
       DLY: 2880,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69821,6 +71683,7 @@ export default [
       PDMG: 58,
       DLY: 3280,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69840,6 +71703,7 @@ export default [
       DET: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69859,6 +71723,7 @@ export default [
       SPS: 18,
       MDMG: 58,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69877,6 +71742,7 @@ export default [
       TEN: 7,
       DET: 5,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69896,6 +71762,7 @@ export default [
       DHT: 7,
       SPS: 5,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -69915,6 +71782,7 @@ export default [
       DHT: 11,
       CRT: 8,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -71298,6 +73166,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '职业任务',
   },
   {
@@ -71316,6 +73185,7 @@ export default [
       TEN: 24,
       DET: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71334,6 +73204,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71352,6 +73223,7 @@ export default [
       TEN: 24,
       DHT: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71370,6 +73242,7 @@ export default [
       CRT: 17,
       DET: 24,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71388,6 +73261,7 @@ export default [
       DHT: 17,
       CRT: 24,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71406,6 +73280,7 @@ export default [
       PIE: 24,
       SPS: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71424,6 +73299,7 @@ export default [
       DHT: 24,
       SPS: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71442,6 +73318,7 @@ export default [
       CRT: 24,
       DET: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71460,6 +73337,7 @@ export default [
       PIE: 24,
       CRT: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71598,6 +73476,7 @@ export default [
       PDMG: 58,
       DLY: 2560,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -71617,6 +73496,7 @@ export default [
       PDMG: 58,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71636,6 +73516,7 @@ export default [
       PDMG: 58,
       DLY: 2480,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71655,6 +73536,7 @@ export default [
       PDMG: 58,
       DLY: 2560,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71717,6 +73599,7 @@ export default [
       DHT: 24,
       SKS: 17,
     },
+    unique: true,
     source: '职业校服改良',
   },
   {
@@ -71735,6 +73618,7 @@ export default [
       CRT: 12,
       DET: 8,
     },
+    unique: true,
     source: '成就/讨伐笔记',
   },
   {
@@ -71755,6 +73639,7 @@ export default [
       PDMG: 58,
       DLY: 2960,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -71796,6 +73681,7 @@ export default [
       PDMG: 58,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71815,6 +73701,7 @@ export default [
       PDMG: 58,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71834,6 +73721,7 @@ export default [
       PDMG: 58,
       DLY: 2960,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71854,6 +73742,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -71895,6 +73784,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71914,6 +73804,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71933,6 +73824,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -71952,6 +73844,7 @@ export default [
       CRT: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '迷宫挑战/放浪神古神殿、无限城古堡',
   },
   {
@@ -71991,6 +73884,7 @@ export default [
       SPS: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -72009,6 +73903,7 @@ export default [
       DET: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -72027,6 +73922,7 @@ export default [
       PIE: 25,
       MDMG: 58,
     },
+    unique: true,
     source: '军票',
   },
   {
@@ -72043,6 +73939,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72059,6 +73956,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72075,6 +73973,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72091,6 +73990,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72107,6 +74007,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72123,6 +74024,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72139,6 +74041,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72155,6 +74058,7 @@ export default [
       CMS: 107,
       CRL: 61,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72172,6 +74076,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72189,6 +74094,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72206,6 +74112,7 @@ export default [
       GTH: 112,
       PCP: 64,
     },
+    unique: true,
     source: '宇宙探索',
   },
   {
@@ -72226,6 +74133,7 @@ export default [
       PDMG: 58,
       DLY: 2160,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72246,6 +74154,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72266,6 +74175,7 @@ export default [
       PDMG: 58,
       DLY: 3440,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72286,6 +74196,7 @@ export default [
       PDMG: 58,
       DLY: 3040,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72306,6 +74217,7 @@ export default [
       PDMG: 58,
       DLY: 3440,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72325,6 +74237,7 @@ export default [
       DET: 26,
       MDMG: 58,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72344,6 +74257,7 @@ export default [
       DET: 19,
       MDMG: 58,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72363,6 +74277,7 @@ export default [
       DET: 26,
       MDMG: 58,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72382,6 +74297,7 @@ export default [
       DET: 26,
       MDMG: 58,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -72400,6 +74316,7 @@ export default [
       DET: 16,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72418,6 +74335,7 @@ export default [
       PIE: 16,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72436,6 +74354,7 @@ export default [
       DHT: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72454,6 +74373,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72472,6 +74392,7 @@ export default [
       PIE: 25,
       SPS: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72490,6 +74411,7 @@ export default [
       PIE: 25,
       SPS: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72508,6 +74430,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72526,6 +74449,7 @@ export default [
       DHT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72544,6 +74468,7 @@ export default [
       PIE: 16,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72562,6 +74487,7 @@ export default [
       DHT: 11,
       CRT: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72580,6 +74506,7 @@ export default [
       PIE: 16,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72598,6 +74525,7 @@ export default [
       TEN: 11,
       DHT: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72616,6 +74544,7 @@ export default [
       DHT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72634,6 +74563,7 @@ export default [
       TEN: 25,
       CRT: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72652,6 +74582,7 @@ export default [
       TEN: 16,
       DHT: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72670,6 +74601,7 @@ export default [
       DHT: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72688,6 +74620,7 @@ export default [
       TEN: 11,
       DHT: 8,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72706,6 +74639,7 @@ export default [
       TEN: 9,
       DHT: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72724,6 +74658,7 @@ export default [
       TEN: 9,
       DET: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72742,6 +74677,7 @@ export default [
       TEN: 9,
       DHT: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72760,6 +74696,7 @@ export default [
       DHT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72778,6 +74715,7 @@ export default [
       DET: 11,
       SKS: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72796,6 +74734,7 @@ export default [
       DHT: 8,
       DET: 8,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72814,6 +74753,7 @@ export default [
       DHT: 25,
       DET: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72832,6 +74772,7 @@ export default [
       CRT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72850,6 +74791,7 @@ export default [
       DHT: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72868,6 +74810,7 @@ export default [
       DET: 5,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72886,6 +74829,7 @@ export default [
       DET: 9,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72904,6 +74848,7 @@ export default [
       DET: 13,
       SKS: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72922,6 +74867,7 @@ export default [
       DHT: 9,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72941,6 +74887,7 @@ export default [
       DHT: 16,
       CRT: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72960,6 +74907,7 @@ export default [
       DHT: 25,
       CRT: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72979,6 +74927,7 @@ export default [
       CRT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -72998,6 +74947,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73017,6 +74967,7 @@ export default [
       DHT: 16,
       CRT: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73035,6 +74986,7 @@ export default [
       DHT: 8,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73053,6 +75005,7 @@ export default [
       DHT: 9,
       SKS: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73071,6 +75024,7 @@ export default [
       DET: 13,
       SKS: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73089,6 +75043,7 @@ export default [
       DHT: 9,
       DET: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73107,6 +75062,7 @@ export default [
       DET: 18,
       SPS: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73125,6 +75081,7 @@ export default [
       DET: 18,
       SPS: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73143,6 +75100,7 @@ export default [
       DET: 11,
       SPS: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73161,6 +75119,7 @@ export default [
       DET: 11,
       SPS: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73179,6 +75138,7 @@ export default [
       DHT: 11,
       DET: 5,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73197,6 +75157,7 @@ export default [
       DHT: 13,
       DET: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73215,6 +75176,7 @@ export default [
       DET: 13,
       SPS: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73233,6 +75195,7 @@ export default [
       DHT: 13,
       DET: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73251,6 +75214,7 @@ export default [
       PIE: 7,
       SPS: 8,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73269,6 +75233,7 @@ export default [
       PIE: 9,
       SPS: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73287,6 +75252,7 @@ export default [
       DET: 13,
       SPS: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73305,6 +75271,7 @@ export default [
       PIE: 9,
       SPS: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73323,6 +75290,7 @@ export default [
       TEN: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73341,6 +75309,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73360,6 +75329,7 @@ export default [
       CRT: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73378,6 +75348,7 @@ export default [
       DET: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73396,6 +75367,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73414,6 +75386,7 @@ export default [
       TEN: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73432,6 +75405,7 @@ export default [
       DHT: 25,
       SKS: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73451,6 +75425,7 @@ export default [
       CRT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73469,6 +75444,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73488,6 +75464,7 @@ export default [
       CRT: 41,
       SPS: 29,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73506,6 +75483,7 @@ export default [
       PIE: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73524,6 +75502,7 @@ export default [
       TEN: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73542,6 +75521,7 @@ export default [
       DHT: 25,
       DET: 18,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73561,6 +75541,7 @@ export default [
       DHT: 18,
       SKS: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73579,6 +75560,7 @@ export default [
       CRT: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73597,6 +75579,7 @@ export default [
       DHT: 18,
       CRT: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73615,6 +75598,7 @@ export default [
       PIE: 18,
       DET: 25,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73633,6 +75617,7 @@ export default [
       DET: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73651,6 +75636,7 @@ export default [
       DHT: 16,
       CRT: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73670,6 +75656,7 @@ export default [
       CRT: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73688,6 +75675,7 @@ export default [
       DHT: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73706,6 +75694,7 @@ export default [
       CRT: 16,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73724,6 +75713,7 @@ export default [
       PIE: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73742,6 +75732,7 @@ export default [
       TEN: 11,
       CRT: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73760,6 +75751,7 @@ export default [
       CRT: 11,
       DET: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73779,6 +75771,7 @@ export default [
       CRT: 11,
       SKS: 16,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73797,6 +75790,7 @@ export default [
       DET: 16,
       SKS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73815,6 +75809,7 @@ export default [
       DHT: 16,
       CRT: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73833,6 +75828,7 @@ export default [
       CRT: 16,
       DET: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73851,6 +75847,7 @@ export default [
       TEN: 8,
       DET: 8,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73869,6 +75866,7 @@ export default [
       CRT: 11,
       SKS: 8,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73888,6 +75886,7 @@ export default [
       DHT: 8,
       DET: 8,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73906,6 +75905,7 @@ export default [
       DHT: 11,
       DET: 5,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73924,6 +75924,7 @@ export default [
       CRT: 11,
       SPS: 8,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73942,6 +75943,7 @@ export default [
       DET: 5,
       SPS: 11,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73960,6 +75962,7 @@ export default [
       TEN: 9,
       DHT: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73978,6 +75981,7 @@ export default [
       DHT: 9,
       CRT: 13,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -73996,6 +76000,7 @@ export default [
       DET: 13,
       SKS: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -74014,6 +76019,7 @@ export default [
       CRT: 13,
       SPS: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -74032,6 +76038,7 @@ export default [
       PIE: 13,
       SPS: 9,
     },
+    unique: true,
     source: '迷宫挑战/天狼星灯塔、铜铃铜山、静语庄园',
   },
   {
@@ -74052,6 +76059,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -74217,6 +76225,7 @@ export default [
       PDMG: 58,
       DLY: 2960,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -74237,6 +76246,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -74256,6 +76266,7 @@ export default [
       DET: 26,
       MDMG: 58,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -74275,6 +76286,7 @@ export default [
       DET: 26,
       MDMG: 58,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -74295,6 +76307,7 @@ export default [
       PDMG: 58,
       DLY: 2640,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
@@ -74314,6 +76327,7 @@ export default [
       DET: 26,
       MDMG: 58,
     },
+    unique: true,
     source: '歼灭战/火神',
   },
   {
