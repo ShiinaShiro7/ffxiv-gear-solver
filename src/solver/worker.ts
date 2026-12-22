@@ -1,4 +1,4 @@
-import { solveExact } from './exact.ts';
+import { solveFlat } from './searchFlat.ts';
 import type { SolverInput } from './types.ts';
 
 interface SolveRequest {
@@ -10,7 +10,7 @@ interface SolveRequest {
   const { requestId, input } = event.data;
   const started = Date.now();
   try {
-    const summary = solveExact(input, {
+    const summary = solveFlat(input, {
       onProgress: progress => {
         (globalThis as any).postMessage({ requestId, type: 'progress', progress });
       },

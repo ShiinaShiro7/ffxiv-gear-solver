@@ -54,6 +54,8 @@ export const SolverPanel = mobxReact.observer(() => {
   const [targetText, setTargetText] = React.useState(() => defaultGcdText(job, store.jobLevel));
   const [timeLimitText, setTimeLimitText] = React.useState('120');
   const [workerCountText, setWorkerCountText] = React.useState('');
+  const [minMitigationText, setMinMitigationText] = React.useState('');
+  const [exchangeText, setExchangeText] = React.useState('');
   const [excludedSources, setExcludedSources] = React.useState<Set<string>>(new Set());
   const [sourcePriority, setSourcePriority] = React.useState('');
   const [includeCustomizable, setIncludeCustomizable] = React.useState(true);
@@ -174,6 +176,10 @@ export const SolverPanel = mobxReact.observer(() => {
       maxResults: 10,
       timeLimitMs: timeLimitText.trim() === '' || Number(timeLimitText) <= 0 ?
         undefined : Math.round(Number(timeLimitText) * 1000),
+      minTenacityMitigation: minMitigationText.trim() === '' || Number(minMitigationText) <= 0 ?
+        undefined : Number(minMitigationText) / 100,
+      mitigationExchange: exchangeText.trim() === '' || Number(exchangeText) <= 0 ?
+        undefined : Number(exchangeText),
     };
   };
 
@@ -369,6 +375,35 @@ export const SolverPanel = mobxReact.observer(() => {
             包含自选属性武器
             <Switch checked={includeCustomizable} onChange={e => setIncludeCustomizable(e.currentTarget.checked)} />
           </label>
+          {schema.mainStat === 'VIT' && (
+            <>
+              <label className="solver_inline-input" title="硬约束：只保留坚韧减伤不低于该值的配装（百分数，如 10 表示至少 10% 减伤）；留空不限制">
+                最低减伤
+                <input
+                  type="number"
+                  min="0"
+                  max="30"
+                  step="0.5"
+                  placeholder="不限"
+                  value={minMitigationText}
+                  onChange={e => setMinMitigationText(e.target.value)}
+                />
+                %
+              </label>
+              <label className="solver_inline-input" title="减伤换伤害的折衷评分：每 X 点减伤百分比按 1% 伤害计入评分（如填 5 表示 5% 减伤价值等同 1% 伤害）；留空则纯伤害评分">
+                减伤折衷
+                <input
+                  type="number"
+                  min="0"
+                  max="100"
+                  step="1"
+                  placeholder="不用"
+                  value={exchangeText}
+                  onChange={e => setExchangeText(e.target.value)}
+                />
+              </label>
+            </>
+          )}
         </section>
 
         <section className="solver_section">

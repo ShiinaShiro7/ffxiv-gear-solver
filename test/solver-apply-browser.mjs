@@ -1,5 +1,5 @@
 import { chromium } from 'playwright';
-import { solveExact } from '../src/solver/exact.ts';
+import { solveFlat } from '../src/solver/searchFlat.ts';
 
 const executablePath = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const input = {
@@ -12,7 +12,7 @@ const input = {
   maxItemLevel: 795,
   maxResults: 1,
 };
-const result = solveExact(input).results[0];
+const result = solveFlat(input).results[0];
 if (result === undefined) throw new Error('solver returned no result');
 
 const browser = await chromium.launch({ headless: true, executablePath });

@@ -25,6 +25,16 @@ export interface SolverInput {
    * results are still the best found, just not proven optimal. Undefined means no limit.
    */
   timeLimitMs?: number,
+  /**
+   * Tank mitigation hard constraint: required minimum tenacity mitigation fraction
+   * (e.g. 0.1 means at least 10% damage reduction). Only meaningful for tank jobs.
+   */
+  minTenacityMitigation?: number,
+  /**
+   * Mitigation-for-damage exchange rate X (the input-box percentage number): scores
+   * gearsets as damage × (1 + mitigation / X).
+   */
+  mitigationExchange?: number,
   /** Internal parallel-search partition. Only shard.index modulo shard.count of weapon bundles is used. */
   shard?: {
     index: number,
