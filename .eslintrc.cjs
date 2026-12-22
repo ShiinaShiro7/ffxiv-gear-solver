@@ -1,5 +1,5 @@
 module.exports = {
-  ignorePatterns: ['/dist', '/data/in', '/data/out'],
+  ignorePatterns: ['/dist', '/data/in', '/data/out', '/src/solver/vendor'],
   extends: [
     'alloy',
     'alloy/react',

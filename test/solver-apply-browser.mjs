@@ -1,5 +1,7 @@
 import { chromium } from 'playwright';
-import { solveFlat } from '../src/solver/searchFlat.ts';
+import { buildOptimizationInput, adaptResult, finalizeResult, optimizeGearset } from '../src/solver/donfon.ts';
+import { createWasmSearchBackend } from '../src/solver/vendor/optimizerWasm.ts';
+import { readFileSync } from 'node:fs';
 
 const executablePath = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const input = {
@@ -12,7 +14,10 @@ const input = {
   maxItemLevel: 795,
   maxResults: 1,
 };
-const result = solveFlat(input).results[0];
+const adapted = buildOptimizationInput(input);
+const backend = await createWasmSearchBackend(readFileSync('src/solver/vendor/optimizerSearch.wasm'));
+const raw = optimizeGearset(adapted.input, undefined, backend);
+const result = finalizeResult(adaptResult(raw, adapted.variants), 'SAM', 100, adapted.input.fixedStats);
 if (result === undefined) throw new Error('solver returned no result');
 
 const browser = await chromium.launch({ headless: true, executablePath });
@@ -51,7 +56,7 @@ try {
         CRT: store.equippedStats.CRT,
         DET: store.equippedStats.DET,
         DHT: store.equippedStats.DHT,
-        SKS: store.equippedStats.SKS,
+        SKS: store.equippedStats.SKS, VIT: store.equippedStats.VIT,
       },
       foodId: store.equippedGears.get('-1')?.data.id,
       gearChecks,

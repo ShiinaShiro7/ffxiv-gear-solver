@@ -116,6 +116,7 @@ module.exports = function (env, argv) {
           },
           type: 'asset/source',
         },
+        { test: /\.wasm$/, type: 'asset/resource' },
         {
           test: /\.png$/,
           type: 'asset/resource',

@@ -2,7 +2,6 @@
 import * as mobxReact from 'mobx-react-lite';
 import classNames from 'clsx';
 import { Button } from './@rmwc/button';
-import { Radio } from './@rmwc/radio';
 import { Switch } from './@rmwc/switch';
 import * as G from '../game';
 import { gearData } from '../stores';
@@ -11,7 +10,7 @@ import { generateCandidates } from '../solver/candidates.ts';
 import { speedStatOf } from '../solver/materia.ts';
 import { useStore } from './components/contexts';
 import type { SolverRun } from '../solver/client.ts';
-import type { SolveSummary, SolverInput, SolverMode, SolverProgress, SolverResult } from '../solver/types.ts';
+import type { SolveSummary, SolverInput, SolverProgress, SolverResult } from '../solver/types.ts';
 
 const LARGE_SEARCH_THRESHOLD = 2_000_000;
 
@@ -50,7 +49,7 @@ export const SolverPanel = mobxReact.observer(() => {
   const store = useStore();
   const job = store.job!;
   const schema = store.schema;
-  const [mode, setMode] = React.useState<SolverMode>('target-gcd');
+  const mode = 'target-gcd' as const;
   const [targetText, setTargetText] = React.useState(() => defaultGcdText(job, store.jobLevel));
   const [timeLimitText, setTimeLimitText] = React.useState('120');
   const [workerCountText, setWorkerCountText] = React.useState('');
@@ -235,42 +234,27 @@ export const SolverPanel = mobxReact.observer(() => {
 
   const renderProgress = () => {
     if (!running) return null;
+    const fraction = progress?.searchFraction ?? 0;
+    const completed = progress?.completedGroups ?? 0;
+    const total = progress?.totalGroups ?? 0;
     const incumbent = progress?.incumbent;
-    const bound = progress?.remainingBound;
-    const finiteBound = bound !== undefined && Number.isFinite(bound);
-    const proven = incumbent !== undefined && finiteBound && bound! <= incumbent;
-    const fillRatio = incumbent === undefined || !finiteBound ? 0 :
-      Math.min(1, incumbent / Math.max(bound!, 1e-9));
-    const gapPercent = incumbent !== undefined && finiteBound && bound! > incumbent ?
-      (bound! - incumbent) / incumbent * 100 : 0;
 
     let headline: string;
-    if (incumbent === undefined) {
-      headline = '正在搜索候选分支，等待第一个可行解…';
-    } else if (proven) {
-      headline = '已找到可证明的最优解，正在完成收尾验证';
-    } else if (!finiteBound) {
-      headline = '正在建立全局搜索上界…';
+    if (total > 0 && completed === 0) {
+      headline = `正在求解 ${total} 个搜索分区…`;
+    } else if (total > 0) {
+      headline = `已证明 ${completed}/${total} 个分区`;
     } else {
-      headline = `距证明最优还差约 ${gapPercent >= 1 ? gapPercent.toFixed(1) : gapPercent.toFixed(2)}%`;
+      headline = '正在规划搜索分区…';
     }
 
     const elapsedText = ((progress?.elapsedMs ?? 0) / 1000).toFixed(1);
     const statParts = [`已用 ${elapsedText} 秒`];
     if (incumbent !== undefined) {
-      let best = `当前最优 ${incumbent.toFixed(5)}`;
-      if (progress?.lastImprovementMs !== undefined) {
-        const ago = (progress.elapsedMs - progress.lastImprovementMs) / 1000;
-        best += ago < 0.2 ? '（刚刚刷新）' : `（${ago.toFixed(1)} 秒前刷新）`;
-      }
-      statParts.push(best);
+      statParts.push(`当前最优 ${incumbent.toFixed(5)}`);
     }
-    if (finiteBound && !proven) {
-      statParts.push(`理论上界 ${bound!.toFixed(5)}`);
-    }
-    if (progress !== undefined) {
-      statParts.push(`扩展节点 ${formatCombinationCount(progress.expandedNodes)}`);
-      statParts.push(`精确评估 ${progress.exactEvaluations}`);
+    if (progress !== undefined && progress.exactEvaluations > 0) {
+      statParts.push(`已探索状态 ${formatCombinationCount(progress.exactEvaluations)}`);
     }
 
     return (
@@ -278,8 +262,8 @@ export const SolverPanel = mobxReact.observer(() => {
         <div className="solver_progress-headline">{headline}</div>
         <div className="solver_progress-bar">
           <div
-            className={classNames('solver_progress-fill', incumbent === undefined && '-indeterminate')}
-            style={incumbent === undefined ? undefined : { width: `${(fillRatio * 100).toFixed(1)}%` }}
+            className={classNames('solver_progress-fill', fraction === 0 && '-indeterminate')}
+            style={fraction === 0 ? undefined : { width: `${(fraction * 100).toFixed(1)}%` }}
           />
         </div>
         <div className="solver_progress-stats">{statParts.join(' · ')}</div>
@@ -322,32 +306,19 @@ export const SolverPanel = mobxReact.observer(() => {
       <div className="solver_controls">
         <section className="solver_section solver_section-objective">
           <div className="solver_section-title">目标</div>
-          <Radio
-            name="solver-mode"
-            label="指定 GCD 后最大化每威力伤害"
-            checked={mode === 'target-gcd'}
-            onChange={() => setMode('target-gcd')}
-          />
-          <Radio
-            name="solver-mode"
-            label="直接最大化每威力伤害 / GCD"
-            checked={mode === 'dps'}
-            onChange={() => setMode('dps')}
-          />
-          {mode === 'target-gcd' && (
-            <label className="solver_inline-input">
-              目标 GCD
-              <input
-                type="number"
-                min="1"
-                max="3"
-                step="0.01"
-                value={targetText}
-                onChange={e => setTargetText(e.target.value)}
-              />
-              秒
-            </label>
-          )}
+          <div className="solver_mode-fixed">在指定 GCD 下最大化每威力伤害</div>
+          <label className="solver_inline-input">
+            目标 GCD
+            <input
+              type="number"
+              min="1"
+              max="3"
+              step="0.01"
+              value={targetText}
+              onChange={e => setTargetText(e.target.value)}
+            />
+            秒
+          </label>
           <label className="solver_inline-input" title="超时后返回当前已找到的最优解，但不保证数学上已证明最优；留空表示不限时">
             时间上限
             <input

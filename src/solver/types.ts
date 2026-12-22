@@ -82,6 +82,11 @@ export interface SolverProgress {
   elapsedMs: number,
   /** Milliseconds since search start at which the incumbent last improved. */
   lastImprovementMs?: number,
+  /** Partitions fully proven so far (vendored engine progress). */
+  completedGroups?: number,
+  totalGroups?: number,
+  /** Work-weighted completion fraction 0..1 across partitions. */
+  searchFraction?: number,
 }
 
 /** Progress listener. Hooks are passed separately from SolverInput because inputs cross worker boundaries. */
